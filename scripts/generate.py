@@ -12,13 +12,25 @@ import tarfile
 import tempfile
 import tomllib
 
-RELEASE = "1.63.0"
-COMMIT = "2ca268e74888d3506b3319fb8f94aaaaf70ceca9"
+RELEASE = "1.85.0"
+COMMIT = "a05d1700c9aad259b076faa696107d303823bec5"
 REPOSITORY = "https://github.com/lucide-icons/lucide"
-ICON_COUNT = 1924
+ICON_COUNT = 2169
 # Formerly canonical icons that upstream renamed; each keeps a deprecated const.
-LEGACY = ["album", "archive-restore", "book-marked", "building-2", "flip-horizontal-2",
-          "flip-vertical-2", "music", "music-2", "music-3", "music-4", "trash-2"]
+LEGACY = ["accessibility", "album", "archive-restore", "badge-alert", "battery-warning", "bike",
+          "bold", "book-alert", "book-marked", "building-2", "circle-alert",
+          "circle-arrow-out-down-left", "circle-arrow-out-down-right", "circle-arrow-out-up-left",
+          "circle-arrow-out-up-right", "circle-parking", "circle-parking-off", "clock-alert",
+          "cloud-alert", "copyright", "flip-horizontal-2", "flip-vertical-2", "fold-horizontal",
+          "fold-vertical", "heading", "link-2", "link-2-off", "mail-warning",
+          "message-circle-warning", "message-square-warning", "music", "music-2", "music-3",
+          "music-4", "octagon-alert", "person-standing", "search-alert", "shield-alert",
+          "square-arrow-out-down-left", "square-arrow-out-down-right", "square-arrow-out-up-left",
+          "square-arrow-out-up-right", "square-centerline-dashed-horizontal",
+          "square-centerline-dashed-vertical", "square-m", "square-parking", "square-parking-off",
+          "trash-2", "triangle-alert", "triangles-centerline-dashed-horizontal",
+          "triangles-centerline-dashed-vertical", "unfold-horizontal", "unfold-vertical",
+          "unlink", "unlink-2"]
 ROOT = Path(__file__).resolve().parent.parent
 
 
