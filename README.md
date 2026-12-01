@@ -1,7 +1,7 @@
 # gpui-icons
 
-The complete Lucide icon set for GPUI: **1,924 canonical icons and 269 aliases**
-from Lucide 1.63.0. Every icon uses the original upstream SVG, embedded in your
+The complete Lucide icon set for GPUI: **2,169 canonical icons and 321 aliases**
+from Lucide 1.85.0. Every icon uses the original upstream SVG, embedded in your
 application. Native and WASM use the same assets without fetching anything at runtime.
 
 This is a standalone icon library. You can use it with any GPUI application;
@@ -17,10 +17,10 @@ Or add it to `Cargo.toml` yourself:
 
 ```toml
 [dependencies]
-gpui-icons = "0.7.0"
+gpui-icons = "0.8.0"
 ```
 
-It needs Rust 1.98 or newer and the GPUI runtime described in
+It needs Rust 1.100 or newer and the GPUI runtime described in
 [Reproducible source](#reproducible-source).
 
 ## Use
@@ -85,21 +85,22 @@ impl<S: AssetSource> AssetSource for AppAssets<S> {
 
 ## Reproducible source
 
-GPUI is pinned to `gpui-pre = 0.3.12`, matching GPUI Kit 0.9.1. Applications can
-use `gpui-kit = "=0.9.1"` or `gpui = { package = "gpui-pre", version = "=0.3.12" }`.
+GPUI is pinned to `gpui-pre = 0.3.15`, matching GPUI Kit 0.12.0. Applications can
+use `gpui-kit = "=0.12.0"` or `gpui = { package = "gpui-pre", version = "=0.3.15" }`.
 Do not mix these types with a separate Zed Git dependency.
 
 GPUI Kit now includes its own Lucide catalog. Use its assets for applications
 that only need named icons. This crate retains canonical and alias lookup,
 search metadata, exact upstream hashes, and a complete embedded asset source
 on both native and WASM. `LucideIcon::Trash2` remains an alias for `Trash`.
-Icons that Lucide renamed after 1.43.0, such as `LucideIcon::Music`, remain
-constants for their new names.
+Icons that Lucide renamed after 1.43.0, such as `LucideIcon::Music` and
+`LucideIcon::TriangleAlert` (now `TriangleExclamationPoint`), remain constants
+for their new names.
 
 The [release manifest](RELEASE-MANIFEST.json) records canonical names, aliases,
 tags, categories, contributors, and hashes for every upstream SVG and metadata
 file. Schema 4 drops `upstream.archive_sha256`: the generator now verifies the
-pinned commit with git instead of hashing a GitHub tarball. Assets come from [Lucide 1.63.0](https://github.com/lucide-icons/lucide/tree/2ca268e74888d3506b3319fb8f94aaaaf70ceca9).
+pinned commit with git instead of hashing a GitHub tarball. Assets come from [Lucide 1.85.0](https://github.com/lucide-icons/lucide/tree/a05d1700c9aad259b076faa696107d303823bec5).
 
 To regenerate, run `python3 scripts/generate.py`. The script fetches the
 pinned upstream commit with git, checks its hash, and reads it with
