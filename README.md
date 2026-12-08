@@ -18,6 +18,8 @@ Or add it to `Cargo.toml` yourself:
 ```toml
 [dependencies]
 gpui-icons = "0.9.0"
+# The GPUI runtime gpui-icons is built against; GPUI Kit 0.13.0 uses the same one.
+gpui = { package = "gpui-pre", version = "=0.3.16" }
 ```
 
 It needs Rust 1.100 or newer and the GPUI runtime described in
