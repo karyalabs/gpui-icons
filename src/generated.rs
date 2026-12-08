@@ -581,6 +581,10 @@ pub enum LucideIcon {
     BugOff,
     /// The Lucide `bug-play` icon.
     BugPlay,
+    /// The Lucide `bug-stop` icon.
+    BugStop,
+    /// The Lucide `bug-x` icon.
+    BugX,
     /// The Lucide `building` icon.
     Building,
     /// The Lucide `building-complex` icon.
@@ -643,6 +647,8 @@ pub enum LucideIcon {
     CalendarPlus2,
     /// The Lucide `calendar-range` icon.
     CalendarRange,
+    /// The Lucide `calendar-rss` icon.
+    CalendarRss,
     /// The Lucide `calendar-search` icon.
     CalendarSearch,
     /// The Lucide `calendar-sync` icon.
@@ -653,6 +659,10 @@ pub enum LucideIcon {
     CalendarX2,
     /// The Lucide `calendars` icon.
     Calendars,
+    /// The Lucide `camcorder` icon.
+    Camcorder,
+    /// The Lucide `camcorder-off` icon.
+    CamcorderOff,
     /// The Lucide `camera` icon.
     Camera,
     /// The Lucide `camera-off` icon.
@@ -1883,6 +1893,12 @@ pub enum LucideIcon {
     Grid3x3,
     /// The Lucide `grid-3x3-off` icon.
     Grid3x3Off,
+    /// The Lucide `grid-lines` icon.
+    GridLines,
+    /// The Lucide `grid-lines-horizontal` icon.
+    GridLinesHorizontal,
+    /// The Lucide `grid-lines-vertical` icon.
+    GridLinesVertical,
     /// The Lucide `grip` icon.
     Grip,
     /// The Lucide `grip-horizontal` icon.
@@ -1927,6 +1943,8 @@ pub enum LucideIcon {
     Handbag,
     /// The Lucide `handle-bottom-right` icon.
     HandleBottomRight,
+    /// The Lucide `hands-folded` icon.
+    HandsFolded,
     /// The Lucide `handshake` icon.
     Handshake,
     /// The Lucide `hard-drive` icon.
@@ -2023,6 +2041,8 @@ pub enum LucideIcon {
     HousePlug,
     /// The Lucide `house-plus` icon.
     HousePlus,
+    /// The Lucide `house-plus-center` icon.
+    HousePlusCenter,
     /// The Lucide `house-wifi` icon.
     HouseWifi,
     /// The Lucide `houses` icon.
@@ -2041,6 +2061,8 @@ pub enum LucideIcon {
     Image,
     /// The Lucide `image-down` icon.
     ImageDown,
+    /// The Lucide `image-exclamation-point` icon.
+    ImageExclamationPoint,
     /// The Lucide `image-minus` icon.
     ImageMinus,
     /// The Lucide `image-off` icon.
@@ -2673,12 +2695,12 @@ pub enum LucideIcon {
     MoveVertical,
     /// The Lucide `navigation` icon.
     Navigation,
-    /// The Lucide `navigation-2` icon.
-    Navigation2,
-    /// The Lucide `navigation-2-off` icon.
-    Navigation2Off,
     /// The Lucide `navigation-off` icon.
     NavigationOff,
+    /// The Lucide `navigation-vertical` icon.
+    NavigationVertical,
+    /// The Lucide `navigation-vertical-off` icon.
+    NavigationVerticalOff,
     /// The Lucide `nepali-rupee` icon.
     NepaliRupee,
     /// The Lucide `network` icon.
@@ -3059,6 +3081,8 @@ pub enum LucideIcon {
     RectangleHorizontalPlus,
     /// The Lucide `rectangle-vertical` icon.
     RectangleVertical,
+    /// The Lucide `rectangle-vertical-arrow-down` icon.
+    RectangleVerticalArrowDown,
     /// The Lucide `recycle` icon.
     Recycle,
     /// The Lucide `redo` icon.
@@ -3245,6 +3269,8 @@ pub enum LucideIcon {
     SearchExclamationPoint,
     /// The Lucide `search-slash` icon.
     SearchSlash,
+    /// The Lucide `search-sparkles` icon.
+    SearchSparkles,
     /// The Lucide `search-x` icon.
     SearchX,
     /// The Lucide `section` icon.
@@ -3685,10 +3711,6 @@ pub enum LucideIcon {
     SquareSlash,
     /// The Lucide `square-sparkles` icon.
     SquareSparkles,
-    /// The Lucide `square-split-horizontal` icon.
-    SquareSplitHorizontal,
-    /// The Lucide `square-split-vertical` icon.
-    SquareSplitVertical,
     /// The Lucide `square-square` icon.
     SquareSquare,
     /// The Lucide `square-stack` icon.
@@ -4141,6 +4163,8 @@ pub enum LucideIcon {
     UserRoundShield,
     /// The Lucide `user-round-star` icon.
     UserRoundStar,
+    /// The Lucide `user-round-stethoscope` icon.
+    UserRoundStethoscope,
     /// The Lucide `user-round-x` icon.
     UserRoundX,
     /// The Lucide `user-search` icon.
@@ -4344,7 +4368,7 @@ pub enum LucideIcon {
 }
 impl LucideIcon {
     /// Every canonical icon, sorted by name.
-    pub const ALL: [Self; 2169] = [
+    pub const ALL: [Self; 2181] = [
         Self::AArrowDown,
         Self::AArrowUp,
         Self::ALargeSmall,
@@ -4634,6 +4658,8 @@ impl LucideIcon {
         Self::Bug,
         Self::BugOff,
         Self::BugPlay,
+        Self::BugStop,
+        Self::BugX,
         Self::Building,
         Self::BuildingComplex,
         Self::BuildingComplexPlus,
@@ -4665,11 +4691,14 @@ impl LucideIcon {
         Self::CalendarPlus,
         Self::CalendarPlus2,
         Self::CalendarRange,
+        Self::CalendarRss,
         Self::CalendarSearch,
         Self::CalendarSync,
         Self::CalendarX,
         Self::CalendarX2,
         Self::Calendars,
+        Self::Camcorder,
+        Self::CamcorderOff,
         Self::Camera,
         Self::CameraOff,
         Self::Can,
@@ -5285,6 +5314,9 @@ impl LucideIcon {
         Self::Grid3x2,
         Self::Grid3x3,
         Self::Grid3x3Off,
+        Self::GridLines,
+        Self::GridLinesHorizontal,
+        Self::GridLinesVertical,
         Self::Grip,
         Self::GripHorizontal,
         Self::GripVertical,
@@ -5307,6 +5339,7 @@ impl LucideIcon {
         Self::HandTruck,
         Self::Handbag,
         Self::HandleBottomRight,
+        Self::HandsFolded,
         Self::Handshake,
         Self::HardDrive,
         Self::HardDriveDownload,
@@ -5355,6 +5388,7 @@ impl LucideIcon {
         Self::HouseHeart,
         Self::HousePlug,
         Self::HousePlus,
+        Self::HousePlusCenter,
         Self::HouseWifi,
         Self::Houses,
         Self::IceCreamBowl,
@@ -5364,6 +5398,7 @@ impl LucideIcon {
         Self::IdCardLanyard,
         Self::Image,
         Self::ImageDown,
+        Self::ImageExclamationPoint,
         Self::ImageMinus,
         Self::ImageOff,
         Self::ImagePlay,
@@ -5680,9 +5715,9 @@ impl LucideIcon {
         Self::MoveUpRight,
         Self::MoveVertical,
         Self::Navigation,
-        Self::Navigation2,
-        Self::Navigation2Off,
         Self::NavigationOff,
+        Self::NavigationVertical,
+        Self::NavigationVerticalOff,
         Self::NepaliRupee,
         Self::Network,
         Self::Newspaper,
@@ -5873,6 +5908,7 @@ impl LucideIcon {
         Self::RectangleHorizontalPlay,
         Self::RectangleHorizontalPlus,
         Self::RectangleVertical,
+        Self::RectangleVerticalArrowDown,
         Self::Recycle,
         Self::Redo,
         Self::Redo2,
@@ -5966,6 +6002,7 @@ impl LucideIcon {
         Self::SearchCode,
         Self::SearchExclamationPoint,
         Self::SearchSlash,
+        Self::SearchSparkles,
         Self::SearchX,
         Self::Section,
         Self::Send,
@@ -6186,8 +6223,6 @@ impl LucideIcon {
         Self::SquareSigma,
         Self::SquareSlash,
         Self::SquareSparkles,
-        Self::SquareSplitHorizontal,
-        Self::SquareSplitVertical,
         Self::SquareSquare,
         Self::SquareStack,
         Self::SquareStar,
@@ -6414,6 +6449,7 @@ impl LucideIcon {
         Self::UserRoundSearch,
         Self::UserRoundShield,
         Self::UserRoundStar,
+        Self::UserRoundStethoscope,
         Self::UserRoundX,
         Self::UserSearch,
         Self::UserShield,
@@ -6617,6 +6653,12 @@ impl LucideIcon {
     /// Legacy Lucide name; use `SixteenthNotes`.
     #[allow(non_upper_case_globals)]
     pub const Music4: Self = Self::SixteenthNotes;
+    /// Legacy Lucide name; use `NavigationVertical`.
+    #[allow(non_upper_case_globals)]
+    pub const Navigation2: Self = Self::NavigationVertical;
+    /// Legacy Lucide name; use `NavigationVerticalOff`.
+    #[allow(non_upper_case_globals)]
+    pub const Navigation2Off: Self = Self::NavigationVerticalOff;
     /// Legacy Lucide name; use `OctagonExclamationPoint`.
     #[allow(non_upper_case_globals)]
     pub const OctagonAlert: Self = Self::OctagonExclamationPoint;
@@ -6656,6 +6698,12 @@ impl LucideIcon {
     /// Legacy Lucide name; use `SquareLetterPOff`.
     #[allow(non_upper_case_globals)]
     pub const SquareParkingOff: Self = Self::SquareLetterPOff;
+    /// Legacy Lucide name; use `SquareAxisVertical`.
+    #[allow(non_upper_case_globals)]
+    pub const SquareSplitHorizontal: Self = Self::SquareAxisVertical;
+    /// Legacy Lucide name; use `SquareAxisHorizontal`.
+    #[allow(non_upper_case_globals)]
+    pub const SquareSplitVertical: Self = Self::SquareAxisHorizontal;
     /// Legacy Lucide name; use `Trash`.
     #[allow(non_upper_case_globals)]
     pub const Trash2: Self = Self::Trash;
@@ -6682,7 +6730,7 @@ impl LucideIcon {
     pub const Unlink2: Self = Self::LinkHorizontalBroken;
 }
 #[rustfmt::skip]
-static ICONS: [(&str, &str, &[u8]); 2169] = [
+static ICONS: [(&str, &str, &[u8]); 2181] = [
     ("a-arrow-down", "icons/lucide/a-arrow-down.svg", include_bytes!("../assets/lucide/a-arrow-down.svg")),
     ("a-arrow-up", "icons/lucide/a-arrow-up.svg", include_bytes!("../assets/lucide/a-arrow-up.svg")),
     ("a-large-small", "icons/lucide/a-large-small.svg", include_bytes!("../assets/lucide/a-large-small.svg")),
@@ -6972,6 +7020,8 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("bug", "icons/lucide/bug.svg", include_bytes!("../assets/lucide/bug.svg")),
     ("bug-off", "icons/lucide/bug-off.svg", include_bytes!("../assets/lucide/bug-off.svg")),
     ("bug-play", "icons/lucide/bug-play.svg", include_bytes!("../assets/lucide/bug-play.svg")),
+    ("bug-stop", "icons/lucide/bug-stop.svg", include_bytes!("../assets/lucide/bug-stop.svg")),
+    ("bug-x", "icons/lucide/bug-x.svg", include_bytes!("../assets/lucide/bug-x.svg")),
     ("building", "icons/lucide/building.svg", include_bytes!("../assets/lucide/building.svg")),
     ("building-complex", "icons/lucide/building-complex.svg", include_bytes!("../assets/lucide/building-complex.svg")),
     ("building-complex-plus", "icons/lucide/building-complex-plus.svg", include_bytes!("../assets/lucide/building-complex-plus.svg")),
@@ -7003,11 +7053,14 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("calendar-plus", "icons/lucide/calendar-plus.svg", include_bytes!("../assets/lucide/calendar-plus.svg")),
     ("calendar-plus-2", "icons/lucide/calendar-plus-2.svg", include_bytes!("../assets/lucide/calendar-plus-2.svg")),
     ("calendar-range", "icons/lucide/calendar-range.svg", include_bytes!("../assets/lucide/calendar-range.svg")),
+    ("calendar-rss", "icons/lucide/calendar-rss.svg", include_bytes!("../assets/lucide/calendar-rss.svg")),
     ("calendar-search", "icons/lucide/calendar-search.svg", include_bytes!("../assets/lucide/calendar-search.svg")),
     ("calendar-sync", "icons/lucide/calendar-sync.svg", include_bytes!("../assets/lucide/calendar-sync.svg")),
     ("calendar-x", "icons/lucide/calendar-x.svg", include_bytes!("../assets/lucide/calendar-x.svg")),
     ("calendar-x-2", "icons/lucide/calendar-x-2.svg", include_bytes!("../assets/lucide/calendar-x-2.svg")),
     ("calendars", "icons/lucide/calendars.svg", include_bytes!("../assets/lucide/calendars.svg")),
+    ("camcorder", "icons/lucide/camcorder.svg", include_bytes!("../assets/lucide/camcorder.svg")),
+    ("camcorder-off", "icons/lucide/camcorder-off.svg", include_bytes!("../assets/lucide/camcorder-off.svg")),
     ("camera", "icons/lucide/camera.svg", include_bytes!("../assets/lucide/camera.svg")),
     ("camera-off", "icons/lucide/camera-off.svg", include_bytes!("../assets/lucide/camera-off.svg")),
     ("can", "icons/lucide/can.svg", include_bytes!("../assets/lucide/can.svg")),
@@ -7623,6 +7676,9 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("grid-3x2", "icons/lucide/grid-3x2.svg", include_bytes!("../assets/lucide/grid-3x2.svg")),
     ("grid-3x3", "icons/lucide/grid-3x3.svg", include_bytes!("../assets/lucide/grid-3x3.svg")),
     ("grid-3x3-off", "icons/lucide/grid-3x3-off.svg", include_bytes!("../assets/lucide/grid-3x3-off.svg")),
+    ("grid-lines", "icons/lucide/grid-lines.svg", include_bytes!("../assets/lucide/grid-lines.svg")),
+    ("grid-lines-horizontal", "icons/lucide/grid-lines-horizontal.svg", include_bytes!("../assets/lucide/grid-lines-horizontal.svg")),
+    ("grid-lines-vertical", "icons/lucide/grid-lines-vertical.svg", include_bytes!("../assets/lucide/grid-lines-vertical.svg")),
     ("grip", "icons/lucide/grip.svg", include_bytes!("../assets/lucide/grip.svg")),
     ("grip-horizontal", "icons/lucide/grip-horizontal.svg", include_bytes!("../assets/lucide/grip-horizontal.svg")),
     ("grip-vertical", "icons/lucide/grip-vertical.svg", include_bytes!("../assets/lucide/grip-vertical.svg")),
@@ -7645,6 +7701,7 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("hand-truck", "icons/lucide/hand-truck.svg", include_bytes!("../assets/lucide/hand-truck.svg")),
     ("handbag", "icons/lucide/handbag.svg", include_bytes!("../assets/lucide/handbag.svg")),
     ("handle-bottom-right", "icons/lucide/handle-bottom-right.svg", include_bytes!("../assets/lucide/handle-bottom-right.svg")),
+    ("hands-folded", "icons/lucide/hands-folded.svg", include_bytes!("../assets/lucide/hands-folded.svg")),
     ("handshake", "icons/lucide/handshake.svg", include_bytes!("../assets/lucide/handshake.svg")),
     ("hard-drive", "icons/lucide/hard-drive.svg", include_bytes!("../assets/lucide/hard-drive.svg")),
     ("hard-drive-download", "icons/lucide/hard-drive-download.svg", include_bytes!("../assets/lucide/hard-drive-download.svg")),
@@ -7693,6 +7750,7 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("house-heart", "icons/lucide/house-heart.svg", include_bytes!("../assets/lucide/house-heart.svg")),
     ("house-plug", "icons/lucide/house-plug.svg", include_bytes!("../assets/lucide/house-plug.svg")),
     ("house-plus", "icons/lucide/house-plus.svg", include_bytes!("../assets/lucide/house-plus.svg")),
+    ("house-plus-center", "icons/lucide/house-plus-center.svg", include_bytes!("../assets/lucide/house-plus-center.svg")),
     ("house-wifi", "icons/lucide/house-wifi.svg", include_bytes!("../assets/lucide/house-wifi.svg")),
     ("houses", "icons/lucide/houses.svg", include_bytes!("../assets/lucide/houses.svg")),
     ("ice-cream-bowl", "icons/lucide/ice-cream-bowl.svg", include_bytes!("../assets/lucide/ice-cream-bowl.svg")),
@@ -7702,6 +7760,7 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("id-card-lanyard", "icons/lucide/id-card-lanyard.svg", include_bytes!("../assets/lucide/id-card-lanyard.svg")),
     ("image", "icons/lucide/image.svg", include_bytes!("../assets/lucide/image.svg")),
     ("image-down", "icons/lucide/image-down.svg", include_bytes!("../assets/lucide/image-down.svg")),
+    ("image-exclamation-point", "icons/lucide/image-exclamation-point.svg", include_bytes!("../assets/lucide/image-exclamation-point.svg")),
     ("image-minus", "icons/lucide/image-minus.svg", include_bytes!("../assets/lucide/image-minus.svg")),
     ("image-off", "icons/lucide/image-off.svg", include_bytes!("../assets/lucide/image-off.svg")),
     ("image-play", "icons/lucide/image-play.svg", include_bytes!("../assets/lucide/image-play.svg")),
@@ -8018,9 +8077,9 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("move-up-right", "icons/lucide/move-up-right.svg", include_bytes!("../assets/lucide/move-up-right.svg")),
     ("move-vertical", "icons/lucide/move-vertical.svg", include_bytes!("../assets/lucide/move-vertical.svg")),
     ("navigation", "icons/lucide/navigation.svg", include_bytes!("../assets/lucide/navigation.svg")),
-    ("navigation-2", "icons/lucide/navigation-2.svg", include_bytes!("../assets/lucide/navigation-2.svg")),
-    ("navigation-2-off", "icons/lucide/navigation-2-off.svg", include_bytes!("../assets/lucide/navigation-2-off.svg")),
     ("navigation-off", "icons/lucide/navigation-off.svg", include_bytes!("../assets/lucide/navigation-off.svg")),
+    ("navigation-vertical", "icons/lucide/navigation-vertical.svg", include_bytes!("../assets/lucide/navigation-vertical.svg")),
+    ("navigation-vertical-off", "icons/lucide/navigation-vertical-off.svg", include_bytes!("../assets/lucide/navigation-vertical-off.svg")),
     ("nepali-rupee", "icons/lucide/nepali-rupee.svg", include_bytes!("../assets/lucide/nepali-rupee.svg")),
     ("network", "icons/lucide/network.svg", include_bytes!("../assets/lucide/network.svg")),
     ("newspaper", "icons/lucide/newspaper.svg", include_bytes!("../assets/lucide/newspaper.svg")),
@@ -8211,6 +8270,7 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("rectangle-horizontal-play", "icons/lucide/rectangle-horizontal-play.svg", include_bytes!("../assets/lucide/rectangle-horizontal-play.svg")),
     ("rectangle-horizontal-plus", "icons/lucide/rectangle-horizontal-plus.svg", include_bytes!("../assets/lucide/rectangle-horizontal-plus.svg")),
     ("rectangle-vertical", "icons/lucide/rectangle-vertical.svg", include_bytes!("../assets/lucide/rectangle-vertical.svg")),
+    ("rectangle-vertical-arrow-down", "icons/lucide/rectangle-vertical-arrow-down.svg", include_bytes!("../assets/lucide/rectangle-vertical-arrow-down.svg")),
     ("recycle", "icons/lucide/recycle.svg", include_bytes!("../assets/lucide/recycle.svg")),
     ("redo", "icons/lucide/redo.svg", include_bytes!("../assets/lucide/redo.svg")),
     ("redo-2", "icons/lucide/redo-2.svg", include_bytes!("../assets/lucide/redo-2.svg")),
@@ -8304,6 +8364,7 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("search-code", "icons/lucide/search-code.svg", include_bytes!("../assets/lucide/search-code.svg")),
     ("search-exclamation-point", "icons/lucide/search-exclamation-point.svg", include_bytes!("../assets/lucide/search-exclamation-point.svg")),
     ("search-slash", "icons/lucide/search-slash.svg", include_bytes!("../assets/lucide/search-slash.svg")),
+    ("search-sparkles", "icons/lucide/search-sparkles.svg", include_bytes!("../assets/lucide/search-sparkles.svg")),
     ("search-x", "icons/lucide/search-x.svg", include_bytes!("../assets/lucide/search-x.svg")),
     ("section", "icons/lucide/section.svg", include_bytes!("../assets/lucide/section.svg")),
     ("send", "icons/lucide/send.svg", include_bytes!("../assets/lucide/send.svg")),
@@ -8524,8 +8585,6 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("square-sigma", "icons/lucide/square-sigma.svg", include_bytes!("../assets/lucide/square-sigma.svg")),
     ("square-slash", "icons/lucide/square-slash.svg", include_bytes!("../assets/lucide/square-slash.svg")),
     ("square-sparkles", "icons/lucide/square-sparkles.svg", include_bytes!("../assets/lucide/square-sparkles.svg")),
-    ("square-split-horizontal", "icons/lucide/square-split-horizontal.svg", include_bytes!("../assets/lucide/square-split-horizontal.svg")),
-    ("square-split-vertical", "icons/lucide/square-split-vertical.svg", include_bytes!("../assets/lucide/square-split-vertical.svg")),
     ("square-square", "icons/lucide/square-square.svg", include_bytes!("../assets/lucide/square-square.svg")),
     ("square-stack", "icons/lucide/square-stack.svg", include_bytes!("../assets/lucide/square-stack.svg")),
     ("square-star", "icons/lucide/square-star.svg", include_bytes!("../assets/lucide/square-star.svg")),
@@ -8752,6 +8811,7 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("user-round-search", "icons/lucide/user-round-search.svg", include_bytes!("../assets/lucide/user-round-search.svg")),
     ("user-round-shield", "icons/lucide/user-round-shield.svg", include_bytes!("../assets/lucide/user-round-shield.svg")),
     ("user-round-star", "icons/lucide/user-round-star.svg", include_bytes!("../assets/lucide/user-round-star.svg")),
+    ("user-round-stethoscope", "icons/lucide/user-round-stethoscope.svg", include_bytes!("../assets/lucide/user-round-stethoscope.svg")),
     ("user-round-x", "icons/lucide/user-round-x.svg", include_bytes!("../assets/lucide/user-round-x.svg")),
     ("user-search", "icons/lucide/user-search.svg", include_bytes!("../assets/lucide/user-search.svg")),
     ("user-shield", "icons/lucide/user-shield.svg", include_bytes!("../assets/lucide/user-shield.svg")),
@@ -8853,7 +8913,7 @@ static ICONS: [(&str, &str, &[u8]); 2169] = [
     ("zoom-in", "icons/lucide/zoom-in.svg", include_bytes!("../assets/lucide/zoom-in.svg")),
     ("zoom-out", "icons/lucide/zoom-out.svg", include_bytes!("../assets/lucide/zoom-out.svg")),
 ];
-static ALIASES: [(&str, LucideIcon); 321] = [
+static ALIASES: [(&str, LucideIcon); 325] = [
     ("accessibility", LucideIcon::PersonWheelchairMobility),
     ("activity-square", LucideIcon::SquareActivity),
     ("alarm-check", LucideIcon::AlarmClockCheck),
@@ -9125,6 +9185,8 @@ static ALIASES: [(&str, LucideIcon); 321] = [
     ("music-2", LucideIcon::EighthNote),
     ("music-3", LucideIcon::HalfNote),
     ("music-4", LucideIcon::SixteenthNotes),
+    ("navigation-2", LucideIcon::NavigationVertical),
+    ("navigation-2-off", LucideIcon::NavigationVerticalOff),
     ("octagon-alert", LucideIcon::OctagonExclamationPoint),
     ("outdent", LucideIcon::ListIndentDecrease),
     ("paintbrush-2", LucideIcon::PaintbrushVertical),
@@ -9188,8 +9250,8 @@ static ALIASES: [(&str, LucideIcon); 321] = [
     ("smile-plus", LucideIcon::FaceSlightlySmilingPlus),
     ("sort-asc", LucideIcon::ArrowUpNarrowWide),
     ("sort-desc", LucideIcon::ArrowDownWideNarrow),
-    ("split-square-horizontal", LucideIcon::SquareSplitHorizontal),
-    ("split-square-vertical", LucideIcon::SquareSplitVertical),
+    ("split-square-horizontal", LucideIcon::SquareAxisVertical),
+    ("split-square-vertical", LucideIcon::SquareAxisHorizontal),
     (
         "square-arrow-out-down-left",
         LucideIcon::SquareArrowDownLeftExit,
@@ -9218,6 +9280,8 @@ static ALIASES: [(&str, LucideIcon); 321] = [
     ("square-m", LucideIcon::SquareLetterM),
     ("square-parking", LucideIcon::SquareLetterP),
     ("square-parking-off", LucideIcon::SquareLetterPOff),
+    ("square-split-horizontal", LucideIcon::SquareAxisVertical),
+    ("square-split-vertical", LucideIcon::SquareAxisHorizontal),
     ("stars", LucideIcon::Sparkles),
     ("stop-circle", LucideIcon::CircleStop),
     ("subtitles", LucideIcon::Captions),
