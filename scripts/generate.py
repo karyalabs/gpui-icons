@@ -12,10 +12,10 @@ import tarfile
 import tempfile
 import tomllib
 
-RELEASE = "1.85.0"
-COMMIT = "a05d1700c9aad259b076faa696107d303823bec5"
+RELEASE = "1.89.0"
+COMMIT = "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a"
 REPOSITORY = "https://github.com/lucide-icons/lucide"
-ICON_COUNT = 2169
+ICON_COUNT = 2181
 # Formerly canonical icons that upstream renamed; each keeps a deprecated const.
 LEGACY = ["accessibility", "album", "archive-restore", "badge-alert", "battery-warning", "bike",
           "bold", "book-alert", "book-marked", "building-2", "circle-alert",
@@ -24,10 +24,12 @@ LEGACY = ["accessibility", "album", "archive-restore", "badge-alert", "battery-w
           "cloud-alert", "copyright", "flip-horizontal-2", "flip-vertical-2", "fold-horizontal",
           "fold-vertical", "heading", "link-2", "link-2-off", "mail-warning",
           "message-circle-warning", "message-square-warning", "music", "music-2", "music-3",
-          "music-4", "octagon-alert", "person-standing", "search-alert", "shield-alert",
+          "music-4", "navigation-2", "navigation-2-off", "octagon-alert", "person-standing",
+          "search-alert", "shield-alert",
           "square-arrow-out-down-left", "square-arrow-out-down-right", "square-arrow-out-up-left",
           "square-arrow-out-up-right", "square-centerline-dashed-horizontal",
           "square-centerline-dashed-vertical", "square-m", "square-parking", "square-parking-off",
+          "square-split-horizontal", "square-split-vertical",
           "trash-2", "triangle-alert", "triangles-centerline-dashed-horizontal",
           "triangles-centerline-dashed-vertical", "unfold-horizontal", "unfold-vertical",
           "unlink", "unlink-2"]

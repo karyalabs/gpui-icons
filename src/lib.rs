@@ -1,6 +1,6 @@
 //! The complete, embedded Lucide icon set for GPUI.
 //!
-//! All canonical icons and aliases come from the pinned Lucide 1.85.0 release.
+//! All canonical icons and aliases come from the pinned Lucide 1.89.0 release.
 //! Native and WASM applications render the same upstream SVG bytes, with no
 //! network requests, font glyphs, or substitute shapes.
 
@@ -162,10 +162,10 @@ mod tests {
         assert_eq!(manifest["schema_version"], 4);
         assert_eq!(manifest["crate"]["version"], env!("CARGO_PKG_VERSION"));
         assert_eq!(manifest["crate"]["gpui_package"], "gpui-pre");
-        assert_eq!(manifest["crate"]["gpui_version"], "=0.3.15");
+        assert_eq!(manifest["crate"]["gpui_version"], "=0.3.16");
         let entries = manifest["icons"].as_array().unwrap();
         let renderer = gpui::SvgRenderer::new(std::sync::Arc::new(LucideAssetSource));
-        assert_eq!(entries.len(), 2169);
+        assert_eq!(entries.len(), 2181);
         assert_eq!(LucideIcon::ALL.len(), entries.len());
         for (icon, entry) in LucideIcon::ALL.into_iter().zip(entries) {
             assert_eq!(icon.canonical_name(), entry["canonical_name"]);
@@ -216,6 +216,11 @@ mod tests {
         assert_eq!(
             LucideIcon::TriangleAlert,
             LucideIcon::TriangleExclamationPoint
+        );
+        assert_eq!(LucideIcon::Navigation2, LucideIcon::NavigationVertical);
+        assert_eq!(
+            LucideIcon::SquareSplitVertical,
+            LucideIcon::SquareAxisHorizontal
         );
         assert!(LucideIcon::from_name("not-an-icon").is_none());
         assert_eq!(LucideIcon::AlarmClock.to_string(), "alarm-clock");
