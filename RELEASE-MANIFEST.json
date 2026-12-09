@@ -2,13 +2,13 @@
   "schema_version": 4,
   "crate": {
     "name": "gpui-icons",
-    "version": "0.9.0",
+    "version": "0.10.0",
     "gpui_package": "gpui-pre",
     "gpui_version": "=0.3.16"
   },
   "generator": {
     "name": "scripts/generate.py",
-    "version": "0.4.0"
+    "version": "0.5.0"
   },
   "upstream": {
     "repository": "https://github.com/lucide-icons/lucide",

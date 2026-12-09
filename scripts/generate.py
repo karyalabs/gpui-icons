@@ -16,6 +16,7 @@ RELEASE = "1.89.0"
 COMMIT = "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a"
 REPOSITORY = "https://github.com/lucide-icons/lucide"
 ICON_COUNT = 2181
+SVG_FOOTER = "</svg>\n"
 # Formerly canonical icons that upstream renamed; each keeps a deprecated const.
 LEGACY = ["accessibility", "album", "archive-restore", "badge-alert", "battery-warning", "bike",
           "bold", "book-alert", "book-marked", "building-2", "circle-alert",
@@ -111,9 +112,20 @@ def generate(archive):
         target = aliases[name]
         code.extend([f"    /// Legacy Lucide name; use `{target}`.", "    #[allow(non_upper_case_globals)]",
                      f"    pub const {variant_name(name)}: Self = Self::{target};"])
-    code.extend(["}", "#[rustfmt::skip]", f"static ICONS: [(&str, &str, &[u8]); {len(names)}] = ["])
-    for name in names:
-        code.append(f'    ("{name}", "icons/lucide/{name}.svg", include_bytes!("../assets/lucide/{name}.svg")),')
+    # Every Lucide SVG opens with the same tag, about a quarter of its bytes:
+    # embed it once, and only each icon's body (src/lib.rs rebuilds the exact
+    # upstream file on first use).
+    svgs = [files[f"icons/{name}.svg"].decode() for name in names]
+    header = re.match(r"<svg[^>]*>", svgs[0]).group(0)
+    bodies = []
+    for name, svg in zip(names, svgs):
+        assert svg.startswith(header) and svg.endswith(SVG_FOOTER), f"Unexpected SVG layout: {name}"
+        bodies.append(svg[len(header):-len(SVG_FOOTER)])
+    code.extend(["}", f"const SVG_HEADER: &str = {json.dumps(header)};",
+                 f"const SVG_FOOTER: &str = {json.dumps(SVG_FOOTER)};",
+                 "#[rustfmt::skip]", f"static ICONS: [(&str, &str, &str); {len(names)}] = ["])
+    for name, body in zip(names, bodies):
+        code.append(f'    ("{name}", "icons/lucide/{name}.svg", {json.dumps(body)}),')
     code.extend(["];", f"static ALIASES: [(&str, LucideIcon); {len(aliases)}] = ["])
     code.extend(f'    ("{name}", LucideIcon::{variant}),' for name, variant in sorted(aliases.items()))
     code.extend(["];", ""])
@@ -124,7 +136,7 @@ def generate(archive):
     manifest = {
         "schema_version": 4,
         "crate": {"name": "gpui-icons", "version": package["package"]["version"], "gpui_package": package["dependencies"]["gpui"]["package"], "gpui_version": package["dependencies"]["gpui"]["version"]},
-        "generator": {"name": "scripts/generate.py", "version": "0.4.0"},
+        "generator": {"name": "scripts/generate.py", "version": "0.5.0"},
         "upstream": {"repository": REPOSITORY, "release": RELEASE, "commit": COMMIT},
         "licenses": {"crate_code": "MIT", "lucide_assets": "ISC with Feather-derived MIT terms", "bundle": "LICENSE and LICENSES/gpui-icons-MIT"},
         "icons": entries,

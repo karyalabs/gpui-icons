@@ -4,7 +4,7 @@
 //! Native and WASM applications render the same upstream SVG bytes, with no
 //! network requests, font glyphs, or substitute shapes.
 
-use std::{borrow::Cow, io};
+use std::{borrow::Cow, io, sync::OnceLock};
 
 use gpui::{AssetSource, Result, SharedString, Svg, svg};
 
@@ -27,9 +27,17 @@ impl LucideIcon {
         ICONS[self as usize].1
     }
 
-    /// Returns the exact upstream SVG bytes embedded in the application.
-    pub const fn svg_bytes(self) -> &'static [u8] {
-        ICONS[self as usize].2
+    /// Returns the exact upstream SVG bytes.
+    ///
+    /// The crate embeds the `<svg>` tag that every icon shares once and each
+    /// icon's body on its own, and joins them the first time an icon is used.
+    pub fn svg_bytes(self) -> &'static [u8] {
+        static JOINED: [OnceLock<&'static [u8]>; LucideIcon::ALL.len()] =
+            [const { OnceLock::new() }; LucideIcon::ALL.len()];
+        JOINED[self as usize].get_or_init(|| {
+            let svg = [SVG_HEADER, ICONS[self as usize].2, SVG_FOOTER].concat();
+            Box::leak(svg.into_boxed_str()).as_bytes()
+        })
     }
 
     /// Looks up a canonical name or an upstream alias, including legacy names.
