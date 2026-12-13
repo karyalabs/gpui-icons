@@ -5,7 +5,26 @@ from Lucide 1.89.0. Every icon uses the original upstream SVG, embedded in your
 application. Native and WASM use the same assets without fetching anything at runtime.
 
 This is a standalone icon library. You can use it with any GPUI application;
-gpuicn is one consumer. It is not affiliated with Lucide.
+[gpuicn](https://github.com/karyalabs/gpuicn) is one consumer. It is not affiliated with Lucide.
+
+[Browse the Lucide catalog](https://karyalabs.dev/gpuicn/icons/) to find an
+icon and copy its Rust name.
+
+<a href="https://karyalabs.dev/gpuicn/icons/">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/house.svg" width="32" height="32" alt="house">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/search.svg" width="32" height="32" alt="search">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/star.svg" width="32" height="32" alt="star">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/user.svg" width="32" height="32" alt="user">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/heart.svg" width="32" height="32" alt="heart">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/camera.svg" width="32" height="32" alt="camera">
+  <br>
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/package.svg" width="32" height="32" alt="package">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/git-branch.svg" width="32" height="32" alt="git-branch">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/settings.svg" width="32" height="32" alt="settings">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/terminal.svg" width="32" height="32" alt="terminal">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/bell.svg" width="32" height="32" alt="bell">
+  <img src="https://raw.githubusercontent.com/karyalabs/gpui-icons/main/assets/lucide/layers.svg" width="32" height="32" alt="layers">
+</a>
 
 ## Install
 
