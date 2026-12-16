@@ -36,9 +36,9 @@ Or add it to `Cargo.toml` yourself:
 
 ```toml
 [dependencies]
-gpui-icons = "0.10.0"
-# The GPUI runtime gpui-icons is built against; GPUI Kit 0.13.0 uses the same one.
-gpui = { package = "gpui-pre", version = "=0.3.16" }
+gpui-icons = "0.11.0"
+# The GPUI runtime gpui-icons is built against; GPUI Kit 1.0.0 uses the same one.
+gpui = "=0.3.0"
 ```
 
 It needs Rust 1.100 or newer and the GPUI runtime described in
@@ -106,9 +106,10 @@ impl<S: AssetSource> AssetSource for AppAssets<S> {
 
 ## Reproducible source
 
-GPUI is pinned to `gpui-pre = 0.3.16`, matching GPUI Kit 0.13.0. Applications can
-use `gpui-kit = "=0.13.0"` or `gpui = { package = "gpui-pre", version = "=0.3.16" }`.
-Do not mix these types with a separate Zed Git dependency.
+GPUI is pinned to the official `gpui = 0.3.0` from
+[zed-industries/gpui](https://github.com/zed-industries/gpui), matching GPUI Kit
+1.0.0. Applications can use `gpui-kit = "=1.0.0"` or `gpui = "=0.3.0"`. Do not mix
+these types with `gpui-pre` or a separate Zed Git dependency.
 
 GPUI Kit has its own Lucide catalog, which is enough for named icons. This crate
 adds alias lookup, search metadata, upstream hashes and an embedded asset source
