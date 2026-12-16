@@ -135,7 +135,7 @@ def generate(archive):
     package = tomllib.loads((ROOT / "Cargo.toml").read_text())
     manifest = {
         "schema_version": 4,
-        "crate": {"name": "gpui-icons", "version": package["package"]["version"], "gpui_package": package["dependencies"]["gpui"]["package"], "gpui_version": package["dependencies"]["gpui"]["version"]},
+        "crate": {"name": "gpui-icons", "version": package["package"]["version"], "gpui_package": gpui.get("package", "gpui") if isinstance(gpui := package["dependencies"]["gpui"], dict) else "gpui", "gpui_version": gpui["version"] if isinstance(gpui, dict) else gpui},
         "generator": {"name": "scripts/generate.py", "version": "0.5.0"},
         "upstream": {"repository": REPOSITORY, "release": RELEASE, "commit": COMMIT},
         "licenses": {"crate_code": "MIT", "lucide_assets": "ISC with Feather-derived MIT terms", "bundle": "LICENSE and LICENSES/gpui-icons-MIT"},
