@@ -37,7 +37,7 @@ Or add it to `Cargo.toml` yourself:
 ```toml
 [dependencies]
 gpui-icons = "0.11.0"
-# The GPUI runtime gpui-icons is built against; GPUI Kit 1.0.0 uses the same one.
+# The GPUI runtime gpui-icons is built against; GPUI Kit 1.x uses the same one.
 gpui = "=0.3.0"
 ```
 
@@ -108,7 +108,8 @@ impl<S: AssetSource> AssetSource for AppAssets<S> {
 
 GPUI is pinned to the official `gpui = 0.3.0` from
 [zed-industries/gpui](https://github.com/zed-industries/gpui), matching GPUI Kit
-1.0.0. Applications can use `gpui-kit = "=1.0.0"` or `gpui = "=0.3.0"`. Do not mix
+1.0.0 to 1.2.0. Applications can use any of those `gpui-kit` releases or
+`gpui = "=0.3.0"`. Do not mix
 these types with `gpui-pre` or a separate Zed Git dependency.
 
 GPUI Kit has its own Lucide catalog, which is enough for named icons. This crate
