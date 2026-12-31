@@ -54,6 +54,13 @@ Rust comes from `rust-toolchain.toml` through rustup. The minimum version is
 
 1. In `scripts/generate.py` set `RELEASE`, `COMMIT` (the release tag's commit) and
    `ICON_COUNT` (the number of `icons/*.svg` files at that commit). Run it.
+
+   ```sh
+   git clone --depth 1 -b 1.89.0 https://github.com/lucide-icons/lucide /tmp/lucide
+   git -C /tmp/lucide rev-parse HEAD      # COMMIT
+   ls /tmp/lucide/icons/*.svg | wc -l     # ICON_COUNT
+   ```
+
 2. It stops when
    - the count is wrong (`Incomplete pinned Lucide set`);
    - a `LEGACY` name is an icon again: take it off the list;
@@ -72,7 +79,7 @@ Rust comes from `rust-toolchain.toml` through rustup. The minimum version is
    Look each one up in `ALIASES` in `src/generated.rs`. With an alias, it was
    renamed: add it to `LEGACY` and generate again. Without one it is gone: that
    needs a new minor version and a line in the release notes.
-4. Update the version, the counts and the commit link in `README.md`, the heading
+4. Update the Lucide version, the counts and the commit link in `README.md`, the heading
    of `src/lib.rs` and the counts in its tests (they also hold the hash of
    `LICENSE`), then run all the commands above.
 
