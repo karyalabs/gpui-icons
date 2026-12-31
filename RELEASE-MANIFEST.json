@@ -12,8 +12,8 @@
   },
   "upstream": {
     "repository": "https://github.com/lucide-icons/lucide",
-    "release": "1.89.0",
-    "commit": "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a"
+    "release": "1.98.0",
+    "commit": "6f86565e1bb5cd31eac606e87aa40369bf71b652"
   },
   "licenses": {
     "crate_code": "MIT",
@@ -2923,6 +2923,46 @@
       ]
     },
     {
+      "canonical_name": "arrows-out-vertical-in-horizontal",
+      "rust_name": "LucideIcon::ArrowsOutVerticalInHorizontal",
+      "asset_path": "icons/lucide/arrows-out-vertical-in-horizontal.svg",
+      "upstream_svg_path": "icons/arrows-out-vertical-in-horizontal.svg",
+      "upstream_json_path": "icons/arrows-out-vertical-in-horizontal.json",
+      "svg_sha256": "1c9d61bc2f74adf84406b3d99a6c5c9b1e8779172ca94fbc82de40dbcf609a17",
+      "json_sha256": "b97bf8e3e5c64f35dbc0d9d43e6da8b374edb3cfff761452c49e939eedd31b93",
+      "contributors": [
+        "danielbayley",
+        "Carl-Lambert"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$group:collapse",
+        "$group:expand",
+        "$group:enter",
+        "$group:exit",
+        "router",
+        "routing",
+        "network",
+        "traffic",
+        "gateway",
+        "inbound",
+        "outbound",
+        "redirect",
+        "forwarding",
+        "junction",
+        "switch",
+        "resize",
+        "column",
+        "row",
+        "panel"
+      ],
+      "categories": [
+        "arrows",
+        "connectivity"
+      ]
+    },
+    {
       "canonical_name": "arrows-to-axis-dashed-horizontal",
       "rust_name": "LucideIcon::ArrowsToAxisDashedHorizontal",
       "asset_path": "icons/lucide/arrows-to-axis-dashed-horizontal.svg",
@@ -3936,6 +3976,31 @@
       ]
     },
     {
+      "canonical_name": "badge-off",
+      "rust_name": "LucideIcon::BadgeOff",
+      "asset_path": "icons/lucide/badge-off.svg",
+      "upstream_svg_path": "icons/badge-off.svg",
+      "upstream_json_path": "icons/badge-off.json",
+      "svg_sha256": "35432cc30af620cd6f84f3b29677be686155ba2b57649b07f4651bb69cb69509",
+      "json_sha256": "aee3c9978b49a0c983bfa1ed33126376fa6e6404594037a7be9820ac503ec7ae",
+      "contributors": [
+        "ScarletBytesDev",
+        "ericfennis"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:badge",
+        "$group:off",
+        "unverified",
+        "revoked",
+        "removed"
+      ],
+      "categories": [
+        "$extends:badge"
+      ]
+    },
+    {
       "canonical_name": "badge-percent",
       "rust_name": "LucideIcon::BadgePercent",
       "asset_path": "icons/lucide/badge-percent.svg",
@@ -4461,15 +4526,42 @@
       ]
     },
     {
+      "canonical_name": "banknote-arrow-bend-up-left",
+      "rust_name": "LucideIcon::BanknoteArrowBendUpLeft",
+      "asset_path": "icons/lucide/banknote-arrow-bend-up-left.svg",
+      "upstream_svg_path": "icons/banknote-arrow-bend-up-left.svg",
+      "upstream_json_path": "icons/banknote-arrow-bend-up-left.json",
+      "svg_sha256": "e60e2b4100a892fced3be2c0abe3e2087293367f91996f1de71689b04455f36d",
+      "json_sha256": "d265dff5b81a587c761e4f2a8c0820071a5bdbea0fc149a970c944f6b6a55767",
+      "contributors": [
+        "kamaslau"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:banknote",
+        "$group:direction-up-left",
+        "refund",
+        "cashback",
+        "transfer",
+        "reimbursement",
+        "reversal",
+        "money back"
+      ],
+      "categories": [
+        "$extends:banknote"
+      ]
+    },
+    {
       "canonical_name": "banknote-arrow-down",
       "rust_name": "LucideIcon::BanknoteArrowDown",
       "asset_path": "icons/lucide/banknote-arrow-down.svg",
       "upstream_svg_path": "icons/banknote-arrow-down.svg",
       "upstream_json_path": "icons/banknote-arrow-down.json",
       "svg_sha256": "1f78b83dd9b1212fd461b866eba14371cedcaacce3c13c38e877853570a1562a",
-      "json_sha256": "d76dce8f27ba34c6c870d84b7cf65533795f871342a063ad0c6bcc48b9a1bb8c",
+      "json_sha256": "16669f2eb318ff33a1266dbcc14ec7aa1bcc011f19a96bff1a903c9674c171bd",
       "contributors": [
-        "AnnaSasDev",
+        "ScarletBytesDev",
         "joffx",
         "ericfennis",
         "mittalyashu"
@@ -4499,9 +4591,9 @@
       "upstream_svg_path": "icons/banknote-arrow-up.svg",
       "upstream_json_path": "icons/banknote-arrow-up.json",
       "svg_sha256": "95048c13687c79416b524f5152541a661f412610a963bc0972834ff1142ef8b3",
-      "json_sha256": "4990302a0c1a4b92160acbea84e4c0a9638fae169190c7548d68abb00ed5481c",
+      "json_sha256": "80f62765037deadc0791ac898862e2403a73c168b89202e93986ff1489ca7071",
       "contributors": [
-        "AnnaSasDev",
+        "ScarletBytesDev",
         "joffx",
         "ericfennis",
         "mittalyashu"
@@ -4557,9 +4649,9 @@
       "upstream_svg_path": "icons/banknote-x.svg",
       "upstream_json_path": "icons/banknote-x.json",
       "svg_sha256": "6c7fa312d5974eeee516b78de311476a45a995d8d916d1038826b7c9398b6553",
-      "json_sha256": "60eea24146b5a7bf30d07c3fd55fcb9865489c7846e18846cadf00f7fbd9844b",
+      "json_sha256": "2162dad10e8b073d2d5bc72760f2290b9f5860ad99f2704848d4801f2ca0fb63",
       "contributors": [
-        "AnnaSasDev",
+        "ScarletBytesDev",
         "joffx",
         "ericfennis",
         "mittalyashu"
@@ -5646,6 +5738,37 @@
       ]
     },
     {
+      "canonical_name": "big-wave",
+      "rust_name": "LucideIcon::BigWave",
+      "asset_path": "icons/lucide/big-wave.svg",
+      "upstream_svg_path": "icons/big-wave.svg",
+      "upstream_json_path": "icons/big-wave.json",
+      "svg_sha256": "8f3e004126a530e69a7a2211b442f3f7cae2fb948501f0aa1e8fae0e95ce7f2c",
+      "json_sha256": "d8f292a596403500c88875c6aa4d47f334bd7a908a320bc3a2bb2456fc6ea4d7",
+      "contributors": [
+        "ericfennis"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "tsunami",
+        "water",
+        "sea",
+        "ocean",
+        "surf",
+        "swell",
+        "tide",
+        "coast",
+        "flood",
+        "disaster",
+        "hazard"
+      ],
+      "categories": [
+        "weather",
+        "nature"
+      ]
+    },
+    {
       "canonical_name": "binary",
       "rust_name": "LucideIcon::Binary",
       "asset_path": "icons/lucide/binary.svg",
@@ -5799,7 +5922,7 @@
       "asset_path": "icons/lucide/bitcoin.svg",
       "upstream_svg_path": "icons/bitcoin.svg",
       "upstream_json_path": "icons/bitcoin.json",
-      "svg_sha256": "06b712f3f84ff12bb1078a7e68d51e14edda095ae7a93c925579565801d7c297",
+      "svg_sha256": "39276d68ac46a7e48a19498d50e0dbebcabc9abf2208e6adaf1a5a9a2a611b89",
       "json_sha256": "dc0d79b728572e0a422e2906cb875c3d4c6677f2a6b31b98f7a3481764ef28fb",
       "contributors": [
         "ericfennis",
@@ -9273,6 +9396,68 @@
       ]
     },
     {
+      "canonical_name": "calendar-day-first",
+      "rust_name": "LucideIcon::CalendarDayFirst",
+      "asset_path": "icons/lucide/calendar-day-first.svg",
+      "upstream_svg_path": "icons/calendar-day-first.svg",
+      "upstream_json_path": "icons/calendar-day-first.json",
+      "svg_sha256": "d98f7e54038f6f7663a354daac8f7ab7679ad2ec623b56bce7f1eeec31597147",
+      "json_sha256": "12564aa72e160c9bb2b2f5817438611d7f6950c1893d0adea27845102fd61045",
+      "contributors": [
+        "ericfennis"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:calendar",
+        "start",
+        "beginning",
+        "week",
+        "weekday",
+        "monday",
+        "sunday",
+        "schedule",
+        "range",
+        "period"
+      ],
+      "categories": [
+        "$extends:calendar"
+      ]
+    },
+    {
+      "canonical_name": "calendar-day-last",
+      "rust_name": "LucideIcon::CalendarDayLast",
+      "asset_path": "icons/lucide/calendar-day-last.svg",
+      "upstream_svg_path": "icons/calendar-day-last.svg",
+      "upstream_json_path": "icons/calendar-day-last.json",
+      "svg_sha256": "ed1196919df3388093d6d145f45fe16f6f57a62cd294158a4b655a4fdf9b3ad6",
+      "json_sha256": "d0a8ddc9206372f87908a504ef6b8635617e6961cb8ff4beae5530b8ad1185f8",
+      "contributors": [
+        "ericfennis"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:calendar",
+        "end",
+        "final",
+        "week",
+        "weekday",
+        "saturday",
+        "sunday",
+        "deadline",
+        "schedule",
+        "range",
+        "period",
+        "last day",
+        "month end",
+        "billing cycle"
+      ],
+      "categories": [
+        "$extends:calendar"
+      ]
+    },
+    {
       "canonical_name": "calendar-days",
       "rust_name": "LucideIcon::CalendarDays",
       "asset_path": "icons/lucide/calendar-days.svg",
@@ -9293,6 +9478,34 @@
       ],
       "categories": [
         "$extends:calendar"
+      ]
+    },
+    {
+      "canonical_name": "calendar-dot",
+      "rust_name": "LucideIcon::CalendarDot",
+      "asset_path": "icons/lucide/calendar-dot.svg",
+      "upstream_svg_path": "icons/calendar-dot.svg",
+      "upstream_json_path": "icons/calendar-dot.json",
+      "svg_sha256": "48036bcd13c18c48384a6f1d6bed4b7b8fc885ee075e7ce0ccae34d04f8542f1",
+      "json_sha256": "d93470d909995490b27bdad724efa061d32e5b2d87ad7231fae62884f0ef8fe6",
+      "contributors": [
+        "ericfennis"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:calendar",
+        "$group:dot",
+        "reminder",
+        "upcoming",
+        "appointment",
+        "invitation",
+        "schedule",
+        "agenda"
+      ],
+      "categories": [
+        "$extends:calendar",
+        "notifications"
       ]
     },
     {
@@ -10114,6 +10327,37 @@
       ]
     },
     {
+      "canonical_name": "car-plug",
+      "rust_name": "LucideIcon::CarPlug",
+      "asset_path": "icons/lucide/car-plug.svg",
+      "upstream_svg_path": "icons/car-plug.svg",
+      "upstream_json_path": "icons/car-plug.json",
+      "svg_sha256": "c50076714c3da925cec24e6b3501ece79a97f3b3897a53ab9b30a6d61fba5367",
+      "json_sha256": "6061cac201a769039b7156144d275022715ec5cc31e9ad4f36b5acf9b2174a16",
+      "contributors": [
+        "$extends:car"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:car",
+        "electric",
+        "ev",
+        "hybrid",
+        "charging",
+        "charge",
+        "charger",
+        "cable",
+        "connector",
+        "power",
+        "electricity",
+        "energy"
+      ],
+      "categories": [
+        "$extends:car"
+      ]
+    },
+    {
       "canonical_name": "car-taxi-front",
       "rust_name": "LucideIcon::CarTaxiFront",
       "asset_path": "icons/lucide/car-taxi-front.svg",
@@ -10130,6 +10374,36 @@
       "tags": [
         "$extends:car",
         "cab"
+      ],
+      "categories": [
+        "$extends:car"
+      ]
+    },
+    {
+      "canonical_name": "car-zap",
+      "rust_name": "LucideIcon::CarZap",
+      "asset_path": "icons/lucide/car-zap.svg",
+      "upstream_svg_path": "icons/car-zap.svg",
+      "upstream_json_path": "icons/car-zap.json",
+      "svg_sha256": "260ba3d2e079a670a6fc509f097d498b925479564132b3788462f885f5ee4ab9",
+      "json_sha256": "2ed3560130ac01b3102dd5c848fdaa477d3ca1064a10cdebb0587bf00518dba5",
+      "contributors": [
+        "$extends:car"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:car",
+        "electric",
+        "ev",
+        "hybrid",
+        "charging",
+        "charge",
+        "battery",
+        "power",
+        "electricity",
+        "energy",
+        "sustainability"
       ],
       "categories": [
         "$extends:car"
@@ -13421,6 +13695,40 @@
       ]
     },
     {
+      "canonical_name": "circle-dollar-sign-off",
+      "rust_name": "LucideIcon::CircleDollarSignOff",
+      "asset_path": "icons/lucide/circle-dollar-sign-off.svg",
+      "upstream_svg_path": "icons/circle-dollar-sign-off.svg",
+      "upstream_json_path": "icons/circle-dollar-sign-off.json",
+      "svg_sha256": "b140dad6394db8946f101748bb69c42dc157a6df3fbb706930b8226f98eec4e7",
+      "json_sha256": "abab563d83e7c02817a50c27b29f02c1d5897d32ea7a2a514104a43759b36e58",
+      "contributors": [
+        "felipeajzanetti"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:circle-dollar-sign",
+        "$group:off",
+        "remove",
+        "exit",
+        "symbol",
+        "zero",
+        "record",
+        "shape",
+        "wallet",
+        "frozen",
+        "withdrawal",
+        "limit",
+        "premium",
+        "free",
+        "no cost"
+      ],
+      "categories": [
+        "$extends:circle-dollar-sign"
+      ]
+    },
+    {
       "canonical_name": "circle-dot",
       "rust_name": "LucideIcon::CircleDot",
       "asset_path": "icons/lucide/circle-dot.svg",
@@ -13675,7 +13983,7 @@
       "upstream_svg_path": "icons/circle-fading-play.svg",
       "upstream_json_path": "icons/circle-fading-play.json",
       "svg_sha256": "7258cb06525a32c713d8e5bdc5c63742f67f77d0227ac39246a18156fcd2a497",
-      "json_sha256": "d34f30aa53484f17fdfc3481cd44ea51082b992288d5a1fe210b26909d8ffd7d",
+      "json_sha256": "6ab55fe198428129dc9e445859479b46029ef37227e53a0cbd83a4206846044a",
       "contributors": [
         "tatianatsiguleva",
         "jordan808",
@@ -13698,11 +14006,16 @@
         "teaser",
         "clip",
         "short form",
-        "vertical video"
+        "vertical video",
+        "live photo",
+        "motion photo",
+        "moving photo",
+        "photo"
       ],
       "categories": [
         "multimedia",
-        "social"
+        "social",
+        "photography"
       ]
     },
     {
@@ -15076,6 +15389,36 @@
       ]
     },
     {
+      "canonical_name": "circle-small-off",
+      "rust_name": "LucideIcon::CircleSmallOff",
+      "asset_path": "icons/lucide/circle-small-off.svg",
+      "upstream_svg_path": "icons/circle-small-off.svg",
+      "upstream_json_path": "icons/circle-small-off.json",
+      "svg_sha256": "bab9d64c2cb91258096ddf51dcf69b04ee73a9dc96aeef6f9b73d8ac9676573c",
+      "json_sha256": "620e0fdf85d6feef53b554548d089d4815580ac7c216949de636b339376dd036",
+      "contributors": [
+        "jamiemlaw",
+        "rrod497"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:circle-small",
+        "$group:off",
+        "dot",
+        "point",
+        "node",
+        "breakpoint",
+        "toggle",
+        "mute",
+        "diameter"
+      ],
+      "categories": [
+        "shapes",
+        "development"
+      ]
+    },
+    {
       "canonical_name": "circle-speed-lines",
       "rust_name": "LucideIcon::CircleSpeedLines",
       "asset_path": "icons/lucide/circle-speed-lines.svg",
@@ -15256,6 +15599,46 @@
       "categories": [
         "math",
         "notifications"
+      ]
+    },
+    {
+      "canonical_name": "circles-small",
+      "rust_name": "LucideIcon::CirclesSmall",
+      "asset_path": "icons/lucide/circles-small.svg",
+      "upstream_svg_path": "icons/circles-small.svg",
+      "upstream_json_path": "icons/circles-small.json",
+      "svg_sha256": "66a8fdbb2ff06e156d125490a766cf48db4be9a52098ef2410eeb215df5982cc",
+      "json_sha256": "4a38392085d906d4a39afc92633b4a09fe1f5f8b0c20bda10ef597a60f87ba08",
+      "contributors": [
+        "jamiemlaw",
+        "rrod497"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "shape",
+        "coins",
+        "cash",
+        "money",
+        "bullet",
+        "dot",
+        "point",
+        "node",
+        "breakpoint",
+        "collection",
+        "composition",
+        "tokens",
+        "merge",
+        "group",
+        "overlap",
+        "intersection",
+        "venn",
+        "diagram",
+        "multiple"
+      ],
+      "categories": [
+        "shapes",
+        "development"
       ]
     },
     {
@@ -16231,6 +16614,37 @@
       ]
     },
     {
+      "canonical_name": "clock-x",
+      "rust_name": "LucideIcon::ClockX",
+      "asset_path": "icons/lucide/clock-x.svg",
+      "upstream_svg_path": "icons/clock-x.svg",
+      "upstream_json_path": "icons/clock-x.json",
+      "svg_sha256": "332bd404dbeff679dc23243d02c4a747cc59f08087d87df3fc1c1c1e35359282",
+      "json_sha256": "7fc317d5be0510a39a1b907792cc020f4a5ebd4ecf1799239751ddb35ca9146f",
+      "contributors": [
+        "$extends:clock",
+        "lafata-basso"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:clock",
+        "$group:x",
+        "expire",
+        "expired",
+        "expiry",
+        "expiration",
+        "timeout",
+        "timed out",
+        "invalid",
+        "session",
+        "reservation"
+      ],
+      "categories": [
+        "$extends:clock"
+      ]
+    },
+    {
       "canonical_name": "closed-caption",
       "rust_name": "LucideIcon::ClosedCaption",
       "asset_path": "icons/lucide/closed-caption.svg",
@@ -16260,6 +16674,41 @@
       "categories": [
         "accessibility",
         "multimedia"
+      ]
+    },
+    {
+      "canonical_name": "clothes-iron",
+      "rust_name": "LucideIcon::ClothesIron",
+      "asset_path": "icons/lucide/clothes-iron.svg",
+      "upstream_svg_path": "icons/clothes-iron.svg",
+      "upstream_json_path": "icons/clothes-iron.json",
+      "svg_sha256": "c509be3e6cf9972c79d1ed2d0a13e4cd7b1f1716a8bc1664ce33bafd0d7cedc2",
+      "json_sha256": "47828c17eb53687f3339fb5465c4b3bdbd5ac00557e0edc1a004dd26dc725b67",
+      "contributors": [
+        "ithril-dev",
+        "karsa-mistmere",
+        "danielbayley"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "ironing",
+        "flat iron",
+        "laundry",
+        "press",
+        "wrinkles",
+        "hotel",
+        "hospitality",
+        "housekeeping",
+        "room service",
+        "amenities",
+        "accommodation",
+        "dry cleaning"
+      ],
+      "categories": [
+        "home",
+        "tools",
+        "travel"
       ]
     },
     {
@@ -18526,9 +18975,9 @@
       "upstream_svg_path": "icons/cupcake.svg",
       "upstream_json_path": "icons/cupcake.json",
       "svg_sha256": "925a4fe2167d2a80576bea701ac50feb6749d7832797324ab238c3f697cc1f02",
-      "json_sha256": "89c725352d422796ab5467664ce7d2041649d09f47a7aa37703cc42603f3e81e",
+      "json_sha256": "23bc411c6b751cdfa1c08402caf104362c13879724e73552a5661ee38e53a875",
       "contributors": [
-        "AnnaSasDev",
+        "ScarletBytesDev",
         "briz123",
         "ajokt123",
         "rrod497",
@@ -18606,9 +19055,9 @@
       "upstream_svg_path": "icons/dam.svg",
       "upstream_json_path": "icons/dam.json",
       "svg_sha256": "9dc3895c24bbe53aeac3d618951a00459c10d516709350d479cc76ea1191d36e",
-      "json_sha256": "185ac21cfe5b70a7c9dd037a856cfa82e167e48e19fa1b1e7daee7498701ce72",
+      "json_sha256": "de1b732fafd36a10b1420e2654714ca7e1d2ed5b455c41a34d71b01df92967cb",
       "contributors": [
-        "AnnaSasDev"
+        "ScarletBytesDev"
       ],
       "aliases": [],
       "deprecated": false,
@@ -18944,9 +19393,9 @@
       "upstream_svg_path": "icons/decimals-arrow-left.svg",
       "upstream_json_path": "icons/decimals-arrow-left.json",
       "svg_sha256": "416fc7b6c99d08ec606848f00f2b8ad0336e6eb7f483bd1242687bd68f8b135b",
-      "json_sha256": "750c41784ea16ad7ca1f15a4a17e6e4b78950b1531216af7e1434df4c8b0dcde",
+      "json_sha256": "f588dc785df1313cbad3a8abd1d71b3f747f16ad0a66f0a695fa3dd7b1c314fd",
       "contributors": [
-        "AnnaSasDev",
+        "ScarletBytesDev",
         "karsa-mistmere"
       ],
       "aliases": [],
@@ -18978,9 +19427,9 @@
       "upstream_svg_path": "icons/decimals-arrow-right.svg",
       "upstream_json_path": "icons/decimals-arrow-right.json",
       "svg_sha256": "5b14fe475eba1c01db660f4d53e806087e5ebbdb63bdaf76169d050e5e95aa3e",
-      "json_sha256": "6d05a8b37e2c2a78c7d6074422c4ac0569ef0ee6b06f589514a0b5136b1db017",
+      "json_sha256": "1e43b237e2af41e0d4d994473374beacaac4e93f83e0e8902c00cba1e296f0f8",
       "contributors": [
-        "AnnaSasDev",
+        "ScarletBytesDev",
         "karsa-mistmere"
       ],
       "aliases": [],
@@ -20462,6 +20911,41 @@
       ]
     },
     {
+      "canonical_name": "duck",
+      "rust_name": "LucideIcon::Duck",
+      "asset_path": "icons/lucide/duck.svg",
+      "upstream_svg_path": "icons/duck.svg",
+      "upstream_json_path": "icons/duck.json",
+      "svg_sha256": "031f9745cf450d476daebf917b002ded56c7d1892f2107c3186886f14c586c30",
+      "json_sha256": "1fe4977aab96b1dffa3e6380f8769676b396d8701beb94ffb9f09f2105c1f781",
+      "contributors": [
+        "rrod497",
+        "kemie"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "waterfowl",
+        "quack",
+        "feather",
+        "swan",
+        "mallard",
+        "duvet",
+        "nature",
+        "ducky",
+        "rubber duck",
+        "wildlife",
+        "animal",
+        "bird",
+        "fowl",
+        "avian"
+      ],
+      "categories": [
+        "animals",
+        "development"
+      ]
+    },
+    {
       "canonical_name": "dumbbell",
       "rust_name": "LucideIcon::Dumbbell",
       "asset_path": "icons/lucide/dumbbell.svg",
@@ -20745,6 +21229,46 @@
         "brunch",
         "morning",
         "easter"
+      ],
+      "categories": [
+        "food-beverage",
+        "animals"
+      ]
+    },
+    {
+      "canonical_name": "egg-crack",
+      "rust_name": "LucideIcon::EggCrack",
+      "asset_path": "icons/lucide/egg-crack.svg",
+      "upstream_svg_path": "icons/egg-crack.svg",
+      "upstream_json_path": "icons/egg-crack.json",
+      "svg_sha256": "74bc1bb0772edd4ee3d4f273471820e4a9096ab27fe7c985631e04e0c44cbfc5",
+      "json_sha256": "8e02687914fbe60c5cf4576fb3d93ce7ff48fe7f37e769dbcab8a8a648c28be1",
+      "contributors": [
+        "mittalyashu",
+        "Andreto",
+        "ericfennis",
+        "jamiemlaw",
+        "rrod497"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:egg",
+        "life",
+        "chick",
+        "poultry",
+        "oval",
+        "break",
+        "fragile",
+        "damaged",
+        "broken",
+        "cooking",
+        "recipe",
+        "baking",
+        "farm",
+        "surprise",
+        "reveal",
+        "reward"
       ],
       "categories": [
         "food-beverage",
@@ -22028,7 +22552,7 @@
       "upstream_svg_path": "icons/file-archive.svg",
       "upstream_json_path": "icons/file-archive.json",
       "svg_sha256": "203682f219d2f51c1a9e43c9b74c045ceae1b4f72c016a11e3670edee6725999",
-      "json_sha256": "1a1377cbf7834a8829c92e027821923c02ffe6ab44bec48ee22eff26d4e4d5ec",
+      "json_sha256": "e455bfee1df7414d393db4d797b40153a367835ed94913ad15e26463c576d5de",
       "contributors": [
         "karsa-mistmere",
         "danielbayley",
@@ -22038,9 +22562,7 @@
       "deprecated": false,
       "tags": [
         "$extends:file",
-        "zip",
-        "package",
-        "archive"
+        "$group:archive"
       ],
       "categories": [
         "$extends:file"
@@ -22405,7 +22927,7 @@
       "upstream_svg_path": "icons/file-code.svg",
       "upstream_json_path": "icons/file-code.json",
       "svg_sha256": "8ac619671f53653a483c2d5e2e6afe6d009c3198918cf76632e2cb4abf0d6721",
-      "json_sha256": "8fa045760d1b9027db3f17933ebd1c4005bc22ef2647970306c6512b44c575da",
+      "json_sha256": "01dcc355e2e5603be74cb69e646456e15629d34e106fb012e5cd295ebdf76161",
       "contributors": [
         "ericfennis",
         "karsa-mistmere",
@@ -22421,7 +22943,8 @@
         "html",
         "xml",
         "property list",
-        "plist"
+        "plist",
+        "source"
       ],
       "categories": [
         "$extends:file",
@@ -22435,7 +22958,7 @@
       "upstream_svg_path": "icons/file-code-corner.svg",
       "upstream_json_path": "icons/file-code-corner.json",
       "svg_sha256": "a0d8e44b96d6d4098833404cba4c3fbecb30249bbda97db3c61f93f5f9b9ca25",
-      "json_sha256": "13b50c62e979efebf5f8dc127105d0b97d0d2736c0aa3040d1f78c034da212c8",
+      "json_sha256": "bb8a37e677e80ad1dfb6c9b0f232a5a84882e7faaf598a34f1ebb3066639092a",
       "contributors": [
         "danielbayley",
         "ericfennis",
@@ -22450,8 +22973,7 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:file-code",
-        "$extends:code"
+        "$extends:file-code"
       ],
       "categories": [
         "$extends:file-code"
@@ -22705,7 +23227,7 @@
       "upstream_svg_path": "icons/file-input.svg",
       "upstream_json_path": "icons/file-input.json",
       "svg_sha256": "286250ae0adb2ac33d72b3a48bfacc7a69e48926e9b8258e1e2dac29315f4476",
-      "json_sha256": "b9d79b82a01126c1a9b9e8c0d1f9e22f6d20e327b68bb169a84e692ddbe25a4c",
+      "json_sha256": "840f9bd88fec21898a08943a1891c1abc231a07ff34ae1aa49ed8491e47d7e5d",
       "contributors": [
         "Andreto",
         "ericfennis",
@@ -22715,7 +23237,8 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:file"
+        "$extends:file",
+        "$group:enter"
       ],
       "categories": [
         "$extends:file"
@@ -22875,7 +23398,7 @@
       "upstream_svg_path": "icons/file-output.svg",
       "upstream_json_path": "icons/file-output.json",
       "svg_sha256": "a2b96d9d364eaa928ca7de3759fbceee062904fac1cc07c44138546bafd8d83d",
-      "json_sha256": "87620b174e79f5afa65f421f0ae7c3bfeeff5e433e1867ebfbfbe465dc98fbe0",
+      "json_sha256": "86f3f9e3aab0780524834306fbd1eeefc1b6517a02eac95cdf9e636b8334e9cc",
       "contributors": [
         "Andreto",
         "ericfennis",
@@ -22886,7 +23409,8 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:file"
+        "$extends:file",
+        "$group:exit"
       ],
       "categories": [
         "$extends:file"
@@ -22928,7 +23452,7 @@
       "upstream_svg_path": "icons/file-pen-line.svg",
       "upstream_json_path": "icons/file-pen-line.json",
       "svg_sha256": "a5eb2fceab005296a3d2240396869db01c86292e95207eeef65bb11166ec9a3e",
-      "json_sha256": "d9d67bfc0955df48774ea23ab445ae0f1d93d7f445a92fbbafadf7b8c32a8c82",
+      "json_sha256": "0e35aefecf0e672f5e407120f29409894166b47b05b61ad784751108184feb20",
       "contributors": [
         "karsa-mistmere",
         "jguddas",
@@ -22943,8 +23467,7 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:file-pen",
-        "$group:pen"
+        "$extends:file-pen"
       ],
       "categories": [
         "$extends:file-pen"
@@ -22957,7 +23480,7 @@
       "upstream_svg_path": "icons/file-play.svg",
       "upstream_json_path": "icons/file-play.json",
       "svg_sha256": "574edd438b755c55cb4cd05abac462ccdd51876686ad2b2f01572364dd95cd38",
-      "json_sha256": "88d442724c1dd5f57b274f91d9b021f97def9f4e9a466afc42be318279e59554",
+      "json_sha256": "20807ad67529fb2800f116877bcaed09025eca631e46c03ed9e00a6f04b875ad",
       "contributors": [
         "karsa-mistmere",
         "danielbayley"
@@ -22978,7 +23501,8 @@
         "film"
       ],
       "categories": [
-        "$extends:file"
+        "$extends:file",
+        "multimedia"
       ]
     },
     {
@@ -23123,7 +23647,7 @@
       "upstream_svg_path": "icons/file-search-corner.svg",
       "upstream_json_path": "icons/file-search-corner.json",
       "svg_sha256": "4830c66d8d8b4218a9945b6f2673942bb79e4638fa5fb4df051d61e3a9629a85",
-      "json_sha256": "debf219f8ac63fcf2e4b984e6f0e6d6c5035c182659364547eee1662ba671712",
+      "json_sha256": "e577e8dab84c6657a25d45f7ab7157c1ac7b9c2f117d67b54a5d19e2331a9881",
       "contributors": [
         "karsa-mistmere",
         "danielbayley"
@@ -23137,8 +23661,7 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:file-search",
-        "$group:search"
+        "$extends:file-search"
       ],
       "categories": [
         "$extends:file-search"
@@ -23183,7 +23706,7 @@
       "upstream_svg_path": "icons/file-sliders.svg",
       "upstream_json_path": "icons/file-sliders.json",
       "svg_sha256": "ce168f841e5c0d68733768acea7aac4d20dabb6bee31a6582027fd2eb1850edc",
-      "json_sha256": "c1d1493202de28aa9a839e4bb988400c2351ef4b889e3d7bf1806c02d01b0c35",
+      "json_sha256": "3e19d60f09d8587fb0c00423475ceee1248389b86b67cfdcf55da1de849cb10c",
       "contributors": [
         "danielbayley"
       ],
@@ -23192,16 +23715,11 @@
       "tags": [
         "$extends:file",
         "$extends:sliders-horizontal",
-        "cogged",
-        "gear",
-        "mechanical",
-        "machinery",
         "configuration",
         "preferences",
         "system",
         "admin",
-        "edit",
-        "executable"
+        "edit"
       ],
       "categories": [
         "$extends:file",
@@ -23569,7 +24087,7 @@
       "upstream_svg_path": "icons/file-x-corner.svg",
       "upstream_json_path": "icons/file-x-corner.json",
       "svg_sha256": "d5e66ee5f7e8a515a77ae89efb483cb3f814a1ccb0800fd0cec0759209e35a45",
-      "json_sha256": "03d95972f80751736c57a29018614e917937e7057760f23687066af4180043c5",
+      "json_sha256": "add1e0b2732d8f649dbe95fd228dfe092bee1fcb56079558d832a64cd78843ef",
       "contributors": [
         "ericfennis",
         "danielbayley"
@@ -23583,8 +24101,7 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:file-x",
-        "$group:x"
+        "$extends:file-x"
       ],
       "categories": [
         "$extends:file-x"
@@ -24274,7 +24791,7 @@
       "upstream_svg_path": "icons/folder-archive.svg",
       "upstream_json_path": "icons/folder-archive.json",
       "svg_sha256": "65245230483d9a21bc75bb2e70021022b5c5ca1cb44bbb3135cca5c1ef6e717e",
-      "json_sha256": "b0b74093afc1dfa11329f5b4cc72fa589a694b6e41ad01baf1fbbe6eed1dd79a",
+      "json_sha256": "42adbda550e434e1eb172aa58dce5ae4fc38a38c70f995004f07b21740759471",
       "contributors": [
         "karsa-mistmere",
         "jguddas"
@@ -24283,9 +24800,7 @@
       "deprecated": false,
       "tags": [
         "$extends:folder",
-        "archive",
-        "zip",
-        "package"
+        "$group:archive"
       ],
       "categories": [
         "$extends:folder"
@@ -24328,6 +24843,43 @@
       ],
       "categories": [
         "$extends:folder"
+      ]
+    },
+    {
+      "canonical_name": "folder-box",
+      "rust_name": "LucideIcon::FolderBox",
+      "asset_path": "icons/lucide/folder-box.svg",
+      "upstream_svg_path": "icons/folder-box.svg",
+      "upstream_json_path": "icons/folder-box.json",
+      "svg_sha256": "62eba9a73075c9b552a60da3984edccf2ada0ac0e9bae28532d0b7c0ea2a7e09",
+      "json_sha256": "7c11a457dc43b69a2796e72aa181bd6a21acc1a3ebaf63d618143f5ac4f0eab2",
+      "contributors": [
+        "michaelsogos",
+        "colebemis",
+        "csandman",
+        "ericfennis",
+        "karsa-mistmere",
+        "wojtekmaj"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:folder",
+        "cube",
+        "3d",
+        "model",
+        "asset",
+        "object",
+        "package",
+        "archive",
+        "isometric",
+        "cad",
+        "blueprint"
+      ],
+      "categories": [
+        "$extends:folder",
+        "design",
+        "development"
       ]
     },
     {
@@ -24596,7 +25148,7 @@
       "upstream_svg_path": "icons/folder-input.svg",
       "upstream_json_path": "icons/folder-input.json",
       "svg_sha256": "12885205c032062bcea0a7ffe1e2f1ae085c9595dfee4f3701a8d0bb4c828874",
-      "json_sha256": "b3323328af470b87bd69b02d6e695235020cef07e2343f69795be0c12fb5bec0",
+      "json_sha256": "2ecd5bfb74a92211be1a777994884a9cf877f24f25d9b16d0a4ebec8f3234ab4",
       "contributors": [
         "karsa-mistmere",
         "jguddas"
@@ -24605,8 +25157,7 @@
       "deprecated": false,
       "tags": [
         "$extends:folder",
-        "import",
-        "export"
+        "$group:enter"
       ],
       "categories": [
         "$extends:folder"
@@ -24756,6 +25307,33 @@
       ]
     },
     {
+      "canonical_name": "folder-off",
+      "rust_name": "LucideIcon::FolderOff",
+      "asset_path": "icons/lucide/folder-off.svg",
+      "upstream_svg_path": "icons/folder-off.svg",
+      "upstream_json_path": "icons/folder-off.json",
+      "svg_sha256": "b02b10ed9a74789ad79d92670d8cede88ef9eafb689eaf1398117524625fb746",
+      "json_sha256": "d5859dd56c14cbc75618f596942df892fe85fc3c252561b03df91ac534bacf9a",
+      "contributors": [
+        "$extends:folder",
+        "cr7pt0gr4ph7"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:folder",
+        "$group:off",
+        "exclude",
+        "ignore",
+        "ungrouped",
+        "unassigned",
+        "unfiled"
+      ],
+      "categories": [
+        "$extends:folder"
+      ]
+    },
+    {
       "canonical_name": "folder-open",
       "rust_name": "LucideIcon::FolderOpen",
       "asset_path": "icons/lucide/folder-open.svg",
@@ -24808,7 +25386,7 @@
       "upstream_svg_path": "icons/folder-output.svg",
       "upstream_json_path": "icons/folder-output.json",
       "svg_sha256": "69d06bfc173e754c92b18065a17b633bafa33e318cabb5f11bb456233eefe6ab",
-      "json_sha256": "b3323328af470b87bd69b02d6e695235020cef07e2343f69795be0c12fb5bec0",
+      "json_sha256": "59377e7f028db8b53c2a887e988cf07720485c73e9cbe6e606cacb47fb00ddd9",
       "contributors": [
         "karsa-mistmere",
         "jguddas"
@@ -24817,8 +25395,7 @@
       "deprecated": false,
       "tags": [
         "$extends:folder",
-        "import",
-        "export"
+        "$group:exit"
       ],
       "categories": [
         "$extends:folder"
@@ -26145,7 +26722,7 @@
       "asset_path": "icons/lucide/git-branch-plus.svg",
       "upstream_svg_path": "icons/git-branch-plus.svg",
       "upstream_json_path": "icons/git-branch-plus.json",
-      "svg_sha256": "22f7efce48be69dbdc2dd6aa1c9d46e5201d1bf4a25d2b63e708f7e00efa5c0d",
+      "svg_sha256": "3d01a7c08d99e7f33e7baf86cea8a1c2b7ad0b7a1d6ad6c1c481c4fd2d1bc02a",
       "json_sha256": "99e8fd180a60569f1840140a4734b30fecdfdca705bf460a89bbe553a0da60d6",
       "contributors": [
         "mittalyashu",
@@ -27784,6 +28361,34 @@
       "categories": [
         "tools",
         "home"
+      ]
+    },
+    {
+      "canonical_name": "hammer-ball-peen",
+      "rust_name": "LucideIcon::HammerBallPeen",
+      "asset_path": "icons/lucide/hammer-ball-peen.svg",
+      "upstream_svg_path": "icons/hammer-ball-peen.svg",
+      "upstream_json_path": "icons/hammer-ball-peen.json",
+      "svg_sha256": "fffb5eccf01e36126e4479b526ca966f921009d603947a3afb95bb8859305c0a",
+      "json_sha256": "8f96972cb1599bc140aaca93cded1d892c99f2c5ff0aa9036a2e5ab2a6c9ef10",
+      "contributors": [
+        "ljzapata",
+        "karsa-mistmere"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "hammer",
+        "mallet",
+        "bumping",
+        "bodywork",
+        "auto",
+        "repair",
+        "machinist",
+        "metalwork"
+      ],
+      "categories": [
+        "tools"
       ]
     },
     {
@@ -29468,6 +30073,36 @@
       ]
     },
     {
+      "canonical_name": "house-crack-ground",
+      "rust_name": "LucideIcon::HouseCrackGround",
+      "asset_path": "icons/lucide/house-crack-ground.svg",
+      "upstream_svg_path": "icons/house-crack-ground.svg",
+      "upstream_json_path": "icons/house-crack-ground.json",
+      "svg_sha256": "2a6352c055c21389b42af3dfb45e163fc98425cc7383f25a243d8663a5a43b41",
+      "json_sha256": "f3629a5d31b4e8617f8c7f537ace819d06be6de86092d168d0b661966156bd84",
+      "contributors": [
+        "ericfennis"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:house",
+        "earthquake",
+        "quake",
+        "seismic",
+        "tremor",
+        "disaster",
+        "hazard",
+        "damage",
+        "fracture",
+        "insurance"
+      ],
+      "categories": [
+        "buildings",
+        "nature"
+      ]
+    },
+    {
       "canonical_name": "house-heart",
       "rust_name": "LucideIcon::HouseHeart",
       "asset_path": "icons/lucide/house-heart.svg",
@@ -30412,7 +31047,7 @@
       "asset_path": "icons/lucide/joystick.svg",
       "upstream_svg_path": "icons/joystick.svg",
       "upstream_json_path": "icons/joystick.json",
-      "svg_sha256": "61cccf71aa9396b28f336ff4f807fc4871ded6e10dc20040bd6381fbc45b50d2",
+      "svg_sha256": "31213d9f491d29501b833d3a62115215674e4a0ce9be4c100679868c459631c2",
       "json_sha256": "c0b148573c1b1c09f25308d6ea7f4723182c5f6dfb30583a56cb05a66ff7f19a",
       "contributors": [
         "mittalyashu",
@@ -31041,6 +31676,62 @@
       ]
     },
     {
+      "canonical_name": "laptop-minimal-off",
+      "rust_name": "LucideIcon::LaptopMinimalOff",
+      "asset_path": "icons/lucide/laptop-minimal-off.svg",
+      "upstream_svg_path": "icons/laptop-minimal-off.svg",
+      "upstream_json_path": "icons/laptop-minimal-off.json",
+      "svg_sha256": "031ac439eea341eab18c28f01bd2c6afe05b8a95af19ea9e007ea1a966785e86",
+      "json_sha256": "cd22cf934e0678a553d48483cfd482737def0e6db2b8cf920bb71cab9cc06317",
+      "contributors": [
+        "$extends:laptop-minimal",
+        "AntoninKadrmas"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:laptop-minimal",
+        "$group:off",
+        "share",
+        "offline",
+        "disconnected",
+        "stop sharing",
+        "sign out",
+        "revoke"
+      ],
+      "categories": [
+        "devices",
+        "connectivity"
+      ]
+    },
+    {
+      "canonical_name": "laptop-minimal-x",
+      "rust_name": "LucideIcon::LaptopMinimalX",
+      "asset_path": "icons/lucide/laptop-minimal-x.svg",
+      "upstream_svg_path": "icons/laptop-minimal-x.svg",
+      "upstream_json_path": "icons/laptop-minimal-x.json",
+      "svg_sha256": "4ee1edce2060a37a255687a04cbb6b5367ba3b54d43ad858c3736375083d92f4",
+      "json_sha256": "9092ff62481d427907ef6744d59c3ced79fe3af4bede4c2af7922e47cbdb8476",
+      "contributors": [
+        "$extends:laptop-minimal",
+        "AntoninKadrmas"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:laptop-minimal",
+        "$group:x",
+        "stop",
+        "disconnected",
+        "unsupported",
+        "end session",
+        "crash"
+      ],
+      "categories": [
+        "devices"
+      ]
+    },
+    {
       "canonical_name": "laser",
       "rust_name": "LucideIcon::Laser",
       "asset_path": "icons/lucide/laser.svg",
@@ -31103,7 +31794,7 @@
       "asset_path": "icons/lucide/lasso-select.svg",
       "upstream_svg_path": "icons/lasso-select.svg",
       "upstream_json_path": "icons/lasso-select.json",
-      "svg_sha256": "bcb6940e05024d95e4ae5a593bcffd294dfc28eed7f1a3f49addd7d22870f1b4",
+      "svg_sha256": "326ef7a1544f1f6ceadb1af5fb0bbf5b23739465de808f5627a9c11f50b5973f",
       "json_sha256": "1da482fbb52bf25bb10216616637459bf1a7b12f77cce34d925fe918bb76cb45",
       "contributors": [
         "mishkaio",
@@ -31759,6 +32450,71 @@
       "categories": [
         "food-beverage",
         "sustainability"
+      ]
+    },
+    {
+      "canonical_name": "leather",
+      "rust_name": "LucideIcon::Leather",
+      "asset_path": "icons/lucide/leather.svg",
+      "upstream_svg_path": "icons/leather.svg",
+      "upstream_json_path": "icons/leather.json",
+      "svg_sha256": "c09d0234873f19595c00f39bbcbfa0a08d2aa97a53f65b385f75a42d36c49836",
+      "json_sha256": "d2d783c770f909177d6fdd7790a10cb9c12bc82e7cc1771843685cf5e50c77bd",
+      "contributors": [
+        "karsa-mistmere"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "animal hide",
+        "rawhide",
+        "suede",
+        "tanning",
+        "tannery",
+        "material",
+        "fabric",
+        "upholstery",
+        "crafting",
+        "offcut",
+        "repair",
+        "restoration",
+        "conditioning",
+        "armor",
+        "armour"
+      ],
+      "categories": [
+        "shopping",
+        "design",
+        "gaming"
+      ]
+    },
+    {
+      "canonical_name": "leather-off",
+      "rust_name": "LucideIcon::LeatherOff",
+      "asset_path": "icons/lucide/leather-off.svg",
+      "upstream_svg_path": "icons/leather-off.svg",
+      "upstream_json_path": "icons/leather-off.json",
+      "svg_sha256": "0a4018d6c17b054c9c7c979ad4ffc001a88d83a7d6df375fd49db9c519c3ed47",
+      "json_sha256": "bd28ff3c47c7fdfbc96ad0073fd580cea242b137125e730a49522779866e8c87",
+      "contributors": [
+        "karsa-mistmere",
+        "ScarletBytesDev"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:leather",
+        "$group:off",
+        "animal-free",
+        "cruelty-free",
+        "vegan",
+        "vegan leather",
+        "faux leather",
+        "synthetic leather",
+        "imitation leather"
+      ],
+      "categories": [
+        "$extends:leather"
       ]
     },
     {
@@ -34302,7 +35058,7 @@
       "upstream_svg_path": "icons/log-in.svg",
       "upstream_json_path": "icons/log-in.json",
       "svg_sha256": "80c1d2a429824e86166775e3f81e84bd9e5630ed5da85d209eb87d91ccd3e936",
-      "json_sha256": "6e25642ddfe461821a3a7a312b90104a5fbab82ce85e78b14c24016307ff030b",
+      "json_sha256": "693a381b84b611941a88e7e9ab5d3ae71fac10355e119c9add962d29867e7986",
       "contributors": [
         "colebemis",
         "csandman",
@@ -34312,9 +35068,15 @@
       "deprecated": false,
       "tags": [
         "sign in",
+        "sign-in",
+        "signin",
+        "login",
         "arrow",
         "enter",
-        "auth"
+        "auth",
+        "authentication",
+        "authenticate",
+        "credentials"
       ],
       "categories": [
         "arrows",
@@ -34328,7 +35090,7 @@
       "upstream_svg_path": "icons/log-out.svg",
       "upstream_json_path": "icons/log-out.json",
       "svg_sha256": "f24b5b45c05a3acc346af8095408f6ba197ff58ea1641a4f2cb25a9702d2c0ac",
-      "json_sha256": "e5e64f0781375ba5a0dc91e810a6df64d1e44b48d1f22ac21a99ddef7fa5c3de",
+      "json_sha256": "6241ac12da37a68c82d2cd6853f2743f45ecdf48967f2855ecc6da47a2d479ae",
       "contributors": [
         "colebemis",
         "csandman",
@@ -34338,6 +35100,9 @@
       "deprecated": false,
       "tags": [
         "sign out",
+        "sign-out",
+        "signout",
+        "logout",
         "arrow",
         "exit",
         "auth",
@@ -34355,9 +35120,9 @@
       "upstream_svg_path": "icons/logs.svg",
       "upstream_json_path": "icons/logs.json",
       "svg_sha256": "86ea68bf946c5717c5a873d6e679c0ce90b95e04fb91164e3f978d0cab783fc8",
-      "json_sha256": "bd23ef676e0be95656e7354b104790c61f19f14eafa784db60c4c585063fb4ad",
+      "json_sha256": "270d22aaed2012f759515f397d1841ba9608e5b6d368d98e82e00e2287667aaa",
       "contributors": [
-        "AnnaSasDev",
+        "ScarletBytesDev",
         "karsa-mistmere"
       ],
       "aliases": [],
@@ -34485,7 +35250,7 @@
       "upstream_svg_path": "icons/mail-badge.svg",
       "upstream_json_path": "icons/mail-badge.json",
       "svg_sha256": "06aedeea05f31f3d1bc33a8d4c4cec7f49198bb10e9c36101fc16b62f943e311",
-      "json_sha256": "c99fa6de9f2d97f3eaa2202aa5e325e8a8edc4fd7c0ed8d22b5f5e7a9589305b",
+      "json_sha256": "36453b0a59da3ecd23aaad0f23e19a4750a9590c48a13ee8143963eaab2ad174",
       "contributors": [
         "rrod497",
         "colebemis",
@@ -34510,7 +35275,7 @@
         "delivery"
       ],
       "categories": [
-        "mail",
+        "$extends:mail",
         "communication",
         "security"
       ]
@@ -34522,7 +35287,7 @@
       "upstream_svg_path": "icons/mail-check.svg",
       "upstream_json_path": "icons/mail-check.json",
       "svg_sha256": "188aeb81e4d52250f5661b87c095ac940f7f50d49bb1b4e91f320b61c805764e",
-      "json_sha256": "64f9653fd885e9f8e5c302e8a909f4b3e0bc92ebef26bc799af7868d1efb0d2c",
+      "json_sha256": "cd7e0e5ec8626ccaf912e138422e15a67fafa91ae7fe527c66cf0f4f8e03c86d",
       "contributors": [
         "karsa-mistmere",
         "ericfennis"
@@ -34537,7 +35302,7 @@
         "read"
       ],
       "categories": [
-        "mail"
+        "$extends:mail"
       ]
     },
     {
@@ -34610,7 +35375,7 @@
       "upstream_svg_path": "icons/mail-exclamation-point.svg",
       "upstream_json_path": "icons/mail-exclamation-point.json",
       "svg_sha256": "33171301de8496f10fdba3068addcdf530a5ecd20c58cac81d8231aa307d28d4",
-      "json_sha256": "a401b23dbcc1da73139aa4eeb5b0f0a0f48cce1a9d9bf9c4f8c83cdffea41834",
+      "json_sha256": "15ab7f728c7bc7088db9fb003cffd44a43452fa370672d8340452115b822e334",
       "contributors": [
         "karsa-mistmere",
         "jguddas"
@@ -34630,7 +35395,7 @@
         "delivery error"
       ],
       "categories": [
-        "mail",
+        "$extends:mail",
         "notifications"
       ]
     },
@@ -34641,7 +35406,7 @@
       "upstream_svg_path": "icons/mail-minus.svg",
       "upstream_json_path": "icons/mail-minus.json",
       "svg_sha256": "5fc2a255491cad6090336c39bad4a8ec463e21cb7f159042e7705c59fa8b0f47",
-      "json_sha256": "c3f02661871908099876a090b445798a0ac5b882f6eff13c0aa023b33a0713aa",
+      "json_sha256": "76777e45620aa28f228b282121160d141be0620ac418bea3263c799ba657f321",
       "contributors": [
         "karsa-mistmere",
         "ericfennis"
@@ -34653,7 +35418,7 @@
         "$group:minus"
       ],
       "categories": [
-        "mail"
+        "$extends:mail"
       ]
     },
     {
@@ -34663,7 +35428,7 @@
       "upstream_svg_path": "icons/mail-open.svg",
       "upstream_json_path": "icons/mail-open.json",
       "svg_sha256": "77b33ef9d770f899702fcc84760cb8c4546a8a62cc46f82d90483537066a8759",
-      "json_sha256": "592bd035fa9a24d91f3f70478d110e33d5df0a17ac6033d14d2ad040356f1805",
+      "json_sha256": "f8e226625fa9082ddeacfef88e35a6fd061e747b3b40badc503e6c3e8f1292da",
       "contributors": [
         "karsa-mistmere",
         "jguddas"
@@ -34675,7 +35440,7 @@
         "read"
       ],
       "categories": [
-        "mail"
+        "$extends:mail"
       ]
     },
     {
@@ -34685,7 +35450,7 @@
       "upstream_svg_path": "icons/mail-pen.svg",
       "upstream_json_path": "icons/mail-pen.json",
       "svg_sha256": "b32b2cfb361c6541b62816fcf4630aa5e3ded2e94f2092d0313fd059c7617d5f",
-      "json_sha256": "3f3027584b4c7b492394276b28e6c31336f0f9d23fda241e22ceea65dff60734",
+      "json_sha256": "06c351caffaf12d8c8d855f9f93a9d95134a85d5d257163f0b4bc008f492c500",
       "contributors": [
         "colebemis",
         "karsa-mistmere",
@@ -34701,7 +35466,7 @@
         "reply"
       ],
       "categories": [
-        "mail"
+        "$extends:mail"
       ]
     },
     {
@@ -34711,7 +35476,7 @@
       "upstream_svg_path": "icons/mail-plus.svg",
       "upstream_json_path": "icons/mail-plus.json",
       "svg_sha256": "afb0158398fa85773a65bff2eafd841e1fad238f1276a53be49c82387c580976",
-      "json_sha256": "775d34f39e80fe65ebfdee0e386c8a6b98b178c60056d53c907c34c97cf8bdc0",
+      "json_sha256": "24fc248e3df7657b2fd2ea49862bb49566b6a7b298ef4dac379fe630c9c1e633",
       "contributors": [
         "karsa-mistmere",
         "jguddas"
@@ -34726,7 +35491,7 @@
         "invitation"
       ],
       "categories": [
-        "mail"
+        "$extends:mail"
       ]
     },
     {
@@ -34736,7 +35501,7 @@
       "upstream_svg_path": "icons/mail-question-mark.svg",
       "upstream_json_path": "icons/mail-question-mark.json",
       "svg_sha256": "aeda292376ed34fb74bf3b27a67f4c014c57f42f5083de9e5a82f75fa566b568",
-      "json_sha256": "7ca0eb2804bd5c9973728809bf52d0701a01675422d15b17e586c2275a7c734f",
+      "json_sha256": "917bd1ee55daf2b0f15dc01476d2bb1ecc7ab85237e3c050395b390f5e4cd1d1",
       "contributors": [
         "karsa-mistmere"
       ],
@@ -34755,7 +35520,7 @@
         "undelivered"
       ],
       "categories": [
-        "mail"
+        "$extends:mail"
       ]
     },
     {
@@ -34764,8 +35529,8 @@
       "asset_path": "icons/lucide/mail-search.svg",
       "upstream_svg_path": "icons/mail-search.svg",
       "upstream_json_path": "icons/mail-search.json",
-      "svg_sha256": "d50c61940cdc74ab3c62168c9b53989f8a430c91e443ddbb030663d9ae7d7ba3",
-      "json_sha256": "16c14719685f421606022fd409386d16c6acbc3bd7b92d1c9f9d05b33389fb6c",
+      "svg_sha256": "d82c051d870a2b11349a6e455559c19c34a2b2cfd3aa89e5c2eeb0c983528ba8",
+      "json_sha256": "97eca068939a2945a0d3a733f5ace1dbaa0ff0467490e665e182a620f790e9b0",
       "contributors": [
         "karsa-mistmere"
       ],
@@ -34776,7 +35541,7 @@
         "$group:search"
       ],
       "categories": [
-        "mail"
+        "$extends:mail"
       ]
     },
     {
@@ -34786,7 +35551,7 @@
       "upstream_svg_path": "icons/mail-send.svg",
       "upstream_json_path": "icons/mail-send.json",
       "svg_sha256": "b7ac378223c41713398fa5583e4f393269fba20fd1916120b4dcb4ab926dfb69",
-      "json_sha256": "f8ab6e147fc50b4773e76951517f26d709f3fc4f2721811391ce154f316c8ceb",
+      "json_sha256": "927e55b0963ddf5eea234d34d0ba2d6d4ced01818738ce35077dc4037247c658",
       "contributors": [
         "$extends:mail"
       ],
@@ -34806,7 +35571,7 @@
         "dispatch"
       ],
       "categories": [
-        "mail",
+        "$extends:mail",
         "communication"
       ]
     },
@@ -34817,7 +35582,7 @@
       "upstream_svg_path": "icons/mail-x.svg",
       "upstream_json_path": "icons/mail-x.json",
       "svg_sha256": "95747896e4fe4df17ca4ae9b7bfb43d5322093adf202cb47a6276db5235c32a1",
-      "json_sha256": "c33aac322bd5f62293e7aeef699d09bd97dc85e047787a7f14e3cdbe66ca7197",
+      "json_sha256": "bcc637cf72f53e8b49a3b242b0cbbb54100ffff762640a6ef026b578d7f3ae51",
       "contributors": [
         "karsa-mistmere",
         "jguddas"
@@ -34829,7 +35594,7 @@
         "$group:x"
       ],
       "categories": [
-        "mail"
+        "$extends:mail"
       ]
     },
     {
@@ -34950,7 +35715,7 @@
       "upstream_svg_path": "icons/map-minus.svg",
       "upstream_json_path": "icons/map-minus.json",
       "svg_sha256": "b5cd664fa48e5a4d6510d74d053740ff0f38d01ae073866a69d9fe78a46a6bbe",
-      "json_sha256": "64eeaa45958a4dbd83bb6b418c3df643f321eed642767a2570b811f50064c222",
+      "json_sha256": "44c65f3d5975e1eeb453b191d363aeaeb9fa2464a6514cc472049e04ce078d88",
       "contributors": [
         "colebemis",
         "karsa-mistmere",
@@ -34966,8 +35731,7 @@
         "drop"
       ],
       "categories": [
-        "navigation",
-        "travel"
+        "$extends:map"
       ]
     },
     {
@@ -35136,7 +35900,7 @@
       "upstream_svg_path": "icons/map-pin-off.svg",
       "upstream_json_path": "icons/map-pin-off.json",
       "svg_sha256": "b944af7142485a158fe3153e99704e60cf378cb734983a341d96a002921b630d",
-      "json_sha256": "0daf479e81462787136088d280f9f434eafdd9c76937608b53078952188ab024",
+      "json_sha256": "1c01cfa6e1ea44c1aa99b28d5ac96b3e999a67aed4beba23087457e3a00ec516",
       "contributors": [
         "karsa-mistmere",
         "ericfennis"
@@ -35149,8 +35913,7 @@
         "remove"
       ],
       "categories": [
-        "navigation",
-        "travel"
+        "$extends:map-pin"
       ]
     },
     {
@@ -35338,7 +36101,7 @@
       "upstream_svg_path": "icons/map-plus.svg",
       "upstream_json_path": "icons/map-plus.json",
       "svg_sha256": "ac7df1d74785b081172055da6b1d646a4f13914e8310592a6da84568371012f0",
-      "json_sha256": "59a79ea17d19a006c44b0d359ef26741a0acd06e5be31f1a41809c155df351a8",
+      "json_sha256": "6f63a6491bbd9c93d68f209d613c1da86cb4711a381065ed715cfe5a108b6ae2",
       "contributors": [
         "colebemis",
         "karsa-mistmere",
@@ -35352,8 +36115,7 @@
         "$group:plus"
       ],
       "categories": [
-        "navigation",
-        "travel"
+        "$extends:map"
       ]
     },
     {
@@ -35600,6 +36362,71 @@
       ],
       "categories": [
         "food-beverage"
+      ]
+    },
+    {
+      "canonical_name": "material-roll",
+      "rust_name": "LucideIcon::MaterialRoll",
+      "asset_path": "icons/lucide/material-roll.svg",
+      "upstream_svg_path": "icons/material-roll.svg",
+      "upstream_json_path": "icons/material-roll.json",
+      "svg_sha256": "50b4e4f59fef882d58cd57271666a953711d52e0e5fafba1bd741f531f342d5d",
+      "json_sha256": "d934a857616c2eb4efa652efd87140a7a67f81f14d8f23153105c068ca40c027",
+      "contributors": [
+        "ScarletBytesDev",
+        "karsa-mistmere"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "fabric",
+        "textile",
+        "textiles",
+        "cloth",
+        "bolt",
+        "yardage",
+        "sewing",
+        "tailoring",
+        "upholstery",
+        "drapery",
+        "inventory",
+        "stock",
+        "supply",
+        "vinyl",
+        "carpet",
+        "flooring",
+        "wallpaper",
+        "leather",
+        "foil",
+        "media"
+      ],
+      "categories": [
+        "design",
+        "shopping"
+      ]
+    },
+    {
+      "canonical_name": "material-roll-off",
+      "rust_name": "LucideIcon::MaterialRollOff",
+      "asset_path": "icons/lucide/material-roll-off.svg",
+      "upstream_svg_path": "icons/material-roll-off.svg",
+      "upstream_json_path": "icons/material-roll-off.json",
+      "svg_sha256": "3625993573204c31c88de560eced4fc3d989f0862dbb3547ccede6bcd46158b3",
+      "json_sha256": "edb5f3a6fe63e70328ac7f37eaac2de29a90f0b45e9b85ca7559002ad32f3707",
+      "contributors": [
+        "ScarletBytesDev",
+        "karsa-mistmere"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:material-roll",
+        "$group:off",
+        "non-textile",
+        "fiber-free"
+      ],
+      "categories": [
+        "$extends:material-roll"
       ]
     },
     {
@@ -38021,8 +38848,8 @@
       "asset_path": "icons/lucide/mountain.svg",
       "upstream_svg_path": "icons/mountain.svg",
       "upstream_json_path": "icons/mountain.json",
-      "svg_sha256": "2bed4c76074dfad1b2a879eb15aa49fdd4ea43053e4e8bbc4e09b730675d6107",
-      "json_sha256": "1f5d81c80b01e7f3f1512895f5855527d37f44575b6829ea205f22ffc458728f",
+      "svg_sha256": "b59b156bccba256e8f4a4735341974c8d3577c58184c2623d5750d6cb303e66b",
+      "json_sha256": "d2a057b521827a23592b72fc499737cb5fe1509d86c79fb3588466cd92a71ba1",
       "contributors": [
         "kerkeslager",
         "ericfennis",
@@ -38034,10 +38861,26 @@
       "tags": [
         "climb",
         "hike",
-        "rock"
+        "rock",
+        "peak",
+        "summit",
+        "terrain",
+        "elevation",
+        "altitude",
+        "landscape",
+        "outdoors",
+        "wilderness",
+        "hiking",
+        "trekking",
+        "mountaineering",
+        "alpine",
+        "ridge",
+        "cliff"
       ],
       "categories": [
-        "nature"
+        "nature",
+        "travel",
+        "sports"
       ]
     },
     {
@@ -38046,21 +38889,28 @@
       "asset_path": "icons/lucide/mountain-snow.svg",
       "upstream_svg_path": "icons/mountain-snow.svg",
       "upstream_json_path": "icons/mountain-snow.json",
-      "svg_sha256": "0fa35555e16c20e27620eb0826f867e8bdd951906339b1bab6bd3c604421a485",
-      "json_sha256": "1082b5b5afe9b71c5601b83d7e995ae41458eb21120aea66007c3cf9e60102c7",
+      "svg_sha256": "8f90c710e033ae56a5f1bf099511430a35f9d376ce238d768b5a4e72b86733c1",
+      "json_sha256": "5f8cfaccc4d3d538bd67a7af419c896bb00ee2cc5afe75f1f1d37882c797f154",
       "contributors": [
         "kerkeslager",
-        "ericfennis"
+        "ericfennis",
+        "karsa-mistmere"
       ],
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "alpine",
-        "climb",
-        "snow"
+        "$extends:mountain",
+        "winter",
+        "ice",
+        "glacier",
+        "ski",
+        "skiing",
+        "snowboarding",
+        "resort",
+        "cold"
       ],
       "categories": [
-        "nature"
+        "$extends:mountain"
       ]
     },
     {
@@ -40426,7 +41276,7 @@
       "upstream_svg_path": "icons/panel-top-bottom-dashed.svg",
       "upstream_json_path": "icons/panel-top-bottom-dashed.json",
       "svg_sha256": "17d943580b0d89f4a0d7fdb315bcd77af518005d4a2fb69a035129c230f83d28",
-      "json_sha256": "6c1328e3d8cf99316706133b44b200d1e290209c4668a30a96f0f319b8906606",
+      "json_sha256": "c5cf6343ec44516f96b533d5af20230146de42e4aa455ea913bd2cc20cd3b0d6",
       "contributors": [
         "danielbayley",
         "ericfennis",
@@ -40451,7 +41301,7 @@
         "bleed"
       ],
       "categories": [
-        "layout"
+        "$extends:panel-top"
       ]
     },
     {
@@ -40461,7 +41311,7 @@
       "upstream_svg_path": "icons/panel-top-close.svg",
       "upstream_json_path": "icons/panel-top-close.json",
       "svg_sha256": "f0e2110449e2121e0e2b7e4668254a322cd64760a1be8b79f08da03ed3727b6d",
-      "json_sha256": "26ebe9e0d6279deceb686f7e4152f247318ec8c4aa0253a50cabf8f32a84c9a0",
+      "json_sha256": "55031e4403242d42cf1fbaa81441eef87fd064fe27b6304cf09b4bb789793acf",
       "contributors": [
         "danielbayley",
         "ericfennis"
@@ -40477,7 +41327,7 @@
         "up"
       ],
       "categories": [
-        "layout"
+        "$extends:panel-top"
       ]
     },
     {
@@ -40487,7 +41337,7 @@
       "upstream_svg_path": "icons/panel-top-dashed.svg",
       "upstream_json_path": "icons/panel-top-dashed.json",
       "svg_sha256": "9965dfcf013cdfd8060e0278abce2843f2ebbe8866b90265f553bac0d00f49ea",
-      "json_sha256": "b36fbc2d1496bdff9d5ac41a379ce34bd26ec140d1b2775053a7913f60850595",
+      "json_sha256": "984bd57f7654bda1ca524aef4903f2055e38cb6c49a8f1e87598085cfff813e6",
       "contributors": [
         "danielbayley",
         "ericfennis",
@@ -40514,7 +41364,7 @@
         "bleed"
       ],
       "categories": [
-        "layout"
+        "$extends:panel-top"
       ]
     },
     {
@@ -40524,7 +41374,7 @@
       "upstream_svg_path": "icons/panel-top-open.svg",
       "upstream_json_path": "icons/panel-top-open.json",
       "svg_sha256": "034e903884bfb94acecbc0c2873db20c8ba055b36b1dd458f736b6fa8e5cff07",
-      "json_sha256": "49271d306d0c1c95a5116df465e7a1a579fb268822b15417f6cbe5ee1e050a6b",
+      "json_sha256": "4982b3f36924c17c2a01d9da1371162ea6c5575e19e65d9aff8f4038dcd9755c",
       "contributors": [
         "danielbayley",
         "ericfennis"
@@ -40541,7 +41391,7 @@
         "down"
       ],
       "categories": [
-        "layout"
+        "$extends:panel-top"
       ]
     },
     {
@@ -40687,6 +41537,40 @@
       "categories": [
         "files",
         "mail"
+      ]
+    },
+    {
+      "canonical_name": "parallelogram",
+      "rust_name": "LucideIcon::Parallelogram",
+      "asset_path": "icons/lucide/parallelogram.svg",
+      "upstream_svg_path": "icons/parallelogram.svg",
+      "upstream_json_path": "icons/parallelogram.json",
+      "svg_sha256": "54eeb32f8623c459ca523c0945950949af2c28016c2bc4714c209937b1a643b8",
+      "json_sha256": "a14aea000b53a92242f72a9e3faf472eed0712779bdf5dfd7a274c22dabbcd99",
+      "contributors": [
+        "karsa-mistmere",
+        "lt25106"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "shape",
+        "quadrilateral",
+        "math",
+        "skew",
+        "shear",
+        "slant",
+        "oblique",
+        "transform",
+        "geometry",
+        "flowchart",
+        "diagram",
+        "input",
+        "output"
+      ],
+      "categories": [
+        "math",
+        "shapes"
       ]
     },
     {
@@ -41910,7 +42794,7 @@
       "upstream_svg_path": "icons/phone.svg",
       "upstream_json_path": "icons/phone.json",
       "svg_sha256": "bd59dd10667cbe410a69e2fbbf4d9645d08abe862c8d89082bd4f533957859a8",
-      "json_sha256": "2f7de36aea39f325230eea44fccc060ea6a0a03384be2b0a342c5d36fb05b33f",
+      "json_sha256": "d175c29830f2510d750f5428f77824aa20c8f3498271b74f6cac2fc7657c2b79",
       "contributors": [
         "colebemis",
         "csandman",
@@ -41921,7 +42805,8 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "call"
+        "call",
+        "telephone"
       ],
       "categories": [
         "connectivity",
@@ -41936,7 +42821,7 @@
       "upstream_svg_path": "icons/phone-call.svg",
       "upstream_json_path": "icons/phone-call.json",
       "svg_sha256": "fb043b89aa72cfc63e00f6f0dd91df779cbb80bbf88b32b6d58358d0d94257d1",
-      "json_sha256": "d0bff8eecc94eaff4def8ceedbc91d1ccfe3a71a9c5ad0e99467ca3c374b6146",
+      "json_sha256": "64251d880c9a8163da3d34c86ddecb6b3e87c0897f75a69784655a3d1dc98536",
       "contributors": [
         "colebemis",
         "ericfennis",
@@ -41951,9 +42836,7 @@
         "ring"
       ],
       "categories": [
-        "connectivity",
-        "devices",
-        "communication"
+        "$extends:phone"
       ]
     },
     {
@@ -41963,7 +42846,7 @@
       "upstream_svg_path": "icons/phone-forwarded.svg",
       "upstream_json_path": "icons/phone-forwarded.json",
       "svg_sha256": "70134f787cc813741c23adb43fd9a9a44b7a97de14e2e584601d653c6ec4f1a4",
-      "json_sha256": "908a026543fc4808da6ee9e5d6f0dfb748b9a4b24c273abf2fd9e103335b7dd8",
+      "json_sha256": "599e253a3433959dd0f82d68a307e9cfe73c93f822fd3799f1f12bb551135807",
       "contributors": [
         "colebemis",
         "ericfennis",
@@ -41977,9 +42860,7 @@
         "$extends:phone"
       ],
       "categories": [
-        "connectivity",
-        "devices",
-        "communication"
+        "$extends:phone"
       ]
     },
     {
@@ -41989,7 +42870,7 @@
       "upstream_svg_path": "icons/phone-incoming.svg",
       "upstream_json_path": "icons/phone-incoming.json",
       "svg_sha256": "fa7260e90f84023819161f90df54dd6979a5185ae7412ddd90e3c4607eedb8fb",
-      "json_sha256": "908a026543fc4808da6ee9e5d6f0dfb748b9a4b24c273abf2fd9e103335b7dd8",
+      "json_sha256": "599e253a3433959dd0f82d68a307e9cfe73c93f822fd3799f1f12bb551135807",
       "contributors": [
         "colebemis",
         "ericfennis",
@@ -42003,9 +42884,7 @@
         "$extends:phone"
       ],
       "categories": [
-        "connectivity",
-        "devices",
-        "communication"
+        "$extends:phone"
       ]
     },
     {
@@ -42015,7 +42894,7 @@
       "upstream_svg_path": "icons/phone-log.svg",
       "upstream_json_path": "icons/phone-log.json",
       "svg_sha256": "c97cf41fec775b030a9f93abfce3a109ee2458125e065700fe931ab1682861b9",
-      "json_sha256": "f965acaee05ef87adddfd40b6d2ec99c9ff15c75354569c3bd4e2af7c888243a",
+      "json_sha256": "f21ec1fb544761b17378eb3cf56bbd5a93c1f50b590d62e553e55aebcaa967f4",
       "contributors": [
         "colebemis",
         "csandman",
@@ -42028,7 +42907,6 @@
       "deprecated": false,
       "tags": [
         "$extends:phone",
-        "telephone",
         "communication",
         "mobile",
         "device",
@@ -42048,7 +42926,7 @@
       "upstream_svg_path": "icons/phone-missed.svg",
       "upstream_json_path": "icons/phone-missed.json",
       "svg_sha256": "8f6de53ac6ebce4c34050033e3da20aa21021871759b269e7ce8e4e3ae3fea99",
-      "json_sha256": "908a026543fc4808da6ee9e5d6f0dfb748b9a4b24c273abf2fd9e103335b7dd8",
+      "json_sha256": "599e253a3433959dd0f82d68a307e9cfe73c93f822fd3799f1f12bb551135807",
       "contributors": [
         "colebemis",
         "ericfennis",
@@ -42062,9 +42940,7 @@
         "$extends:phone"
       ],
       "categories": [
-        "connectivity",
-        "devices",
-        "communication"
+        "$extends:phone"
       ]
     },
     {
@@ -42074,7 +42950,7 @@
       "upstream_svg_path": "icons/phone-off.svg",
       "upstream_json_path": "icons/phone-off.json",
       "svg_sha256": "d0f41abb10dc5e45d3b2d484ab7462b1e4f41b282b1d69f332425707c29cec15",
-      "json_sha256": "bf0edc9f6a070693d5451eb0f612bf7c1e1afe06fa3594be86692215c4135e37",
+      "json_sha256": "499b7b2c48fb40ca494a1285d839db6d1b6f8cb0bc4550382330f51d7e05d4e8",
       "contributors": [
         "colebemis",
         "ericfennis",
@@ -42090,9 +42966,7 @@
         "mute"
       ],
       "categories": [
-        "connectivity",
-        "devices",
-        "communication"
+        "$extends:phone"
       ]
     },
     {
@@ -42102,7 +42976,7 @@
       "upstream_svg_path": "icons/phone-outgoing.svg",
       "upstream_json_path": "icons/phone-outgoing.json",
       "svg_sha256": "79697bce1ca9e1c5499ca24b5a9b1346d195fd5984691e7bd1826314bf272e7b",
-      "json_sha256": "908a026543fc4808da6ee9e5d6f0dfb748b9a4b24c273abf2fd9e103335b7dd8",
+      "json_sha256": "599e253a3433959dd0f82d68a307e9cfe73c93f822fd3799f1f12bb551135807",
       "contributors": [
         "colebemis",
         "ericfennis",
@@ -42116,9 +42990,7 @@
         "$extends:phone"
       ],
       "categories": [
-        "connectivity",
-        "devices",
-        "communication"
+        "$extends:phone"
       ]
     },
     {
@@ -42455,7 +43327,7 @@
       "upstream_svg_path": "icons/pin-off.svg",
       "upstream_json_path": "icons/pin-off.json",
       "svg_sha256": "149a4fb01201562c05dd7eb53573090cd3a0ba5b111686c45e2df8c6cd04a3be",
-      "json_sha256": "f553f757ac1dd26cdb7c4d9570212039ab6f8be8cec1bbc1a983659ea76dce79",
+      "json_sha256": "fd4e15202aca9e2d66690b977aaedf603a2983b17c1ccf8829c76244e28c6605",
       "contributors": [
         "karsa-mistmere",
         "ericfennis"
@@ -42472,7 +43344,7 @@
         "remove"
       ],
       "categories": [
-        "navigation"
+        "$extends:pin"
       ]
     },
     {
@@ -43015,14 +43887,23 @@
       "upstream_svg_path": "icons/pointer.svg",
       "upstream_json_path": "icons/pointer.json",
       "svg_sha256": "8d6af849da6bacc3bdb065bd7635e1c486d79faeded7e2efbd7332c96c5504f6",
-      "json_sha256": "008778a5e4e69d3292fe24f63a7523411dd337b8999c4a6d591b4b38f322e3f6",
+      "json_sha256": "91fcb89fde8a807a121f41320b2577ebcac07bae85c3954f61ddc4b2df578193",
       "contributors": [
         "ericfennis"
       ],
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "mouse"
+        "mouse",
+        "hand",
+        "finger",
+        "point",
+        "pointing",
+        "index finger",
+        "tap",
+        "touch",
+        "click",
+        "select"
       ],
       "categories": [
         "cursors"
@@ -44624,7 +45505,7 @@
       "asset_path": "icons/lucide/regex.svg",
       "upstream_svg_path": "icons/regex.svg",
       "upstream_json_path": "icons/regex.json",
-      "svg_sha256": "ef7f688bbe92c9b41d0894de39d3f402ebcec8912f62c427666d595cc324e1e2",
+      "svg_sha256": "61647e4402cc1eafd47a212c304e31fb32596ac1f20491725f90ee1208378e41",
       "json_sha256": "7cebcb746d3dff0098d5fae14b8d32aec494974e9edf46d231f004c0d106326d",
       "contributors": [
         "mittalyashu",
@@ -46095,9 +46976,9 @@
       "upstream_svg_path": "icons/save-off.svg",
       "upstream_json_path": "icons/save-off.json",
       "svg_sha256": "d1f5d53dc9274999488cc4f0a378b8f5e7ff35109c9d4664bb843a8b04d3f793",
-      "json_sha256": "124f2a9167f419602d1e7f066e175e4f6344546c060055e8445a83e54cb459f6",
+      "json_sha256": "1ab179c3c40783fcbe96babcbe07e2f07a6871f92024ab06c06672034120d813",
       "contributors": [
-        "AnnaSasDev"
+        "ScarletBytesDev"
       ],
       "aliases": [],
       "deprecated": false,
@@ -47040,6 +47921,31 @@
       ]
     },
     {
+      "canonical_name": "search-plus",
+      "rust_name": "LucideIcon::SearchPlus",
+      "asset_path": "icons/lucide/search-plus.svg",
+      "upstream_svg_path": "icons/search-plus.svg",
+      "upstream_json_path": "icons/search-plus.json",
+      "svg_sha256": "219b49b04978a4a45a04f47516342bf261e4dde396bf976524a77fbecf70d077",
+      "json_sha256": "9e3ff9ad887482a2daa69173b415f69d78779bad2eef877be39ebedaf8a095bc",
+      "contributors": [
+        "$extends:search",
+        "akijakya"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:search",
+        "$group:plus",
+        "quick add",
+        "duplicate",
+        "upsert"
+      ],
+      "categories": [
+        "$extends:search"
+      ]
+    },
+    {
       "canonical_name": "search-slash",
       "rust_name": "LucideIcon::SearchSlash",
       "asset_path": "icons/lucide/search-slash.svg",
@@ -47710,13 +48616,45 @@
       ]
     },
     {
+      "canonical_name": "shield-arrow-right-enter",
+      "rust_name": "LucideIcon::ShieldArrowRightEnter",
+      "asset_path": "icons/lucide/shield-arrow-right-enter.svg",
+      "upstream_svg_path": "icons/shield-arrow-right-enter.svg",
+      "upstream_json_path": "icons/shield-arrow-right-enter.json",
+      "svg_sha256": "90a57b9477d4a02f6ca3df2e9e407111d81d8e97feb013c5743c116c70539975",
+      "json_sha256": "bd3429790a88977386872086bf3c3a6db23b64d8f80a5a63acb457a0c2fed5ca",
+      "contributors": [
+        "$extends:shield",
+        "$extends:file-input",
+        "Carl-Lambert"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$group:shield",
+        "$group:enter",
+        "private endpoint",
+        "private link",
+        "secure access",
+        "zero trust",
+        "inbound",
+        "firewall",
+        "sign in"
+      ],
+      "categories": [
+        "security",
+        "connectivity",
+        "account"
+      ]
+    },
+    {
       "canonical_name": "shield-ban",
       "rust_name": "LucideIcon::ShieldBan",
       "asset_path": "icons/lucide/shield-ban.svg",
       "upstream_svg_path": "icons/shield-ban.svg",
       "upstream_json_path": "icons/shield-ban.json",
       "svg_sha256": "7263a2fe44238e4d5e5091de2cd6f6afeea97e3cd355451fd8e37000f04088ef",
-      "json_sha256": "c971bd1bd637266498e32b52cf68757d5645b571670d88754dc59018796dc98d",
+      "json_sha256": "b5c82b4cee5d7b3c3ec0f75a20582c723d085ba312bdc2c29649c8ade227e46e",
       "contributors": [
         "danielbayley",
         "karsa-mistmere"
@@ -47766,10 +48704,7 @@
         "eliminated"
       ],
       "categories": [
-        "account",
-        "security",
-        "development",
-        "gaming"
+        "$extends:shield"
       ]
     },
     {
@@ -47779,7 +48714,7 @@
       "upstream_svg_path": "icons/shield-check.svg",
       "upstream_json_path": "icons/shield-check.json",
       "svg_sha256": "8d4fcdbde5bba4abb1a2f6fe53e37ceb6343a1d5449a9d88f6f97c1971d26c4e",
-      "json_sha256": "8cca8c708fe0a8f5356823177b14167ca965837774c21eb482115820a496d4bf",
+      "json_sha256": "41f4cb797bbf364b4d53b1c10d891700abb248b5209032a18d42f539b2fc703b",
       "contributors": [
         "mittalyashu",
         "ericfennis",
@@ -47815,10 +48750,7 @@
         "warranty"
       ],
       "categories": [
-        "account",
-        "security",
-        "development",
-        "gaming"
+        "$extends:shield"
       ]
     },
     {
@@ -47874,7 +48806,7 @@
       "upstream_svg_path": "icons/shield-ellipsis.svg",
       "upstream_json_path": "icons/shield-ellipsis.json",
       "svg_sha256": "fa1f1b9afa5b2aed5ce48b16d5fe91fac78fdfe1ceba09cf7378f2eb8588a797",
-      "json_sha256": "448296082365a7a5e2bd30626ccb07d4343066d91934dce391d66bb847500043",
+      "json_sha256": "c41549f0006e5b54e217237f27c4e08a339874ca0ce8158c5b28b8893ad818ad",
       "contributors": [
         "danielbayley",
         "karsa-mistmere"
@@ -47908,10 +48840,7 @@
         "\u2026"
       ],
       "categories": [
-        "account",
-        "security",
-        "development",
-        "gaming"
+        "$extends:shield"
       ]
     },
     {
@@ -47994,7 +48923,7 @@
       "upstream_svg_path": "icons/shield-half.svg",
       "upstream_json_path": "icons/shield-half.json",
       "svg_sha256": "2eac814916e24aab7abefd013fd83e2a7a914457213f40b5327fa0ea556261e0",
-      "json_sha256": "958046febef3d24afdcf16179d547156af6905b89a9a509296a9ceee5b07feb6",
+      "json_sha256": "f4d2bb9817265c9131c97777d2953e9ed8dce19bb3eaa3e7789de7792065e820",
       "contributors": [
         "danielbayley",
         "karsa-mistmere"
@@ -48018,10 +48947,7 @@
         "ranking"
       ],
       "categories": [
-        "account",
-        "security",
-        "development",
-        "gaming"
+        "$extends:shield"
       ]
     },
     {
@@ -48113,7 +49039,7 @@
       "upstream_svg_path": "icons/shield-minus.svg",
       "upstream_json_path": "icons/shield-minus.json",
       "svg_sha256": "7e27fd21a3b864192dcd86770b97c2e7a7b532d49c81f0138d041af880ba73c5",
-      "json_sha256": "07621bdade369cbdbf34aafebb7c4404558cbfb6960ecbc183853aa307568317",
+      "json_sha256": "1cfa05e4c26db3706666ac8a4cdfa8ab8505c36a62e51847f6dd2044e8e53296",
       "contributors": [
         "danielbayley",
         "karsa-mistmere"
@@ -48144,10 +49070,7 @@
         "minimum"
       ],
       "categories": [
-        "account",
-        "security",
-        "development",
-        "gaming"
+        "$extends:shield"
       ]
     },
     {
@@ -48157,7 +49080,7 @@
       "upstream_svg_path": "icons/shield-off.svg",
       "upstream_json_path": "icons/shield-off.json",
       "svg_sha256": "36104bdddf5c36c4eef483c1489d35747f3a9c09ad6520a0e78550c63a2101d8",
-      "json_sha256": "4b07f875f01a02a52c9557aa0fd10b0ce4cde6076f46a9c7b9231351c01f295c",
+      "json_sha256": "4478174605d72bb285e5a697b70ae007b58adf66591951557232563f018ff617",
       "contributors": [
         "colebemis",
         "csandman",
@@ -48201,10 +49124,7 @@
         "eliminated"
       ],
       "categories": [
-        "account",
-        "security",
-        "development",
-        "gaming"
+        "$extends:shield"
       ]
     },
     {
@@ -48249,7 +49169,7 @@
       "upstream_svg_path": "icons/shield-question-mark.svg",
       "upstream_json_path": "icons/shield-question-mark.json",
       "svg_sha256": "b0f81e670ac1783f7d0994f83022fa53fc68f1e7684d9cee5451fd47a587e873",
-      "json_sha256": "3d2c74071d663433053de9e6de11a238d092534adce3d44af257ac417c80bb0d",
+      "json_sha256": "b6cbf05a2ff2395018195c22c4214ebf166a8fc76505137702372402b8c620e6",
       "contributors": [
         "danielbayley",
         "jguddas",
@@ -48291,10 +49211,7 @@
         "inactive"
       ],
       "categories": [
-        "account",
-        "security",
-        "development",
-        "gaming"
+        "$extends:shield"
       ]
     },
     {
@@ -48330,7 +49247,7 @@
       "upstream_svg_path": "icons/shield-x.svg",
       "upstream_json_path": "icons/shield-x.json",
       "svg_sha256": "e283759bbabdbad11ec33e1b80d3bcc09cf76be900646efbb2c8e0d0d9d71c6d",
-      "json_sha256": "1c937a5119094f9851a4d97c76f4be1a53b3f34ba2d9f4c5b3c090d572ed29ff",
+      "json_sha256": "17335ec7a724e471d6819c33ad425d8d6c4cb4ae344084289b71d1452b7ee351",
       "contributors": [
         "mittalyashu",
         "ericfennis",
@@ -48392,10 +49309,7 @@
         "exterminated"
       ],
       "categories": [
-        "account",
-        "security",
-        "development",
-        "gaming"
+        "$extends:shield"
       ]
     },
     {
@@ -49065,9 +49979,9 @@
       "upstream_svg_path": "icons/signature.svg",
       "upstream_json_path": "icons/signature.json",
       "svg_sha256": "95f263135c8fd02849c60d5413cd116fdcaaca996ef04fc7c5006967824cf2bf",
-      "json_sha256": "d8d15b84c5647e89bbafbc7adb6da020d2fcd3c90cfc63a604afa8492bb456ce",
+      "json_sha256": "1987599ded926c40488a93771ee1b3b609194d98d23a90758a287ed2a912b1a5",
       "contributors": [
-        "AnnaSasDev",
+        "ScarletBytesDev",
         "jguddas"
       ],
       "aliases": [],
@@ -49464,6 +50378,44 @@
       ],
       "categories": [
         "$extends:smartphone"
+      ]
+    },
+    {
+      "canonical_name": "smartphone-music",
+      "rust_name": "LucideIcon::SmartphoneMusic",
+      "asset_path": "icons/lucide/smartphone-music.svg",
+      "upstream_svg_path": "icons/smartphone-music.svg",
+      "upstream_json_path": "icons/smartphone-music.json",
+      "svg_sha256": "f6ef979d90593574a743e6f6c5e685e65de4d4e75ec94483821fe1bd428d106e",
+      "json_sha256": "663ac28723c83e274183e2bf169b4344cfb20b51ef819949383aca31b164a8f1",
+      "contributors": [
+        "karsa-mistmere",
+        "ALADETAN-IFE"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:smartphone",
+        "music",
+        "audio",
+        "sound",
+        "track",
+        "song",
+        "player",
+        "playback",
+        "streaming",
+        "media",
+        "playlist",
+        "ringtone",
+        "melody",
+        "audio player",
+        "listening",
+        "music app"
+      ],
+      "categories": [
+        "$extends:smartphone",
+        "multimedia",
+        "communication"
       ]
     },
     {
@@ -55719,7 +56671,7 @@
       "asset_path": "icons/lucide/subscript.svg",
       "upstream_svg_path": "icons/subscript.svg",
       "upstream_json_path": "icons/subscript.json",
-      "svg_sha256": "d502e0e0a2d6efb8893cf01cbe85ccb03fa479b73bea723473da6a212d061f83",
+      "svg_sha256": "cd6a8479a54980eff188a695bec3314c3ac230fb569a5e48ceabad53c3c49700",
       "json_sha256": "b6e04b7a3bf99498188fb0b65a745888f03e8618f56eeb0c7fc9c6999548021c",
       "contributors": [
         "nabanita-sarkar",
@@ -55960,7 +56912,7 @@
       "asset_path": "icons/lucide/superscript.svg",
       "upstream_svg_path": "icons/superscript.svg",
       "upstream_json_path": "icons/superscript.json",
-      "svg_sha256": "12f49f9a5e23d008d6fb5ce4d8103e611b696820a192b310b34617836a3fa2f6",
+      "svg_sha256": "f5b7b3e4cc8e7d097af312529894c899925b0dabd0175d75bc72c5f189b2fd2b",
       "json_sha256": "059490b486ed6ec50dbb9f09d22246213aeccbec9987fa39a613d522f546266a",
       "contributors": [
         "nabanita-sarkar",
@@ -56284,6 +57236,39 @@
       ]
     },
     {
+      "canonical_name": "table-dictionary",
+      "rust_name": "LucideIcon::TableDictionary",
+      "asset_path": "icons/lucide/table-dictionary.svg",
+      "upstream_svg_path": "icons/table-dictionary.svg",
+      "upstream_json_path": "icons/table-dictionary.json",
+      "svg_sha256": "376103d19f0e37ae2a9862412433568037208dec187650f1198d682dbbc17773",
+      "json_sha256": "92c98d7b1b8d68440dee15152ce9ae06b57ee7d0c5797ae3f8c12a8914ed4813",
+      "contributors": [
+        "colebemis",
+        "zenoamaro",
+        "ericfennis",
+        "csandman",
+        "mittalyashu",
+        "michaelsogos"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:table",
+        "lookup",
+        "key-value",
+        "vocabulary",
+        "taxonomy",
+        "glossary",
+        "lexicon",
+        "mapping"
+      ],
+      "categories": [
+        "$extends:table",
+        "development"
+      ]
+    },
+    {
       "canonical_name": "table-of-contents",
       "rust_name": "LucideIcon::TableOfContents",
       "asset_path": "icons/lucide/table-of-contents.svg",
@@ -56507,6 +57492,30 @@
       "categories": [
         "account",
         "shopping"
+      ]
+    },
+    {
+      "canonical_name": "tag-cog",
+      "rust_name": "LucideIcon::TagCog",
+      "asset_path": "icons/lucide/tag-cog.svg",
+      "upstream_svg_path": "icons/tag-cog.svg",
+      "upstream_json_path": "icons/tag-cog.json",
+      "svg_sha256": "bae03ac252a90879a41e7b8053e4ac9de3787052229fc72ace10a62e9f1f949f",
+      "json_sha256": "4907c26137f37c8ae3e7ef23a8fe1e934ee8ef48d42481cb1bb5657719fcc197",
+      "contributors": [
+        "ericfennis"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:tag",
+        "$group:cog",
+        "pricing",
+        "taxonomy",
+        "automation"
+      ],
+      "categories": [
+        "$extends:tag"
       ]
     },
     {
@@ -57330,6 +58339,40 @@
       ],
       "categories": [
         "text"
+      ]
+    },
+    {
+      "canonical_name": "text-margins",
+      "rust_name": "LucideIcon::TextMargins",
+      "asset_path": "icons/lucide/text-margins.svg",
+      "upstream_svg_path": "icons/text-margins.svg",
+      "upstream_json_path": "icons/text-margins.json",
+      "svg_sha256": "ba88d7aba061fd19fbde5e0b12bd4df488d506c39e9ab0f9de8ac23b66ea8975",
+      "json_sha256": "513c831aa850133b8f18a8a12b40d97c15b726665ea8062abcc5a20df1a38617",
+      "contributors": [
+        "$extends:square-text"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "text",
+        "margins",
+        "margin",
+        "column",
+        "width",
+        "bounds",
+        "gutter",
+        "indent",
+        "paragraph",
+        "measure",
+        "readable",
+        "typography",
+        "guides",
+        "layout"
+      ],
+      "categories": [
+        "text",
+        "layout"
       ]
     },
     {
@@ -58770,6 +59813,32 @@
       ]
     },
     {
+      "canonical_name": "trash-rotate-ccw",
+      "rust_name": "LucideIcon::TrashRotateCcw",
+      "asset_path": "icons/lucide/trash-rotate-ccw.svg",
+      "upstream_svg_path": "icons/trash-rotate-ccw.svg",
+      "upstream_json_path": "icons/trash-rotate-ccw.json",
+      "svg_sha256": "f3eedd83562757d9a4eeff865a949547fe064a0f1e565e5a1cafc8348c6cda2c",
+      "json_sha256": "d174d426f4430b79658a05fc2ac13035733e87bcd2698de26e593cd3ff72ea00",
+      "contributors": [
+        "$extends:trash",
+        "michaelsogos"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:trash",
+        "restore",
+        "undelete",
+        "recover",
+        "retrieve",
+        "undo"
+      ],
+      "categories": [
+        "$extends:trash"
+      ]
+    },
+    {
       "canonical_name": "tree-deciduous",
       "rust_name": "LucideIcon::TreeDeciduous",
       "asset_path": "icons/lucide/tree-deciduous.svg",
@@ -59111,6 +60180,41 @@
       ]
     },
     {
+      "canonical_name": "trowel",
+      "rust_name": "LucideIcon::Trowel",
+      "asset_path": "icons/lucide/trowel.svg",
+      "upstream_svg_path": "icons/trowel.svg",
+      "upstream_json_path": "icons/trowel.json",
+      "svg_sha256": "809fe2f132d9b1fe950eea1bc2d0c206b34e927e6a91ba7f8783023f4fd5af84",
+      "json_sha256": "cb4ee91e8117a5bbfeacef7c337290a140a04ae3dd347b792ed9f04f994afecb",
+      "contributors": [
+        "ericfennis",
+        "rrod497",
+        "theliper"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "masonry",
+        "mortar",
+        "bricklaying",
+        "builder",
+        "construction",
+        "tool",
+        "hand tool",
+        "bricklayer",
+        "brick",
+        "cement",
+        "plaster",
+        "plastering",
+        "pointing",
+        "concrete"
+      ],
+      "categories": [
+        "tools"
+      ]
+    },
+    {
       "canonical_name": "truck",
       "rust_name": "LucideIcon::Truck",
       "asset_path": "icons/lucide/truck.svg",
@@ -59149,7 +60253,7 @@
       "upstream_svg_path": "icons/truck-electric.svg",
       "upstream_json_path": "icons/truck-electric.json",
       "svg_sha256": "6370cfad745cd252fc102414d4709b8e0adf52f70d8367e7fe5ba8bb8cd5920e",
-      "json_sha256": "ba52a5c08c0bb73556d9b71fd891577606416aaa2bc1ab34f05b8e914ebc16ab",
+      "json_sha256": "231b8b6ed8f3d1f49184818422de22e897c090ef88e57f15ab481cd0f01e9420",
       "contributors": [
         "colebemis",
         "ahtohbi4",
@@ -59161,7 +60265,7 @@
         "jordan808",
         "LienMaas",
         "jguddas",
-        "AnnaSasDev"
+        "ScarletBytesDev"
       ],
       "aliases": [],
       "deprecated": false,
@@ -59819,6 +60923,26 @@
       ]
     },
     {
+      "canonical_name": "user-clock",
+      "rust_name": "LucideIcon::UserClock",
+      "asset_path": "icons/lucide/user-clock.svg",
+      "upstream_svg_path": "icons/user-clock.svg",
+      "upstream_json_path": "icons/user-clock.json",
+      "svg_sha256": "8fb9277e59ac8d6a357753e8c30edf274febff6ddab167ce1060e5726f318216",
+      "json_sha256": "92859cbbd0efa7cef7a712c737e0b706626b66561925985b3f4eaf81c9119f4f",
+      "contributors": [
+        "$extends:user"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:user-round-clock"
+      ],
+      "categories": [
+        "$extends:user-round-clock"
+      ]
+    },
+    {
       "canonical_name": "user-cog",
       "rust_name": "LucideIcon::UserCog",
       "asset_path": "icons/lucide/user-cog.svg",
@@ -60035,13 +61159,37 @@
       ]
     },
     {
+      "canonical_name": "user-question-mark",
+      "rust_name": "LucideIcon::UserQuestionMark",
+      "asset_path": "icons/lucide/user-question-mark.svg",
+      "upstream_svg_path": "icons/user-question-mark.svg",
+      "upstream_json_path": "icons/user-question-mark.json",
+      "svg_sha256": "9b301048e62da1a8bd785745a5350bf0f32fb668cc18fe649f4a5d3c2f70eefa",
+      "json_sha256": "2678c24c99ece953eb50c8904c9f73927db9748b4bfd7650643952815d9c08dd",
+      "contributors": [
+        "$extends:user"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:user",
+        "$group:question-mark",
+        "anonymous",
+        "unverified",
+        "verification"
+      ],
+      "categories": [
+        "$extends:user"
+      ]
+    },
+    {
       "canonical_name": "user-round",
       "rust_name": "LucideIcon::UserRound",
       "asset_path": "icons/lucide/user-round.svg",
       "upstream_svg_path": "icons/user-round.svg",
       "upstream_json_path": "icons/user-round.json",
       "svg_sha256": "84870f26f3faf8da45da84174517519e81b9e8f00319c78954fcbb74f50038a1",
-      "json_sha256": "74244d8f2ba41e8864fa5da11c9f9b59571d66e2bee8bf1a7cd5d7751f5d446a",
+      "json_sha256": "a2b433f7ae660271ff500ce94bdcb8e41c21201bc22e179128893dc37d8b4ed8",
       "contributors": [
         "karsa-mistmere"
       ],
@@ -60102,7 +61250,7 @@
       "upstream_svg_path": "icons/user-round-check.svg",
       "upstream_json_path": "icons/user-round-check.json",
       "svg_sha256": "f9e893b8eb5bb11cbc25c2cc02bf2c675813e7be193b47f3a0ab45d0a459370e",
-      "json_sha256": "15033ca4f34011fc04ce87d1f522362037a3f528c14c5f70565ff1ebb074520c",
+      "json_sha256": "80194d7b382aa9fdedcb77c9bc5485bb9f9152a4dd7c7051935b91b7faeec5dc",
       "contributors": [
         "karsa-mistmere"
       ],
@@ -60115,13 +61263,10 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:check",
-        "followed",
-        "subscribed"
+        "$extends:user-check"
       ],
       "categories": [
-        "$extends:user-round"
+        "$extends:user-check"
       ]
     },
     {
@@ -60164,7 +61309,7 @@
       "upstream_svg_path": "icons/user-round-cog.svg",
       "upstream_json_path": "icons/user-round-cog.json",
       "svg_sha256": "e2a0800581b8f4df232961dbf8dcd53b4548f3d807274fa4378375619d992274",
-      "json_sha256": "060eae5b0a86f4351f935cd21adcdbcb88597e97b9a65aa67dd6ebecb8d27a76",
+      "json_sha256": "833f3c216bb183ec0b04a74d24a5b93b384a9364ddfd4543ce54b01f7415c6f4",
       "contributors": [
         "karsa-mistmere",
         "UsamaKhan"
@@ -60178,11 +61323,10 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:cog"
+        "$extends:user-cog"
       ],
       "categories": [
-        "$extends:user-round"
+        "$extends:user-cog"
       ]
     },
     {
@@ -60192,18 +61336,17 @@
       "upstream_svg_path": "icons/user-round-exclamation-point.svg",
       "upstream_json_path": "icons/user-round-exclamation-point.json",
       "svg_sha256": "2f61c7cd7f40155aa783b1fc72c0d2668ffd2a72dcf8ec430427dc24aebc021d",
-      "json_sha256": "cf8d4d17c8d8f1ea13cf97d91795a5907ae093772f715a9ca5dc2f0cb7fb9f43",
+      "json_sha256": "d8cdd298b559ff56bf7a2fd374788e8b6024f3b31f25dac695f166030af9d5f7",
       "contributors": [
         "$extends:user-round"
       ],
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
         "$extends:user-exclamation-point"
       ],
       "categories": [
-        "$extends:user-round"
+        "$extends:user-exclamation-point"
       ]
     },
     {
@@ -60213,32 +61356,17 @@
       "upstream_svg_path": "icons/user-round-group.svg",
       "upstream_json_path": "icons/user-round-group.json",
       "svg_sha256": "25931e8337b2d5d27e6527869b0c6064317106d2c1d8d1ae26f14b44ba20a240",
-      "json_sha256": "b3aba4ecebc922643cc5fb311eb50ba3e8a0489bf2a53c890c820e23a086d312",
+      "json_sha256": "43376383910790542cee926d75cc7114b42febd456b46337ee2e473765a64f9a",
       "contributors": [
         "karsa-mistmere"
       ],
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "group",
-        "team",
-        "community",
-        "membership",
-        "collaboration",
-        "organization",
-        "directory",
-        "staff",
-        "family",
-        "ancestry",
-        "ancestors",
-        "lineage",
-        "parents"
+        "$extends:user-group"
       ],
       "categories": [
-        "$extends:user-round",
-        "people",
-        "social"
+        "$extends:user-group"
       ]
     },
     {
@@ -60248,7 +61376,7 @@
       "upstream_svg_path": "icons/user-round-key.svg",
       "upstream_json_path": "icons/user-round-key.json",
       "svg_sha256": "59979bc9dd0eb431b128977321165e679c1682f52d05a94dd0bc7bc2355318ed",
-      "json_sha256": "a25ac6f7b8d433d961ba213d255168d6b75b109edb47853160e65de65e0bf3a2",
+      "json_sha256": "8c53c39423fffc56e557dea90243c7401ac44feb782864075d8a243af8f42081",
       "contributors": [
         "colebemis",
         "csandman",
@@ -60259,15 +61387,10 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:key",
-        "login",
-        "roles",
-        "permissions"
+        "$extends:user-key"
       ],
       "categories": [
-        "$extends:user-round",
-        "security"
+        "$extends:user-key"
       ]
     },
     {
@@ -60277,7 +61400,7 @@
       "upstream_svg_path": "icons/user-round-minus.svg",
       "upstream_json_path": "icons/user-round-minus.json",
       "svg_sha256": "c3219bd66aebe2f667817ebf80f0ce3fbd176a071c83cf73712dd931ff0c819b",
-      "json_sha256": "a83a77ad8ad1b65bfae4eaab7936ca82e22234aff62652be72edb31dea0eae8e",
+      "json_sha256": "14f0cf0b8b1afc32e779ef8b7a4b20f238496afbfa8d9044273b2f4968492302",
       "contributors": [
         "karsa-mistmere"
       ],
@@ -60290,13 +61413,10 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:minus",
-        "unfollow",
-        "unsubscribe"
+        "$extends:user-minus"
       ],
       "categories": [
-        "$extends:user-round"
+        "$extends:user-minus"
       ]
     },
     {
@@ -60306,7 +61426,7 @@
       "upstream_svg_path": "icons/user-round-pen.svg",
       "upstream_json_path": "icons/user-round-pen.json",
       "svg_sha256": "24eb45160f6318f855493aafd106c15112d16d6fb3ac9a3665dcc4b3cc082195",
-      "json_sha256": "56df2a26511c94fbf00ad655a17abd54d9cb7ec680f073f58242182cd630f3ec",
+      "json_sha256": "ebc3b7deb7cd0457ae49672724e3a64bb428b701bd3438a101fdd3f5bceae912",
       "contributors": [
         "karsa-mistmere",
         "colebemis",
@@ -60316,11 +61436,10 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:pen"
+        "$extends:user-pen"
       ],
       "categories": [
-        "$extends:user-round"
+        "$extends:user-pen"
       ]
     },
     {
@@ -60330,7 +61449,7 @@
       "upstream_svg_path": "icons/user-round-plus.svg",
       "upstream_json_path": "icons/user-round-plus.json",
       "svg_sha256": "03c10a74bcc653585368a82cc565c6f153d0174c52daad052d63fd30ce11d588",
-      "json_sha256": "48c1358cd3a7a5870d2a51e08400da739128358218b8d37920cf6167b131ab97",
+      "json_sha256": "3dc9c0905ec5c5a3ccca14c806364b82125d4c067cb47778855827f888875a10",
       "contributors": [
         "karsa-mistmere"
       ],
@@ -60343,15 +61462,30 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:plus",
-        "follow",
-        "subscribe",
-        "invite",
-        "invitation"
+        "$extends:user-plus"
       ],
       "categories": [
+        "$extends:user-plus"
+      ]
+    },
+    {
+      "canonical_name": "user-round-question-mark",
+      "rust_name": "LucideIcon::UserRoundQuestionMark",
+      "asset_path": "icons/lucide/user-round-question-mark.svg",
+      "upstream_svg_path": "icons/user-round-question-mark.svg",
+      "upstream_json_path": "icons/user-round-question-mark.json",
+      "svg_sha256": "8ed0ff9acd916325975f9a94a4313bb640c9c68bb8a35c8959345878b36a0b52",
+      "json_sha256": "5603d583c1332c219010ef9924a63ab0fa76b9600552d67972d74d07df897bcb",
+      "contributors": [
         "$extends:user-round"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:user-question-mark"
+      ],
+      "categories": [
+        "$extends:user-question-mark"
       ]
     },
     {
@@ -60361,7 +61495,7 @@
       "upstream_svg_path": "icons/user-round-search.svg",
       "upstream_json_path": "icons/user-round-search.json",
       "svg_sha256": "058596df7225fec313c3dfa3d9068a4a6b8f85e47d4d07fa5e1050720ed14a35",
-      "json_sha256": "56d1d4e264938023cf4e7f65b72c3874d9718057f725f70a8eb5b544acb81d8c",
+      "json_sha256": "18fb1300d33e2fdf31b7930d214aaf6f2532a9f40493a3133516ecf4441c7dba",
       "contributors": [
         "jmsv",
         "karsa-mistmere"
@@ -60369,12 +61503,10 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:search"
+        "$extends:user-search"
       ],
       "categories": [
-        "$extends:user-round",
-        "social"
+        "$extends:user-search"
       ]
     },
     {
@@ -60384,7 +61516,7 @@
       "upstream_svg_path": "icons/user-round-shield.svg",
       "upstream_json_path": "icons/user-round-shield.json",
       "svg_sha256": "ab702f2edc5d086d7ae15616398381916801d9b4dd5eb40ecd1d48c632dde1fc",
-      "json_sha256": "e80fe104446eac8f9fe76102072d18700f521586cb39f71cf6fb0732c1357bee",
+      "json_sha256": "0cc838622634d552406222a5d3856d019c2e706975885a561ced45ff25d4b8c9",
       "contributors": [
         "karsa-mistmere",
         "MArtytraM99",
@@ -60393,21 +61525,10 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "security",
-        "protection",
-        "admin",
-        "guard",
-        "privacy",
-        "account",
-        "role",
-        "permissions",
-        "profile",
-        "identity",
-        "trusted"
+        "$extends:user-shield"
       ],
       "categories": [
-        "account",
-        "security"
+        "$extends:user-shield"
       ]
     },
     {
@@ -60417,7 +61538,7 @@
       "upstream_svg_path": "icons/user-round-star.svg",
       "upstream_json_path": "icons/user-round-star.json",
       "svg_sha256": "933766aa67917847597e571e1122efafdbcc2590366f7dd6c37eebb8a9a6a1a0",
-      "json_sha256": "9d61447579b3a38fc02066b9bc2eb5a4e4c98046e5f0bfd07e2f66986d14e200",
+      "json_sha256": "f7630f9c07cf3e15671d5bf63475d4e2a1fe13de31c36e58a321bd5a7dd6f325",
       "contributors": [
         "colebemis",
         "csandman",
@@ -60427,17 +61548,10 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:star",
-        "admin",
-        "avatar",
-        "moderator",
-        "verified",
-        "badge",
-        "champion"
+        "$extends:user-star"
       ],
       "categories": [
-        "$extends:user-round"
+        "$extends:user-star"
       ]
     },
     {
@@ -60487,7 +61601,7 @@
       "upstream_svg_path": "icons/user-round-x.svg",
       "upstream_json_path": "icons/user-round-x.json",
       "svg_sha256": "2b1fb43249a7bd2e9ef9f72412fd86493b5bcace87f8eba7a40677326fd51c59",
-      "json_sha256": "e5ff1d7ad9c2ebd2ea3a950d1767ae113b393f9469981fe0bffc9299ed29a514",
+      "json_sha256": "00ce91e0b89d8cb5b4fb296ce3a407c86e8623ecfbb1798289aedb596cecb227",
       "contributors": [
         "karsa-mistmere"
       ],
@@ -60500,13 +61614,10 @@
       ],
       "deprecated": false,
       "tags": [
-        "$extends:user-round",
-        "$group:x",
-        "unfollow",
-        "unsubscribe"
+        "$extends:user-x"
       ],
       "categories": [
-        "$extends:user-round"
+        "$extends:user-x"
       ]
     },
     {
@@ -60543,7 +61654,7 @@
       "upstream_svg_path": "icons/user-shield.svg",
       "upstream_json_path": "icons/user-shield.json",
       "svg_sha256": "df2d942c69ae3738b5c429bbbdbbe34088d4b3bcae83e94ae99d8d2447d4f9aa",
-      "json_sha256": "f5a5ed1b4bfbb5d714f8126c19b575ec2cb44f0bdc263e19b989dc00e8beb409",
+      "json_sha256": "45715edcfc015f7a843aa6ee488ac4b56e86b41aae34dd3e4b45b8b2f86ea09c",
       "contributors": [
         "MArtytraM99"
       ],
@@ -60553,7 +61664,9 @@
         "$extends:user",
         "$group:shield",
         "permissions",
-        "role"
+        "role",
+        "admin",
+        "trusted"
       ],
       "categories": [
         "$extends:user",
@@ -60568,7 +61681,7 @@
       "upstream_svg_path": "icons/user-star.svg",
       "upstream_json_path": "icons/user-star.json",
       "svg_sha256": "687c994d96daf88ee7738a2360328d5ec5fa16a8f04de7aaf51ff72a569d97d4",
-      "json_sha256": "92aca072a876d5d3c166e0b8c487576634c8d77ae052b8102147e4c3b69209d7",
+      "json_sha256": "97474fa0b913f6c7b0570c0dd38dfcade1f58b074ed73e4012c04d90a3a8a555",
       "contributors": [
         "colebemis",
         "csandman",
@@ -60582,7 +61695,12 @@
       "tags": [
         "$extends:user",
         "$group:star",
-        "admin"
+        "admin",
+        "moderator",
+        "verified",
+        "badge",
+        "champion",
+        "avatar"
       ],
       "categories": [
         "$extends:user"
@@ -60620,8 +61738,8 @@
       "asset_path": "icons/lucide/users.svg",
       "upstream_svg_path": "icons/users.svg",
       "upstream_json_path": "icons/users.json",
-      "svg_sha256": "eeed488a1ec95ba730dd69996536fb65061d6ea273afb2429ae47e65eebf401c",
-      "json_sha256": "13f3dcac731c99ccad6e67c28853da52dbd00ccc326046af7510c7646ebb6723",
+      "svg_sha256": "7f096afebd9d289021112ddc7a7b9f32d46a55c1a4009d8acbfe63c43c47200e",
+      "json_sha256": "648c4c459716c4dd418d36dca9aa5c58ed79e42be8149eee5b79dfc3dea668ae",
       "contributors": [
         "colebemis",
         "csandman",
@@ -60633,7 +61751,12 @@
       "deprecated": false,
       "tags": [
         "$group:user",
-        "group"
+        "group",
+        "members",
+        "membership",
+        "community",
+        "audience",
+        "collection"
       ],
       "categories": [
         "account",
@@ -60674,13 +61797,39 @@
       ]
     },
     {
+      "canonical_name": "users-plus",
+      "rust_name": "LucideIcon::UsersPlus",
+      "asset_path": "icons/lucide/users-plus.svg",
+      "upstream_svg_path": "icons/users-plus.svg",
+      "upstream_json_path": "icons/users-plus.json",
+      "svg_sha256": "caad86185738605741b2d127c2d96d9d6ff45b6fce7aebfc7c0877007ac49f15",
+      "json_sha256": "31687b2525d991ab4f8fc08910b6c91bfa5a83b02d73b61e72cf3a7b9baa3b95",
+      "contributors": [
+        "$extends:users"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:users",
+        "$group:plus",
+        "follow",
+        "subscribe",
+        "invite",
+        "invitation",
+        "team"
+      ],
+      "categories": [
+        "$extends:users"
+      ]
+    },
+    {
       "canonical_name": "users-round",
       "rust_name": "LucideIcon::UsersRound",
       "asset_path": "icons/lucide/users-round.svg",
       "upstream_svg_path": "icons/users-round.svg",
       "upstream_json_path": "icons/users-round.json",
-      "svg_sha256": "8b41ee3ada1609e25a410d64056aa333952cf27d770f0c379a100065270de7f7",
-      "json_sha256": "de1bea46cc761179a41b1ca39e9f5b5a4d28f7bf0b19a9f67682886fefeddaf3",
+      "svg_sha256": "a9eb8df8f4f5639f4e7c00f8b18f3c62e09785a922955361aee299003b409052",
+      "json_sha256": "8bb3ee5b8d97cab6449c4bbecc5606d45ffc105ac27d5832de2fad421e462d0c",
       "contributors": [
         "karsa-mistmere"
       ],
@@ -60706,7 +61855,7 @@
       "upstream_svg_path": "icons/users-round-collaboration.svg",
       "upstream_json_path": "icons/users-round-collaboration.json",
       "svg_sha256": "1701a10c0d49bc444f2d560b4092dc189bf6f4d3e0ae9cb4e8453ae3809f8aaa",
-      "json_sha256": "3bf12a864af54645886fa7e041c7a05f8351ca85ac6f500779527c79423b59df",
+      "json_sha256": "413716effe96f432792111d932e2216e8b9c81635a51fff58ec756d8cfe246e7",
       "contributors": [
         "rrod497",
         "karsa-mistmere"
@@ -60714,22 +61863,31 @@
       "aliases": [],
       "deprecated": false,
       "tags": [
-        "$extends:users-round",
-        "collaboration",
-        "team",
-        "communication",
-        "cooperative",
-        "workspace",
-        "peer-to-peer",
-        "p2p",
-        "shared",
-        "delegation",
-        "handoff",
-        "coauthor"
+        "$extends:users-collaboration"
       ],
       "categories": [
+        "$extends:users-collaboration"
+      ]
+    },
+    {
+      "canonical_name": "users-round-plus",
+      "rust_name": "LucideIcon::UsersRoundPlus",
+      "asset_path": "icons/lucide/users-round-plus.svg",
+      "upstream_svg_path": "icons/users-round-plus.svg",
+      "upstream_json_path": "icons/users-round-plus.json",
+      "svg_sha256": "1a7e38b830280e0ec994ed5f77010e928788fb9d0b0c2e3fb31285bd3048ab49",
+      "json_sha256": "491e681e2d3eff1fcc4c4a2725f8e048b56dac42996c8df4ba6edadc8c632e00",
+      "contributors": [
         "$extends:users-round",
-        "social"
+        "b-at-neu"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:users-plus"
+      ],
+      "categories": [
+        "$extends:users-plus"
       ]
     },
     {
@@ -61363,6 +62521,38 @@
       ]
     },
     {
+      "canonical_name": "volcano",
+      "rust_name": "LucideIcon::Volcano",
+      "asset_path": "icons/lucide/volcano.svg",
+      "upstream_svg_path": "icons/volcano.svg",
+      "upstream_json_path": "icons/volcano.json",
+      "svg_sha256": "c3e19f6408f3425abf7d62ec3b772e6398fd5e17e509f5dbadb5007a8ab65c47",
+      "json_sha256": "dd3311b0efeebbd009dedf84d507bb94c2ffd4313084d88b724cc4cd410b820f",
+      "contributors": [
+        "ericfennis",
+        "karsa-mistmere"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "eruption",
+        "lava",
+        "magma",
+        "ash",
+        "crater",
+        "mountain",
+        "geology",
+        "disaster",
+        "hazard",
+        "nature"
+      ],
+      "categories": [
+        "nature",
+        "weather",
+        "travel"
+      ]
+    },
+    {
       "canonical_name": "volleyball",
       "rust_name": "LucideIcon::Volleyball",
       "asset_path": "icons/lucide/volleyball.svg",
@@ -61723,6 +62913,41 @@
       ]
     },
     {
+      "canonical_name": "wardrobe",
+      "rust_name": "LucideIcon::Wardrobe",
+      "asset_path": "icons/lucide/wardrobe.svg",
+      "upstream_svg_path": "icons/wardrobe.svg",
+      "upstream_json_path": "icons/wardrobe.json",
+      "svg_sha256": "b0d5791aada5884ff5016e9d73d284bb3090de7372d473b2af65e02e834743f0",
+      "json_sha256": "effc37b2c171894c25160b12fa98156dc868474bbd6f73bf2e27ebb3ec381327",
+      "contributors": [
+        "AJAyanbisi",
+        "danielbayley",
+        "karsa-mistmere"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "armoire",
+        "bedroom",
+        "cabinet",
+        "closet",
+        "clothes",
+        "clothing",
+        "apparel",
+        "cupboard",
+        "dresser",
+        "drawer",
+        "shelves",
+        "furniture",
+        "storage"
+      ],
+      "categories": [
+        "home",
+        "shopping"
+      ]
+    },
+    {
       "canonical_name": "warehouse",
       "rust_name": "LucideIcon::Warehouse",
       "asset_path": "icons/lucide/warehouse.svg",
@@ -61749,6 +62974,163 @@
         "buildings",
         "navigation",
         "logistics"
+      ]
+    },
+    {
+      "canonical_name": "warehouse-arrow-down",
+      "rust_name": "LucideIcon::WarehouseArrowDown",
+      "asset_path": "icons/lucide/warehouse-arrow-down.svg",
+      "upstream_svg_path": "icons/warehouse-arrow-down.svg",
+      "upstream_json_path": "icons/warehouse-arrow-down.json",
+      "svg_sha256": "7c5f1ecabdfb10cd8e8f94983a23f7043437895f66f6fff8ccf4a015cb646b00",
+      "json_sha256": "bd876c0d7a45bdb25ab622940926973654ad78b14823716e59cd90a4ae441922",
+      "contributors": [
+        "karsa-mistmere",
+        "guibi-dev"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:warehouse",
+        "$group:direction-down",
+        "close",
+        "lower",
+        "download",
+        "garage door",
+        "loading dock",
+        "inbound",
+        "receiving",
+        "inventory"
+      ],
+      "categories": [
+        "$extends:warehouse",
+        "home"
+      ]
+    },
+    {
+      "canonical_name": "warehouse-arrow-up",
+      "rust_name": "LucideIcon::WarehouseArrowUp",
+      "asset_path": "icons/lucide/warehouse-arrow-up.svg",
+      "upstream_svg_path": "icons/warehouse-arrow-up.svg",
+      "upstream_json_path": "icons/warehouse-arrow-up.json",
+      "svg_sha256": "9a7054cb6ba00b1157fa6a365c5efa7ca36f7fa4208a56163acd007f6feae9c7",
+      "json_sha256": "7665aa19f5a17a74977fb190eaa99e12a4eaff148b8d6ee6ff7cee3ec71b061a",
+      "contributors": [
+        "karsa-mistmere",
+        "guibi-dev"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:warehouse",
+        "$group:direction-up",
+        "open",
+        "raise",
+        "upload",
+        "garage door",
+        "loading dock",
+        "data ingestion",
+        "ingest",
+        "shutter door",
+        "roll-up door"
+      ],
+      "categories": [
+        "$extends:warehouse",
+        "home"
+      ]
+    },
+    {
+      "canonical_name": "warehouse-lock",
+      "rust_name": "LucideIcon::WarehouseLock",
+      "asset_path": "icons/lucide/warehouse-lock.svg",
+      "upstream_svg_path": "icons/warehouse-lock.svg",
+      "upstream_json_path": "icons/warehouse-lock.json",
+      "svg_sha256": "e058c5f77695282d50f32f4a32b989a041cbbbced1b9320c7803232ce4d45d6f",
+      "json_sha256": "0a72831974e4e70666137d9a00ff3ebd6beeffbbff5c5bd753073fe404ed117f",
+      "contributors": [
+        "karsa-mistmere",
+        "guibi-dev"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:warehouse",
+        "$group:lock",
+        "garage door",
+        "access control",
+        "inventory",
+        "secure storage"
+      ],
+      "categories": [
+        "$extends:warehouse",
+        "home",
+        "security"
+      ]
+    },
+    {
+      "canonical_name": "warehouse-opened",
+      "rust_name": "LucideIcon::WarehouseOpened",
+      "asset_path": "icons/lucide/warehouse-opened.svg",
+      "upstream_svg_path": "icons/warehouse-opened.svg",
+      "upstream_json_path": "icons/warehouse-opened.json",
+      "svg_sha256": "5fd048e688478e37e56468a56aee9e3e4f94535f1fcada88a5b7d0a1e38b8687",
+      "json_sha256": "2d0e5a1bbe90dff090d296a2dbbbedb7462787f4f99fcd41ea016d3f5737fe8d",
+      "contributors": [
+        "karsa-mistmere",
+        "guibi-dev"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:warehouse",
+        "open",
+        "garage door",
+        "loading dock",
+        "entrance",
+        "accessible",
+        "loading bay",
+        "bay door",
+        "roll-up door"
+      ],
+      "categories": [
+        "$extends:warehouse",
+        "home"
+      ]
+    },
+    {
+      "canonical_name": "warehouse-plug",
+      "rust_name": "LucideIcon::WarehousePlug",
+      "asset_path": "icons/lucide/warehouse-plug.svg",
+      "upstream_svg_path": "icons/warehouse-plug.svg",
+      "upstream_json_path": "icons/warehouse-plug.json",
+      "svg_sha256": "3e643ff51b25f5032827a89fab2ae360dbc5d464924673d8b8183251c15e9907",
+      "json_sha256": "bb3c6f10c56c3cdd063232fa29d4b9c66fc24754159d3aeb4f0f4d198f377b2f",
+      "contributors": [
+        "karsa-mistmere",
+        "guibi-dev"
+      ],
+      "aliases": [],
+      "deprecated": false,
+      "tags": [
+        "$extends:warehouse",
+        "autarky",
+        "energy",
+        "electricity",
+        "power",
+        "charger",
+        "garage",
+        "integration",
+        "data warehouse",
+        "socket",
+        "outlet",
+        "electrical",
+        "charging",
+        "electric vehicle"
+      ],
+      "categories": [
+        "$extends:warehouse",
+        "home",
+        "sustainability"
       ]
     },
     {

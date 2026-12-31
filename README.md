@@ -1,7 +1,7 @@
 # gpui-icons
 
-The complete Lucide icon set for GPUI: **2,181 canonical icons and 325 aliases**
-from Lucide 1.89.0. Every icon uses the original upstream SVG, embedded in your
+The complete Lucide icon set for GPUI: **2,228 canonical icons and 325 aliases**
+from Lucide 1.98.0. Every icon uses the original upstream SVG, embedded in your
 application. Native and WASM use the same assets without fetching anything at runtime.
 
 This is a standalone icon library. You can use it with any GPUI application;
@@ -120,7 +120,7 @@ new icon: `LucideIcon::Trash2` is `Trash`, and `LucideIcon::TriangleAlert` is
 
 The [release manifest](RELEASE-MANIFEST.json) records canonical names, aliases,
 tags, categories, contributors, and hashes for every upstream SVG and metadata
-file. Assets come from [Lucide 1.89.0](https://github.com/lucide-icons/lucide/tree/e284334dbe0a2d4ec1d6656f829b9c86355b9d8a).
+file. Assets come from [Lucide 1.98.0](https://github.com/lucide-icons/lucide/tree/6f86565e1bb5cd31eac606e87aa40369bf71b652).
 
 To regenerate, run `python3 scripts/generate.py`. The script fetches the
 pinned upstream commit with git, checks its hash, and reads it with

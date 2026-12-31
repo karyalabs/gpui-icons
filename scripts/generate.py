@@ -12,10 +12,10 @@ import tarfile
 import tempfile
 import tomllib
 
-RELEASE = "1.89.0"
-COMMIT = "e284334dbe0a2d4ec1d6656f829b9c86355b9d8a"
+RELEASE = "1.98.0"
+COMMIT = "6f86565e1bb5cd31eac606e87aa40369bf71b652"
 REPOSITORY = "https://github.com/lucide-icons/lucide"
-ICON_COUNT = 2181
+ICON_COUNT = 2228
 SVG_FOOTER = "</svg>\n"
 # Formerly canonical icons that upstream renamed; each keeps a deprecated const.
 LEGACY = ["accessibility", "album", "archive-restore", "badge-alert", "battery-warning", "bike",

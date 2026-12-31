@@ -1,6 +1,6 @@
 //! The complete, embedded Lucide icon set for GPUI.
 //!
-//! All canonical icons and aliases come from the pinned Lucide 1.89.0 release.
+//! All canonical icons and aliases come from the pinned Lucide 1.98.0 release.
 //! Native and WASM applications render the same upstream SVG bytes, with no
 //! network requests, font glyphs, or substitute shapes.
 
@@ -173,7 +173,7 @@ mod tests {
         assert_eq!(manifest["crate"]["gpui_version"], "=0.3.0");
         let entries = manifest["icons"].as_array().unwrap();
         let renderer = gpui::SvgRenderer::new(std::sync::Arc::new(LucideAssetSource));
-        assert_eq!(entries.len(), 2181);
+        assert_eq!(entries.len(), 2228);
         assert_eq!(LucideIcon::ALL.len(), entries.len());
         for (icon, entry) in LucideIcon::ALL.into_iter().zip(entries) {
             assert_eq!(icon.canonical_name(), entry["canonical_name"]);
