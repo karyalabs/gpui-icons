@@ -37,7 +37,7 @@ Or add it to `Cargo.toml` yourself:
 ```toml
 [dependencies]
 gpui-icons = "0.11.0"
-# The GPUI runtime gpui-icons is built against; GPUI Kit 1.x uses the same one.
+# The GPUI runtime gpui-icons is built against; GPUI Kit 1.0.0 to 1.2.0 use the same one.
 gpui = "=0.3.0"
 ```
 
