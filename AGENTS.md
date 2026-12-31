@@ -47,30 +47,41 @@ Rust comes from `rust-toolchain.toml` through rustup. The minimum version is
 - **The tests repeat the icon count and the GPUI version.** That is so that a
   bump is noticed. Update them with it.
 - **CI on a pull request runs no tests.** Add the `tests` label and push, or run
-  them here. `main` always runs them, with the minimum Rust, before a release.
+  them here. `main` always runs them before a release, and type-checks with the
+  minimum Rust.
 
 ## Moving to a new Lucide
 
 1. In `scripts/generate.py` set `RELEASE`, `COMMIT` (the release tag's commit) and
-   `ICON_COUNT`. Run it.
-2. It stops with a reason when something needs a decision. An old name that
-   disappeared from `LucideIcon`: add it to `LEGACY` if upstream made it an
-   alias. A legacy name that is an icon again: remove it from the list.
-3. Look for icons that vanished with no alias. That breaks users, so it needs a
-   new minor version and a line in the release notes:
+   `ICON_COUNT` (the number of `icons/*.svg` files at that commit). Run it.
+2. It stops when
+   - the count is wrong (`Incomplete pinned Lucide set`);
+   - a `LEGACY` name is an icon again: take it off the list;
+   - a `LEGACY` name is no longer an alias, with a bare `KeyError`: that name is
+     gone, see step 3;
+   - names collide, or an icon has another `<svg>` tag: read the message.
+
+   `assets/` may be half written then. Fix the cause and run it again.
+3. **It does not stop when an icon was renamed or removed.** The variant just
+   leaves `LucideIcon`, which breaks users. List them:
 
    ```sh
    git diff --name-status -- assets/lucide | grep '^D.*svg$'
    ```
 
-4. Update the version and counts in `README.md`, the heading of `src/lib.rs` and
-   the tests, then run all the commands above.
+   Look each one up in `ALIASES` in `src/generated.rs`. With an alias, it was
+   renamed: add it to `LEGACY` and generate again. Without one it is gone: that
+   needs a new minor version and a line in the release notes.
+4. Update the version, the counts and the commit link in `README.md`, the heading
+   of `src/lib.rs` and the counts in its tests (they also hold the hash of
+   `LICENSE`), then run all the commands above.
 
 ## Releasing
 
 **Merging a version bump to `main` publishes to crates.io**, for good, so merging
 one needs the maintainer's yes. Set `version` in `Cargo.toml`, run the generator
-(it writes the manifest) and `cargo check` (it writes the lock file). A change of
+(it writes the manifest) and `cargo check` (it writes the lock file), and update
+the install lines in `README.md`. A change of
 GPUI version is a new minor version. The workflow then opens gpuicn's pull
 request. Release this crate before the gpuicn that needs it. If a job fails,
 re-run it: each step skips what is done.
