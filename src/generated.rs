@@ -213,6 +213,8 @@ pub enum LucideIcon {
     ArrowsFromAxisHorizontal,
     /// The Lucide `arrows-from-axis-vertical` icon.
     ArrowsFromAxisVertical,
+    /// The Lucide `arrows-out-vertical-in-horizontal` icon.
+    ArrowsOutVerticalInHorizontal,
     /// The Lucide `arrows-to-axis-dashed-horizontal` icon.
     ArrowsToAxisDashedHorizontal,
     /// The Lucide `arrows-to-axis-dashed-vertical` icon.
@@ -277,6 +279,8 @@ pub enum LucideIcon {
     BadgeJapaneseYen,
     /// The Lucide `badge-minus` icon.
     BadgeMinus,
+    /// The Lucide `badge-off` icon.
+    BadgeOff,
     /// The Lucide `badge-percent` icon.
     BadgePercent,
     /// The Lucide `badge-plus` icon.
@@ -311,6 +315,8 @@ pub enum LucideIcon {
     BangladeshiTaka,
     /// The Lucide `banknote` icon.
     Banknote,
+    /// The Lucide `banknote-arrow-bend-up-left` icon.
+    BanknoteArrowBendUpLeft,
     /// The Lucide `banknote-arrow-down` icon.
     BanknoteArrowDown,
     /// The Lucide `banknote-arrow-up` icon.
@@ -395,6 +401,8 @@ pub enum LucideIcon {
     BetweenVerticalStart,
     /// The Lucide `biceps-flexed` icon.
     BicepsFlexed,
+    /// The Lucide `big-wave` icon.
+    BigWave,
     /// The Lucide `binary` icon.
     Binary,
     /// The Lucide `binoculars` icon.
@@ -629,8 +637,14 @@ pub enum LucideIcon {
     CalendarClock,
     /// The Lucide `calendar-cog` icon.
     CalendarCog,
+    /// The Lucide `calendar-day-first` icon.
+    CalendarDayFirst,
+    /// The Lucide `calendar-day-last` icon.
+    CalendarDayLast,
     /// The Lucide `calendar-days` icon.
     CalendarDays,
+    /// The Lucide `calendar-dot` icon.
+    CalendarDot,
     /// The Lucide `calendar-fold` icon.
     CalendarFold,
     /// The Lucide `calendar-heart` icon.
@@ -693,8 +707,12 @@ pub enum LucideIcon {
     CarBattery,
     /// The Lucide `car-front` icon.
     CarFront,
+    /// The Lucide `car-plug` icon.
+    CarPlug,
     /// The Lucide `car-taxi-front` icon.
     CarTaxiFront,
+    /// The Lucide `car-zap` icon.
+    CarZap,
     /// The Lucide `caravan` icon.
     Caravan,
     /// The Lucide `card-sim` icon.
@@ -925,6 +943,8 @@ pub enum LucideIcon {
     CircleDivide,
     /// The Lucide `circle-dollar-sign` icon.
     CircleDollarSign,
+    /// The Lucide `circle-dollar-sign-off` icon.
+    CircleDollarSignOff,
     /// The Lucide `circle-dot` icon.
     CircleDot,
     /// The Lucide `circle-dot-dashed` icon.
@@ -1031,6 +1051,8 @@ pub enum LucideIcon {
     CircleSlash2,
     /// The Lucide `circle-small` icon.
     CircleSmall,
+    /// The Lucide `circle-small-off` icon.
+    CircleSmallOff,
     /// The Lucide `circle-speed-lines` icon.
     CircleSpeedLines,
     /// The Lucide `circle-star` icon.
@@ -1043,6 +1065,8 @@ pub enum LucideIcon {
     CircleUserRound,
     /// The Lucide `circle-x` icon.
     CircleX,
+    /// The Lucide `circles-small` icon.
+    CirclesSmall,
     /// The Lucide `circuit-board` icon.
     CircuitBoard,
     /// The Lucide `citrus` icon.
@@ -1121,8 +1145,12 @@ pub enum LucideIcon {
     ClockFading,
     /// The Lucide `clock-plus` icon.
     ClockPlus,
+    /// The Lucide `clock-x` icon.
+    ClockX,
     /// The Lucide `closed-caption` icon.
     ClosedCaption,
+    /// The Lucide `clothes-iron` icon.
+    ClothesIron,
     /// The Lucide `cloud` icon.
     Cloud,
     /// The Lucide `cloud-backup` icon.
@@ -1413,6 +1441,8 @@ pub enum LucideIcon {
     Drum,
     /// The Lucide `drumstick` icon.
     Drumstick,
+    /// The Lucide `duck` icon.
+    Duck,
     /// The Lucide `dumbbell` icon.
     Dumbbell,
     /// The Lucide `ear` icon.
@@ -1431,6 +1461,8 @@ pub enum LucideIcon {
     Eclipse,
     /// The Lucide `egg` icon.
     Egg,
+    /// The Lucide `egg-crack` icon.
+    EggCrack,
     /// The Lucide `egg-fried` icon.
     EggFried,
     /// The Lucide `egg-off` icon.
@@ -1677,6 +1709,8 @@ pub enum LucideIcon {
     FolderArchive,
     /// The Lucide `folder-bookmark` icon.
     FolderBookmark,
+    /// The Lucide `folder-box` icon.
+    FolderBox,
     /// The Lucide `folder-check` icon.
     FolderCheck,
     /// The Lucide `folder-clock` icon.
@@ -1709,6 +1743,8 @@ pub enum LucideIcon {
     FolderMinus,
     /// The Lucide `folder-network` icon.
     FolderNetwork,
+    /// The Lucide `folder-off` icon.
+    FolderOff,
     /// The Lucide `folder-open` icon.
     FolderOpen,
     /// The Lucide `folder-open-dot` icon.
@@ -1921,6 +1957,8 @@ pub enum LucideIcon {
     Hamburger,
     /// The Lucide `hammer` icon.
     Hammer,
+    /// The Lucide `hammer-ball-peen` icon.
+    HammerBallPeen,
     /// The Lucide `hand` icon.
     Hand,
     /// The Lucide `hand-coins` icon.
@@ -2035,6 +2073,8 @@ pub enum LucideIcon {
     HouseArrowRight,
     /// The Lucide `house-cog` icon.
     HouseCog,
+    /// The Lucide `house-crack-ground` icon.
+    HouseCrackGround,
     /// The Lucide `house-heart` icon.
     HouseHeart,
     /// The Lucide `house-plug` icon.
@@ -2149,6 +2189,10 @@ pub enum LucideIcon {
     LaptopMinimal,
     /// The Lucide `laptop-minimal-check` icon.
     LaptopMinimalCheck,
+    /// The Lucide `laptop-minimal-off` icon.
+    LaptopMinimalOff,
+    /// The Lucide `laptop-minimal-x` icon.
+    LaptopMinimalX,
     /// The Lucide `laser` icon.
     Laser,
     /// The Lucide `lasso` icon.
@@ -2197,6 +2241,10 @@ pub enum LucideIcon {
     Leaf,
     /// The Lucide `leafy-green` icon.
     LeafyGreen,
+    /// The Lucide `leather` icon.
+    Leather,
+    /// The Lucide `leather-off` icon.
+    LeatherOff,
     /// The Lucide `lectern` icon.
     Lectern,
     /// The Lucide `lens` icon.
@@ -2473,6 +2521,10 @@ pub enum LucideIcon {
     MarsStroke,
     /// The Lucide `martini` icon.
     Martini,
+    /// The Lucide `material-roll` icon.
+    MaterialRoll,
+    /// The Lucide `material-roll-off` icon.
+    MaterialRollOff,
     /// The Lucide `maximize` icon.
     Maximize,
     /// The Lucide `maximize-2` icon.
@@ -2835,6 +2887,8 @@ pub enum LucideIcon {
     PaperBag,
     /// The Lucide `paperclip` icon.
     Paperclip,
+    /// The Lucide `parallelogram` icon.
+    Parallelogram,
     /// The Lucide `parasol` icon.
     Parasol,
     /// The Lucide `parentheses` icon.
@@ -3267,6 +3321,8 @@ pub enum LucideIcon {
     SearchCode,
     /// The Lucide `search-exclamation-point` icon.
     SearchExclamationPoint,
+    /// The Lucide `search-plus` icon.
+    SearchPlus,
     /// The Lucide `search-slash` icon.
     SearchSlash,
     /// The Lucide `search-sparkles` icon.
@@ -3315,6 +3371,8 @@ pub enum LucideIcon {
     ShelvingUnit,
     /// The Lucide `shield` icon.
     Shield,
+    /// The Lucide `shield-arrow-right-enter` icon.
+    ShieldArrowRightEnter,
     /// The Lucide `shield-ban` icon.
     ShieldBan,
     /// The Lucide `shield-check` icon.
@@ -3425,6 +3483,8 @@ pub enum LucideIcon {
     Smartphone,
     /// The Lucide `smartphone-charging` icon.
     SmartphoneCharging,
+    /// The Lucide `smartphone-music` icon.
+    SmartphoneMusic,
     /// The Lucide `smartphone-nfc` icon.
     SmartphoneNfc,
     /// The Lucide `smartphone-user-round` icon.
@@ -3871,6 +3931,8 @@ pub enum LucideIcon {
     TableCellsSplit,
     /// The Lucide `table-columns-split` icon.
     TableColumnsSplit,
+    /// The Lucide `table-dictionary` icon.
+    TableDictionary,
     /// The Lucide `table-of-contents` icon.
     TableOfContents,
     /// The Lucide `table-properties` icon.
@@ -3887,6 +3949,8 @@ pub enum LucideIcon {
     Tablets,
     /// The Lucide `tag` icon.
     Tag,
+    /// The Lucide `tag-cog` icon.
+    TagCog,
     /// The Lucide `tag-plus` icon.
     TagPlus,
     /// The Lucide `tag-x` icon.
@@ -3943,6 +4007,8 @@ pub enum LucideIcon {
     TextCursorInput,
     /// The Lucide `text-initial` icon.
     TextInitial,
+    /// The Lucide `text-margins` icon.
+    TextMargins,
     /// The Lucide `text-pen` icon.
     TextPen,
     /// The Lucide `text-quote` icon.
@@ -4045,6 +4111,8 @@ pub enum LucideIcon {
     TrashLeaf,
     /// The Lucide `trash-off` icon.
     TrashOff,
+    /// The Lucide `trash-rotate-ccw` icon.
+    TrashRotateCcw,
     /// The Lucide `tree-deciduous` icon.
     TreeDeciduous,
     /// The Lucide `tree-palm` icon.
@@ -4069,6 +4137,8 @@ pub enum LucideIcon {
     TriangleRight,
     /// The Lucide `trophy` icon.
     Trophy,
+    /// The Lucide `trowel` icon.
+    Trowel,
     /// The Lucide `truck` icon.
     Truck,
     /// The Lucide `truck-electric` icon.
@@ -4119,6 +4189,8 @@ pub enum LucideIcon {
     User,
     /// The Lucide `user-check` icon.
     UserCheck,
+    /// The Lucide `user-clock` icon.
+    UserClock,
     /// The Lucide `user-cog` icon.
     UserCog,
     /// The Lucide `user-exclamation-point` icon.
@@ -4135,6 +4207,8 @@ pub enum LucideIcon {
     UserPen,
     /// The Lucide `user-plus` icon.
     UserPlus,
+    /// The Lucide `user-question-mark` icon.
+    UserQuestionMark,
     /// The Lucide `user-round` icon.
     UserRound,
     /// The Lucide `user-round-arrow-left` icon.
@@ -4157,6 +4231,8 @@ pub enum LucideIcon {
     UserRoundPen,
     /// The Lucide `user-round-plus` icon.
     UserRoundPlus,
+    /// The Lucide `user-round-question-mark` icon.
+    UserRoundQuestionMark,
     /// The Lucide `user-round-search` icon.
     UserRoundSearch,
     /// The Lucide `user-round-shield` icon.
@@ -4179,10 +4255,14 @@ pub enum LucideIcon {
     Users,
     /// The Lucide `users-collaboration` icon.
     UsersCollaboration,
+    /// The Lucide `users-plus` icon.
+    UsersPlus,
     /// The Lucide `users-round` icon.
     UsersRound,
     /// The Lucide `users-round-collaboration` icon.
     UsersRoundCollaboration,
+    /// The Lucide `users-round-plus` icon.
+    UsersRoundPlus,
     /// The Lucide `utensils` icon.
     Utensils,
     /// The Lucide `utensils-crossed` icon.
@@ -4225,6 +4305,8 @@ pub enum LucideIcon {
     VirusOff,
     /// The Lucide `voicemail` icon.
     Voicemail,
+    /// The Lucide `volcano` icon.
+    Volcano,
     /// The Lucide `volleyball` icon.
     Volleyball,
     /// The Lucide `volume` icon.
@@ -4251,8 +4333,20 @@ pub enum LucideIcon {
     Wand,
     /// The Lucide `wand-sparkles` icon.
     WandSparkles,
+    /// The Lucide `wardrobe` icon.
+    Wardrobe,
     /// The Lucide `warehouse` icon.
     Warehouse,
+    /// The Lucide `warehouse-arrow-down` icon.
+    WarehouseArrowDown,
+    /// The Lucide `warehouse-arrow-up` icon.
+    WarehouseArrowUp,
+    /// The Lucide `warehouse-lock` icon.
+    WarehouseLock,
+    /// The Lucide `warehouse-opened` icon.
+    WarehouseOpened,
+    /// The Lucide `warehouse-plug` icon.
+    WarehousePlug,
     /// The Lucide `warehouse-waves` icon.
     WarehouseWaves,
     /// The Lucide `washing-machine` icon.
@@ -4368,7 +4462,7 @@ pub enum LucideIcon {
 }
 impl LucideIcon {
     /// Every canonical icon, sorted by name.
-    pub const ALL: [Self; 2181] = [
+    pub const ALL: [Self; 2228] = [
         Self::AArrowDown,
         Self::AArrowUp,
         Self::ALargeSmall,
@@ -4474,6 +4568,7 @@ impl LucideIcon {
         Self::ArrowsFromAxisDashedVertical,
         Self::ArrowsFromAxisHorizontal,
         Self::ArrowsFromAxisVertical,
+        Self::ArrowsOutVerticalInHorizontal,
         Self::ArrowsToAxisDashedHorizontal,
         Self::ArrowsToAxisDashedVertical,
         Self::ArrowsToAxisHorizontal,
@@ -4506,6 +4601,7 @@ impl LucideIcon {
         Self::BadgeInfo,
         Self::BadgeJapaneseYen,
         Self::BadgeMinus,
+        Self::BadgeOff,
         Self::BadgePercent,
         Self::BadgePlus,
         Self::BadgePoundSterling,
@@ -4523,6 +4619,7 @@ impl LucideIcon {
         Self::Bandage,
         Self::BangladeshiTaka,
         Self::Banknote,
+        Self::BanknoteArrowBendUpLeft,
         Self::BanknoteArrowDown,
         Self::BanknoteArrowUp,
         Self::BanknoteCheck,
@@ -4565,6 +4662,7 @@ impl LucideIcon {
         Self::BetweenVerticalEnd,
         Self::BetweenVerticalStart,
         Self::BicepsFlexed,
+        Self::BigWave,
         Self::Binary,
         Self::Binoculars,
         Self::Biohazard,
@@ -4682,7 +4780,10 @@ impl LucideIcon {
         Self::CalendarChevronsRight,
         Self::CalendarClock,
         Self::CalendarCog,
+        Self::CalendarDayFirst,
+        Self::CalendarDayLast,
         Self::CalendarDays,
+        Self::CalendarDot,
         Self::CalendarFold,
         Self::CalendarHeart,
         Self::CalendarMinus,
@@ -4714,7 +4815,9 @@ impl LucideIcon {
         Self::Car,
         Self::CarBattery,
         Self::CarFront,
+        Self::CarPlug,
         Self::CarTaxiFront,
+        Self::CarZap,
         Self::Caravan,
         Self::CardSim,
         Self::CaretsFromAxisDashedHorizontal,
@@ -4830,6 +4933,7 @@ impl LucideIcon {
         Self::CircleDashedCheck,
         Self::CircleDivide,
         Self::CircleDollarSign,
+        Self::CircleDollarSignOff,
         Self::CircleDot,
         Self::CircleDotDashed,
         Self::CircleEllipsis,
@@ -4883,12 +4987,14 @@ impl LucideIcon {
         Self::CircleSlash,
         Self::CircleSlash2,
         Self::CircleSmall,
+        Self::CircleSmallOff,
         Self::CircleSpeedLines,
         Self::CircleStar,
         Self::CircleStop,
         Self::CircleUser,
         Self::CircleUserRound,
         Self::CircleX,
+        Self::CirclesSmall,
         Self::CircuitBoard,
         Self::Citrus,
         Self::Clapperboard,
@@ -4928,7 +5034,9 @@ impl LucideIcon {
         Self::ClockExclamationPoint,
         Self::ClockFading,
         Self::ClockPlus,
+        Self::ClockX,
         Self::ClosedCaption,
+        Self::ClothesIron,
         Self::Cloud,
         Self::CloudBackup,
         Self::CloudCheck,
@@ -5074,6 +5182,7 @@ impl LucideIcon {
         Self::Droplets,
         Self::Drum,
         Self::Drumstick,
+        Self::Duck,
         Self::Dumbbell,
         Self::Ear,
         Self::EarOff,
@@ -5083,6 +5192,7 @@ impl LucideIcon {
         Self::EarthLock,
         Self::Eclipse,
         Self::Egg,
+        Self::EggCrack,
         Self::EggFried,
         Self::EggOff,
         Self::EighthNote,
@@ -5206,6 +5316,7 @@ impl LucideIcon {
         Self::Folder,
         Self::FolderArchive,
         Self::FolderBookmark,
+        Self::FolderBox,
         Self::FolderCheck,
         Self::FolderClock,
         Self::FolderClosed,
@@ -5222,6 +5333,7 @@ impl LucideIcon {
         Self::FolderLock,
         Self::FolderMinus,
         Self::FolderNetwork,
+        Self::FolderOff,
         Self::FolderOpen,
         Self::FolderOpenDot,
         Self::FolderOutput,
@@ -5328,6 +5440,7 @@ impl LucideIcon {
         Self::Ham,
         Self::Hamburger,
         Self::Hammer,
+        Self::HammerBallPeen,
         Self::Hand,
         Self::HandCoins,
         Self::HandFist,
@@ -5385,6 +5498,7 @@ impl LucideIcon {
         Self::HouseArrowLeft,
         Self::HouseArrowRight,
         Self::HouseCog,
+        Self::HouseCrackGround,
         Self::HouseHeart,
         Self::HousePlug,
         Self::HousePlus,
@@ -5442,6 +5556,8 @@ impl LucideIcon {
         Self::Laptop,
         Self::LaptopMinimal,
         Self::LaptopMinimalCheck,
+        Self::LaptopMinimalOff,
+        Self::LaptopMinimalX,
         Self::Laser,
         Self::Lasso,
         Self::LassoSelect,
@@ -5466,6 +5582,8 @@ impl LucideIcon {
         Self::LayoutTemplate,
         Self::Leaf,
         Self::LeafyGreen,
+        Self::Leather,
+        Self::LeatherOff,
         Self::Lectern,
         Self::Lens,
         Self::LensConcave,
@@ -5604,6 +5722,8 @@ impl LucideIcon {
         Self::Mars,
         Self::MarsStroke,
         Self::Martini,
+        Self::MaterialRoll,
+        Self::MaterialRollOff,
         Self::Maximize,
         Self::Maximize2,
         Self::Medal,
@@ -5785,6 +5905,7 @@ impl LucideIcon {
         Self::PanelsTopLeft,
         Self::PaperBag,
         Self::Paperclip,
+        Self::Parallelogram,
         Self::Parasol,
         Self::Parentheses,
         Self::Park,
@@ -6001,6 +6122,7 @@ impl LucideIcon {
         Self::SearchCheck,
         Self::SearchCode,
         Self::SearchExclamationPoint,
+        Self::SearchPlus,
         Self::SearchSlash,
         Self::SearchSparkles,
         Self::SearchX,
@@ -6025,6 +6147,7 @@ impl LucideIcon {
         Self::Shell,
         Self::ShelvingUnit,
         Self::Shield,
+        Self::ShieldArrowRightEnter,
         Self::ShieldBan,
         Self::ShieldCheck,
         Self::ShieldCog,
@@ -6080,6 +6203,7 @@ impl LucideIcon {
         Self::SlidersVertical,
         Self::Smartphone,
         Self::SmartphoneCharging,
+        Self::SmartphoneMusic,
         Self::SmartphoneNfc,
         Self::SmartphoneUserRound,
         Self::Snail,
@@ -6303,6 +6427,7 @@ impl LucideIcon {
         Self::TableCellsMerge,
         Self::TableCellsSplit,
         Self::TableColumnsSplit,
+        Self::TableDictionary,
         Self::TableOfContents,
         Self::TableProperties,
         Self::TableRowsSplit,
@@ -6311,6 +6436,7 @@ impl LucideIcon {
         Self::TabletSmartphone,
         Self::Tablets,
         Self::Tag,
+        Self::TagCog,
         Self::TagPlus,
         Self::TagX,
         Self::Tags,
@@ -6339,6 +6465,7 @@ impl LucideIcon {
         Self::TextCursor,
         Self::TextCursorInput,
         Self::TextInitial,
+        Self::TextMargins,
         Self::TextPen,
         Self::TextQuote,
         Self::TextSearch,
@@ -6390,6 +6517,7 @@ impl LucideIcon {
         Self::Trash,
         Self::TrashLeaf,
         Self::TrashOff,
+        Self::TrashRotateCcw,
         Self::TreeDeciduous,
         Self::TreePalm,
         Self::TreePine,
@@ -6402,6 +6530,7 @@ impl LucideIcon {
         Self::TriangleExclamationPoint,
         Self::TriangleRight,
         Self::Trophy,
+        Self::Trowel,
         Self::Truck,
         Self::TruckElectric,
         Self::TubeLotion,
@@ -6427,6 +6556,7 @@ impl LucideIcon {
         Self::UsbCPort,
         Self::User,
         Self::UserCheck,
+        Self::UserClock,
         Self::UserCog,
         Self::UserExclamationPoint,
         Self::UserGroup,
@@ -6435,6 +6565,7 @@ impl LucideIcon {
         Self::UserMinus,
         Self::UserPen,
         Self::UserPlus,
+        Self::UserQuestionMark,
         Self::UserRound,
         Self::UserRoundArrowLeft,
         Self::UserRoundCheck,
@@ -6446,6 +6577,7 @@ impl LucideIcon {
         Self::UserRoundMinus,
         Self::UserRoundPen,
         Self::UserRoundPlus,
+        Self::UserRoundQuestionMark,
         Self::UserRoundSearch,
         Self::UserRoundShield,
         Self::UserRoundStar,
@@ -6457,8 +6589,10 @@ impl LucideIcon {
         Self::UserX,
         Self::Users,
         Self::UsersCollaboration,
+        Self::UsersPlus,
         Self::UsersRound,
         Self::UsersRoundCollaboration,
+        Self::UsersRoundPlus,
         Self::Utensils,
         Self::UtensilsCrossed,
         Self::UtilityPole,
@@ -6480,6 +6614,7 @@ impl LucideIcon {
         Self::Virus,
         Self::VirusOff,
         Self::Voicemail,
+        Self::Volcano,
         Self::Volleyball,
         Self::Volume,
         Self::Volume1,
@@ -6493,7 +6628,13 @@ impl LucideIcon {
         Self::Wallpaper,
         Self::Wand,
         Self::WandSparkles,
+        Self::Wardrobe,
         Self::Warehouse,
+        Self::WarehouseArrowDown,
+        Self::WarehouseArrowUp,
+        Self::WarehouseLock,
+        Self::WarehouseOpened,
+        Self::WarehousePlug,
         Self::WarehouseWaves,
         Self::WashingMachine,
         Self::Watch,
@@ -6732,7 +6873,7 @@ impl LucideIcon {
 const SVG_HEADER: &str = "<svg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>";
 const SVG_FOOTER: &str = "</svg>\n";
 #[rustfmt::skip]
-static ICONS: [(&str, &str, &str); 2181] = [
+static ICONS: [(&str, &str, &str); 2228] = [
     ("a-arrow-down", "icons/lucide/a-arrow-down.svg", "\n  <path d=\"m14 12 4 4 4-4\" />\n  <path d=\"M18 16V7\" />\n  <path d=\"m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16\" />\n  <path d=\"M3.304 13h6.392\" />\n"),
     ("a-arrow-up", "icons/lucide/a-arrow-up.svg", "\n  <path d=\"m14 11 4-4 4 4\" />\n  <path d=\"M18 16V7\" />\n  <path d=\"m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16\" />\n  <path d=\"M3.304 13h6.392\" />\n"),
     ("a-large-small", "icons/lucide/a-large-small.svg", "\n  <path d=\"m15 16 2.536-7.328a1.02 1.02 1 0 1 1.928 0L22 16\" />\n  <path d=\"M15.697 14h5.606\" />\n  <path d=\"m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16\" />\n  <path d=\"M3.304 13h6.392\" />\n"),
@@ -6838,6 +6979,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("arrows-from-axis-dashed-vertical", "icons/lucide/arrows-from-axis-dashed-vertical.svg", "\n  <path d=\"M12 10V8\" />\n  <path d=\"M12 16v-2\" />\n  <path d=\"M12 22v-2\" />\n  <path d=\"M12 4V2\" />\n  <path d=\"m19 15 3-3-3-3\" />\n  <path d=\"M22 12h-6\" />\n  <path d=\"m5 15-3-3 3-3\" />\n  <path d=\"M8 12H2\" />\n"),
     ("arrows-from-axis-horizontal", "icons/lucide/arrows-from-axis-horizontal.svg", "\n  <path d=\"M12 16v6\" />\n  <path d=\"M12 2v6\" />\n  <path d=\"m15 19-3 3-3-3\" />\n  <path d=\"m15 5-3-3-3 3\" />\n  <path d=\"M22 12H2\" />\n"),
     ("arrows-from-axis-vertical", "icons/lucide/arrows-from-axis-vertical.svg", "\n  <path d=\"M12 22V2\" />\n  <path d=\"m19 15 3-3-3-3\" />\n  <path d=\"M22 12h-6\" />\n  <path d=\"m5 15-3-3 3-3\" />\n  <path d=\"M8 12H2\" />\n"),
+    ("arrows-out-vertical-in-horizontal", "icons/lucide/arrows-out-vertical-in-horizontal.svg", "\n  <path d=\"M2 12h6\" />\n  <path d=\"M22 12h-6\" />\n  <path d=\"M12 8V2\" />\n  <path d=\"M12 16v6\" />\n  <path d=\"m19 9-3 3 3 3\" />\n  <path d=\"m5 15 3-3-3-3\" />\n  <path d=\"m9 5 3-3 3 3\" />\n  <path d=\"m15 19-3 3-3-3\" />\n"),
     ("arrows-to-axis-dashed-horizontal", "icons/lucide/arrows-to-axis-dashed-horizontal.svg", "\n  <path d=\"M10 12H8\" />\n  <path d=\"M12 22v-6\" />\n  <path d=\"M12 8V2\" />\n  <path d=\"m15 19-3-3-3 3\" />\n  <path d=\"m15 5-3 3-3-3\" />\n  <path d=\"M16 12h-2\" />\n  <path d=\"M22 12h-2\" />\n  <path d=\"M4 12H2\" />\n"),
     ("arrows-to-axis-dashed-vertical", "icons/lucide/arrows-to-axis-dashed-vertical.svg", "\n  <path d=\"M12 10V8\" />\n  <path d=\"M12 16v-2\" />\n  <path d=\"M12 22v-2\" />\n  <path d=\"M12 4V2\" />\n  <path d=\"M16 12h6\" />\n  <path d=\"m19 15-3-3 3-3\" />\n  <path d=\"M2 12h6\" />\n  <path d=\"m5 15 3-3-3-3\" />\n"),
     ("arrows-to-axis-horizontal", "icons/lucide/arrows-to-axis-horizontal.svg", "\n  <path d=\"M12 22v-6\" />\n  <path d=\"M12 8V2\" />\n  <path d=\"m15 19-3-3-3 3\" />\n  <path d=\"m15 5-3 3-3-3\" />\n  <path d=\"M22 12H2\" />\n"),
@@ -6870,6 +7012,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("badge-info", "icons/lucide/badge-info.svg", "\n  <path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\" />\n  <line x1=\"12\" x2=\"12\" y1=\"16\" y2=\"12\" />\n  <line x1=\"12\" x2=\"12.01\" y1=\"8\" y2=\"8\" />\n"),
     ("badge-japanese-yen", "icons/lucide/badge-japanese-yen.svg", "\n  <path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\" />\n  <path d=\"m9 8 3 3v7\" />\n  <path d=\"m12 11 3-3\" />\n  <path d=\"M9 12h6\" />\n  <path d=\"M9 16h6\" />\n"),
     ("badge-minus", "icons/lucide/badge-minus.svg", "\n  <path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\" />\n  <line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\" />\n"),
+    ("badge-off", "icons/lucide/badge-off.svg", "\n  <path d=\"M19.074 19.074a4 4 0 0 1-3.694 1.076 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76 4 4 0 0 1 1.076-3.694\" />\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M9.008 3.35a4 4 0 0 1 6.362.5 4 4 0 0 1 4.78 4.78 4 4 0 0 1 .5 6.362\" />\n"),
     ("badge-percent", "icons/lucide/badge-percent.svg", "\n  <path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\" />\n  <path d=\"m15 9-6 6\" />\n  <path d=\"M9 9h.01\" />\n  <path d=\"M15 15h.01\" />\n"),
     ("badge-plus", "icons/lucide/badge-plus.svg", "\n  <path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\" />\n  <line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"16\" />\n  <line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\" />\n"),
     ("badge-pound-sterling", "icons/lucide/badge-pound-sterling.svg", "\n  <path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\" />\n  <path d=\"M8 12h4\" />\n  <path d=\"M10 16V9.5a2.5 2.5 0 0 1 5 0\" />\n  <path d=\"M8 16h7\" />\n"),
@@ -6887,6 +7030,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("bandage", "icons/lucide/bandage.svg", "\n  <path d=\"M10 10.01h.01\" />\n  <path d=\"M10 14.01h.01\" />\n  <path d=\"M14 10.01h.01\" />\n  <path d=\"M14 14.01h.01\" />\n  <path d=\"M18 6v12\" />\n  <path d=\"M6 6v12\" />\n  <rect x=\"2\" y=\"6\" width=\"20\" height=\"12\" rx=\"2\" />\n"),
     ("bangladeshi-taka", "icons/lucide/bangladeshi-taka.svg", "\n  <path d=\"M6 5a2 2 0 0 1 4 0v12a4 4 0 0 0 8 0 2 2 0 0 0-4 0\" />\n  <path d=\"M6 9h12\" />\n"),
     ("banknote", "icons/lucide/banknote.svg", "\n  <rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\" />\n  <circle cx=\"12\" cy=\"12\" r=\"2\" />\n  <path d=\"M6 12h.01M18 12h.01\" />\n"),
+    ("banknote-arrow-bend-up-left", "icons/lucide/banknote-arrow-bend-up-left.svg", "\n  <path d=\"M10 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7\" />\n  <path d=\"m17 22-3-3 3-3\" />\n  <path d=\"M18 12h.01\" />\n  <path d=\"M22 22v-1a2 2 0 0 0-2-2h-6\" />\n  <path d=\"M6 12h.01\" />\n  <circle cx=\"12\" cy=\"12\" r=\"2\" />\n"),
     ("banknote-arrow-down", "icons/lucide/banknote-arrow-down.svg", "\n  <path d=\"M12 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5\" />\n  <path d=\"m16 19 3 3 3-3\" />\n  <path d=\"M18 12h.01\" />\n  <path d=\"M19 16v6\" />\n  <path d=\"M6 12h.01\" />\n  <circle cx=\"12\" cy=\"12\" r=\"2\" />\n"),
     ("banknote-arrow-up", "icons/lucide/banknote-arrow-up.svg", "\n  <path d=\"M12 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5\" />\n  <path d=\"M18 12h.01\" />\n  <path d=\"M19 22v-6\" />\n  <path d=\"m22 19-3-3-3 3\" />\n  <path d=\"M6 12h.01\" />\n  <circle cx=\"12\" cy=\"12\" r=\"2\" />\n"),
     ("banknote-check", "icons/lucide/banknote-check.svg", "\n  <path d=\"M11.748 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4.875\" />\n  <path d=\"m16 19 2 2 4-4\" />\n  <path d=\"M18 12h.01\" />\n  <path d=\"M6 12h.01\" />\n  <circle cx=\"12\" cy=\"12\" r=\"2\" />\n"),
@@ -6929,12 +7073,13 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("between-vertical-end", "icons/lucide/between-vertical-end.svg", "\n  <rect width=\"7\" height=\"13\" x=\"3\" y=\"3\" rx=\"1\" />\n  <path d=\"m9 22 3-3 3 3\" />\n  <rect width=\"7\" height=\"13\" x=\"14\" y=\"3\" rx=\"1\" />\n"),
     ("between-vertical-start", "icons/lucide/between-vertical-start.svg", "\n  <rect width=\"7\" height=\"13\" x=\"3\" y=\"8\" rx=\"1\" />\n  <path d=\"m15 2-3 3-3-3\" />\n  <rect width=\"7\" height=\"13\" x=\"14\" y=\"8\" rx=\"1\" />\n"),
     ("biceps-flexed", "icons/lucide/biceps-flexed.svg", "\n  <path d=\"M12.409 13.017A5 5 0 0 1 22 15c0 3.866-4 7-9 7-4.077 0-8.153-.82-10.371-2.462-.426-.316-.631-.832-.62-1.362C2.118 12.723 2.627 2 10 2a3 3 0 0 1 3 3 2 2 0 0 1-2 2c-1.105 0-1.64-.444-2-1\" />\n  <path d=\"M15 14a5 5 0 0 0-7.584 2\" />\n  <path d=\"M9.964 6.825C8.019 7.977 9.5 13 8 15\" />\n"),
+    ("big-wave", "icons/lucide/big-wave.svg", "\n  <path d=\"M2 14c.6.5 1.2 1 2.5 1 .633 0 1.106-.128 1.5-.32\" />\n  <path d=\"M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\" />\n  <path d=\"M2 7.383C4.583 5.313 6.397 3 10 3c1.984 0 3.63 1.083 3.946 2.504.06.27-.17.496-.446.496a1 1 0 1 0 0 9c3 0 3-2 6-2 1.3 0 1.9.5 2.5 1\" />\n"),
     ("binary", "icons/lucide/binary.svg", "\n  <rect x=\"14\" y=\"14\" width=\"4\" height=\"6\" rx=\"2\" />\n  <rect x=\"6\" y=\"4\" width=\"4\" height=\"6\" rx=\"2\" />\n  <path d=\"M6 20h4\" />\n  <path d=\"M14 10h4\" />\n  <path d=\"M6 14h2v6\" />\n  <path d=\"M14 4h2v6\" />\n"),
     ("binoculars", "icons/lucide/binoculars.svg", "\n  <path d=\"M10 10h4\" />\n  <path d=\"M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3\" />\n  <path d=\"M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z\" />\n  <path d=\"M22 16H2\" />\n  <path d=\"M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z\" />\n  <path d=\"M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3\" />\n"),
     ("biohazard", "icons/lucide/biohazard.svg", "\n  <circle cx=\"12\" cy=\"11.9\" r=\"2\" />\n  <path d=\"M6.7 3.4c-.9 2.5 0 5.2 2.2 6.7C6.5 9 3.7 9.6 2 11.6\" />\n  <path d=\"m8.9 10.1 1.4.8\" />\n  <path d=\"M17.3 3.4c.9 2.5 0 5.2-2.2 6.7 2.4-1.2 5.2-.6 6.9 1.5\" />\n  <path d=\"m15.1 10.1-1.4.8\" />\n  <path d=\"M16.7 20.8c-2.6-.4-4.6-2.6-4.7-5.3-.2 2.6-2.1 4.8-4.7 5.2\" />\n  <path d=\"M12 13.9v1.6\" />\n  <path d=\"M13.5 5.4q-1.5-.3-3 0\" />\n  <path d=\"M17 16.4c.7-.7 1.2-1.6 1.5-2.5\" />\n  <path d=\"M5.5 13.9c.3.9.8 1.8 1.5 2.5\" />\n"),
     ("bird", "icons/lucide/bird.svg", "\n  <path d=\"M16 7h.01\" />\n  <path d=\"M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20\" />\n  <path d=\"m20 7 2 .5-2 .5\" />\n  <path d=\"M10 18v3\" />\n  <path d=\"M14 17.75V21\" />\n  <path d=\"M7 18a6 6 0 0 0 3.84-10.61\" />\n"),
     ("birdhouse", "icons/lucide/birdhouse.svg", "\n  <path d=\"M12 18v4\" />\n  <path d=\"m17 18 1.956-11.468\" />\n  <path d=\"m3 8 7.82-5.615a2 2 0 0 1 2.36 0L21 8\" />\n  <path d=\"M4 18h16\" />\n  <path d=\"M7 18 5.044 6.532\" />\n  <circle cx=\"12\" cy=\"10\" r=\"2\" />\n"),
-    ("bitcoin", "icons/lucide/bitcoin.svg", "\n  <path d=\"M11.767 19.089c4.924.868 6.14-6.025 1.216-6.894m-1.216 6.894L5.86 18.047m5.908 1.042-.347 1.97m1.563-8.864c4.924.869 6.14-6.025 1.215-6.893m-1.215 6.893-3.94-.694m5.155-6.2L8.29 4.26m5.908 1.042.348-1.97M7.48 20.364l3.126-17.727\" />\n"),
+    ("bitcoin", "icons/lucide/bitcoin.svg", "\n  <path d=\"M10 20v2\" />\n  <path d=\"M10 2v2\" />\n  <path d=\"M14 20v2\" />\n  <path d=\"M14 2v2\" />\n  <path d=\"M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8\" />\n"),
     ("blend", "icons/lucide/blend.svg", "\n  <circle cx=\"15\" cy=\"9\" r=\"7\" />\n  <circle cx=\"9\" cy=\"15\" r=\"7\" />\n"),
     ("blender", "icons/lucide/blender.svg", "\n  <path d=\"M8 14a2 2 0 0 0-1.963 1.615l-1.018 5.193A1 1 0 0 0 6 22h12a1 1 0 0 0 .981-1.192l-1.018-5.193A2 2 0 0 0 16 14z\" />\n  <path d=\"m17 2-1 12\" />\n  <path d=\"M8.006 14 7 2\" />\n  <path d=\"M7.565 8.787A5 5 0 0 0 12 8a5 5 0 0 1 4.56-.75\" />\n  <path d=\"M19 2H5a2 2 0 0 0-2 2v5a2 2 0 0 0 .688 1.5\" />\n  <path d=\"M12 18h.01\" />\n"),
     ("blinds", "icons/lucide/blinds.svg", "\n  <path d=\"M3 3h18\" />\n  <path d=\"M20 7H8\" />\n  <path d=\"M20 11H8\" />\n  <path d=\"M10 19h10\" />\n  <path d=\"M8 15h12\" />\n  <path d=\"M4 3v14\" />\n  <circle cx=\"4\" cy=\"19\" r=\"2\" />\n"),
@@ -7046,7 +7191,10 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("calendar-chevrons-right", "icons/lucide/calendar-chevrons-right.svg", "\n  <path d=\"m13 21 3-3-3-3\" />\n  <path d=\"M16 2v3\" />\n  <path d=\"m19 21 3-3-3-3\" />\n  <path d=\"M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M8 2v3\" />\n"),
     ("calendar-clock", "icons/lucide/calendar-clock.svg", "\n  <path d=\"M16 2v3\" />\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935\" />\n  <path d=\"M3 9h9.873\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" />\n"),
     ("calendar-cog", "icons/lucide/calendar-cog.svg", "\n  <path d=\"m15.228 16.852-.923-.383\" />\n  <path d=\"m15.228 19.148-.923.383\" />\n  <path d=\"M16 2v3\" />\n  <path d=\"m16.47 14.305.382.923\" />\n  <path d=\"m16.852 20.772-.383.924\" />\n  <path d=\"m19.148 15.228.383-.923\" />\n  <path d=\"m19.53 21.696-.382-.924\" />\n  <path d=\"m20.773 16.852.924-.383\" />\n  <path d=\"m20.773 19.148.924.383\" />\n  <path d=\"M21 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5.5\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"18\" cy=\"18\" r=\"3\" />\n"),
+    ("calendar-day-first", "icons/lucide/calendar-day-first.svg", "\n  <path d=\"M16 2v3\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"7.5\" cy=\"13.5\" r=\".5\" />\n  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n"),
+    ("calendar-day-last", "icons/lucide/calendar-day-last.svg", "\n  <path d=\"M8 2v3\" />\n  <path d=\"M16 2v3\" />\n  <path d=\"M3 9h18\" />\n  <circle cx=\"16.5\" cy=\"16.5\" r=\".5\" />\n  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n"),
     ("calendar-days", "icons/lucide/calendar-days.svg", "\n  <path d=\"M8 2v3\" />\n  <path d=\"M16 2v3\" />\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M8 13h.01\" />\n  <path d=\"M12 13h.01\" />\n  <path d=\"M16 13h.01\" />\n  <path d=\"M8 17h.01\" />\n  <path d=\"M12 17h.01\" />\n  <path d=\"M16 17h.01\" />\n"),
+    ("calendar-dot", "icons/lucide/calendar-dot.svg", "\n  <path d=\"M16 5V2\" />\n  <path d=\"M21 11.675V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6.675\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M8 2v3\" />\n  <circle cx=\"18\" cy=\"18\" r=\"3\" />\n"),
     ("calendar-fold", "icons/lucide/calendar-fold.svg", "\n  <path d=\"M16 2v3\" />\n  <path d=\"M21 15V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10v-5a1 1 0 0 1 1-1za2.4 2.4 0 0 1-.706 1.706l-3.588 3.588A2.4 2.4 0 0 1 15 21\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M8 2v3\" />\n"),
     ("calendar-heart", "icons/lucide/calendar-heart.svg", "\n  <path d=\"M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125\" />\n  <path d=\"M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z\" />\n  <path d=\"M16 2v3\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M8 2v3\" />\n"),
     ("calendar-minus", "icons/lucide/calendar-minus.svg", "\n  <path d=\"M16 18h6\" />\n  <path d=\"M16 2v3\" />\n  <path d=\"M21 14V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M8 2v3\" />\n"),
@@ -7078,7 +7226,9 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("car", "icons/lucide/car.svg", "\n  <path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\" />\n  <circle cx=\"7\" cy=\"17\" r=\"2\" />\n  <path d=\"M9 17h6\" />\n  <circle cx=\"17\" cy=\"17\" r=\"2\" />\n"),
     ("car-battery", "icons/lucide/car-battery.svg", "\n  <path d=\"M14 13h4\" />\n  <path d=\"M16 15v-4\" />\n  <path d=\"M18 5v2\" />\n  <path d=\"M6 13h4\" />\n  <path d=\"M6 5v2\" />\n  <rect x=\"2\" y=\"7\" width=\"20\" height=\"12\" rx=\"2\" />\n"),
     ("car-front", "icons/lucide/car-front.svg", "\n  <path d=\"m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8\" />\n  <path d=\"M7 14h.01\" />\n  <path d=\"M17 14h.01\" />\n  <rect width=\"18\" height=\"8\" x=\"3\" y=\"10\" rx=\"2\" />\n  <path d=\"M5 18v2\" />\n  <path d=\"M19 18v2\" />\n"),
+    ("car-plug", "icons/lucide/car-plug.svg", "\n  <path d=\"M11.916 17H15\" />\n  <path d=\"M19 17h2a1 1 0 0 0 1-1v-3a2 2 0 0 0-1.5-1.9A112 112 0 0 0 16 10a109 109 0 0 0-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5a1.4 1.4 0 0 0-.713.2\" />\n  <path d=\"M3 13h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-2a1 1 0 0 1 1-1v-2\" />\n  <path d=\"M5 21v-3\" />\n  <path d=\"M7 13v-2\" />\n  <circle cx=\"17\" cy=\"17\" r=\"2\" />\n"),
     ("car-taxi-front", "icons/lucide/car-taxi-front.svg", "\n  <path d=\"M10 2h4\" />\n  <path d=\"m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8\" />\n  <path d=\"M7 14h.01\" />\n  <path d=\"M17 14h.01\" />\n  <rect width=\"18\" height=\"8\" x=\"3\" y=\"10\" rx=\"2\" />\n  <path d=\"M5 18v2\" />\n  <path d=\"M19 18v2\" />\n"),
+    ("car-zap", "icons/lucide/car-zap.svg", "\n  <path d=\"m13 2-3 5h4l-3 5\" />\n  <path d=\"M19 17h2a1 1 0 0 0 1-1v-3a2 2 0 0 0-1.5-1.9 97 97 0 0 0-3.739-.927\" />\n  <path d=\"M6 7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4a1 1 0 0 0 1 1h2\" />\n  <path d=\"M9 17h6\" />\n  <circle cx=\"17\" cy=\"17\" r=\"2\" />\n  <circle cx=\"7\" cy=\"17\" r=\"2\" />\n"),
     ("caravan", "icons/lucide/caravan.svg", "\n  <path d=\"M18 19V9a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v8a2 2 0 0 0 2 2h2\" />\n  <path d=\"M2 9h3a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2\" />\n  <path d=\"M22 17v1a1 1 0 0 1-1 1H10v-9a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v9\" />\n  <circle cx=\"8\" cy=\"19\" r=\"2\" />\n"),
     ("card-sim", "icons/lucide/card-sim.svg", "\n  <path d=\"M12 14v4\" />\n  <path d=\"M14.172 2a2 2 0 0 1 1.414.586l3.828 3.828A2 2 0 0 1 20 7.828V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z\" />\n  <path d=\"M8 14h8\" />\n  <rect x=\"8\" y=\"10\" width=\"8\" height=\"8\" rx=\"2\" />\n"),
     ("carets-from-axis-dashed-horizontal", "icons/lucide/carets-from-axis-dashed-horizontal.svg", "\n  <path d=\"M10 12H8\" />\n  <path d=\"M16 12h-2\" />\n  <path d=\"M22 12h-2\" />\n  <path d=\"M4 12H2\" />\n  <path d=\"M7.298 17.712A1 1 0 0 1 8 16h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z\" />\n  <path d=\"M7.298 6.288A1 1 0 0 0 8 8h8a1 1 0 0 0 .703-1.712l-3.991-3.99a1 1 0 0 0-1.424-.001z\" />\n"),
@@ -7194,6 +7344,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("circle-dashed-check", "icons/lucide/circle-dashed-check.svg", "\n  <path d=\"M10.1 2.182a10 10 0 0 1 3.8 0\" />\n  <path d=\"M13.9 21.818a10 10 0 0 1-3.8 0\" />\n  <path d=\"m16 9-5.5 5.5L8 12\" />\n  <path d=\"M17.609 3.721a10 10 0 0 1 2.69 2.7\" />\n  <path d=\"M2.182 13.9a10 10 0 0 1 0-3.8\" />\n  <path d=\"M20.279 17.609a10 10 0 0 1-2.7 2.69\" />\n  <path d=\"M21.818 10.1a10 10 0 0 1 0 3.8\" />\n  <path d=\"M3.721 6.391a10 10 0 0 1 2.7-2.69\" />\n  <path d=\"M6.391 20.279a10 10 0 0 1-2.69-2.7\" />\n"),
     ("circle-divide", "icons/lucide/circle-divide.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\" />\n  <line x1=\"12\" x2=\"12\" y1=\"16\" y2=\"16\" />\n  <line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"8\" />\n"),
     ("circle-dollar-sign", "icons/lucide/circle-dollar-sign.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\" />\n  <path d=\"M12 18V6\" />\n"),
+    ("circle-dollar-sign-off", "icons/lucide/circle-dollar-sign-off.svg", "\n  <path d=\"M12 18v-2\" />\n  <path d=\"M12 6.344V6\" />\n  <path d=\"M15.414 15.414A2 2 0 0 1 14 16H8\" />\n  <path d=\"M16 8h-2.344\" />\n  <path d=\"M19.071 19.071A1 1 0 0 1 4.93 4.93\" />\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M8.357 2.687a10 10 0 0 1 12.956 12.956\" />\n  <path d=\"M8.586 8.586A2 2 0 0 0 10 12h2\" />\n"),
     ("circle-dot", "icons/lucide/circle-dot.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"1\" />\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n"),
     ("circle-dot-dashed", "icons/lucide/circle-dot-dashed.svg", "\n  <path d=\"M10.1 2.18a9.9 9.9 0 0 1 3.8 0\" />\n  <path d=\"M17.6 3.71a10 10 0 0 1 2.69 2.7\" />\n  <path d=\"M21.82 10.1a9.9 9.9 0 0 1 0 3.8\" />\n  <path d=\"M20.29 17.6a10 10 0 0 1-2.7 2.69\" />\n  <path d=\"M13.9 21.82a9.9 9.9 0 0 1-3.8 0\" />\n  <path d=\"M6.4 20.29a10 10 0 0 1-2.69-2.7\" />\n  <path d=\"M2.18 13.9a9.9 9.9 0 0 1 0-3.8\" />\n  <path d=\"M3.71 6.4a10 10 0 0 1 2.7-2.69\" />\n  <circle cx=\"12\" cy=\"12\" r=\"1\" />\n"),
     ("circle-ellipsis", "icons/lucide/circle-ellipsis.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"M17 12h.01\" />\n  <path d=\"M12 12h.01\" />\n  <path d=\"M7 12h.01\" />\n"),
@@ -7247,12 +7398,14 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("circle-slash", "icons/lucide/circle-slash.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <line x1=\"9\" x2=\"15\" y1=\"15\" y2=\"9\" />\n"),
     ("circle-slash-2", "icons/lucide/circle-slash-2.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"M22 2 2 22\" />\n"),
     ("circle-small", "icons/lucide/circle-small.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"6\" />\n"),
+    ("circle-small-off", "icons/lucide/circle-small-off.svg", "\n  <path d=\"M11.666 6.01A6 6 0 0 1 18 12\" />\n  <path d=\"M16.243 16.243a6 6 0 0 1-8.486-8.486\" />\n  <path d=\"m2 2 20 20\" />\n"),
     ("circle-speed-lines", "icons/lucide/circle-speed-lines.svg", "\n  <path d=\"M6 12H2\" />\n  <path d=\"M7.338 17H4\" />\n  <path d=\"M7.338 7H3.5\" />\n  <circle cx=\"16\" cy=\"12\" r=\"6\" />\n"),
     ("circle-star", "icons/lucide/circle-star.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"M11.051 7.616a1 1 0 0 1 1.909.024l.737 1.452a1 1 0 0 0 .737.535l1.634.256a1 1 0 0 1 .588 1.806l-1.172 1.168a1 1 0 0 0-.282.866l.259 1.613a1 1 0 0 1-1.541 1.134l-1.465-.75a1 1 0 0 0-.912 0l-1.465.75a1 1 0 0 1-1.539-1.133l.258-1.613a1 1 0 0 0-.282-.867l-1.156-1.152a1 1 0 0 1 .572-1.822l1.633-.256a1 1 0 0 0 .737-.535z\" />\n"),
     ("circle-stop", "icons/lucide/circle-stop.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <rect x=\"9\" y=\"9\" width=\"6\" height=\"6\" rx=\"1\" />\n"),
     ("circle-user", "icons/lucide/circle-user.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <circle cx=\"12\" cy=\"10\" r=\"3\" />\n  <path d=\"M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662\" />\n"),
     ("circle-user-round", "icons/lucide/circle-user-round.svg", "\n  <path d=\"M17.925 20.056a6 6 0 0 0-11.851.001\" />\n  <circle cx=\"12\" cy=\"11\" r=\"4\" />\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n"),
     ("circle-x", "icons/lucide/circle-x.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"m15 9-6 6\" />\n  <path d=\"m9 9 6 6\" />\n"),
+    ("circles-small", "icons/lucide/circles-small.svg", "\n  <path d=\"M13.563 18.896a6 6 0 1 1-8.459-8.459\" />\n  <circle cx=\"15\" cy=\"9\" r=\"6\" />\n"),
     ("circuit-board", "icons/lucide/circuit-board.svg", "\n  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n  <path d=\"M11 9h4a2 2 0 0 0 2-2V3\" />\n  <circle cx=\"9\" cy=\"9\" r=\"2\" />\n  <path d=\"M7 21v-4a2 2 0 0 1 2-2h4\" />\n  <circle cx=\"15\" cy=\"15\" r=\"2\" />\n"),
     ("citrus", "icons/lucide/citrus.svg", "\n  <path d=\"M21.66 17.67a1.08 1.08 0 0 1-.04 1.6A12 12 0 0 1 4.73 2.38a1.1 1.1 0 0 1 1.61-.04z\" />\n  <path d=\"M19.65 15.66A8 8 0 0 1 8.35 4.34\" />\n  <path d=\"m14 10-5.5 5.5\" />\n  <path d=\"M14 17.85V10H6.15\" />\n"),
     ("clapperboard", "icons/lucide/clapperboard.svg", "\n  <path d=\"m12.296 3.464 3.02 3.956\" />\n  <path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z\" />\n  <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />\n  <path d=\"m6.18 5.276 3.1 3.899\" />\n"),
@@ -7292,7 +7445,9 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("clock-exclamation-point", "icons/lucide/clock-exclamation-point.svg", "\n  <path d=\"M12 6v6l4 2\" />\n  <path d=\"M20 12v5\" />\n  <path d=\"M20 21h.01\" />\n  <path d=\"M21.25 8.2A10 10 0 1 0 16 21.16\" />\n"),
     ("clock-fading", "icons/lucide/clock-fading.svg", "\n  <path d=\"M12 2a10 10 0 0 1 7.38 16.75\" />\n  <path d=\"M12 6v6l4 2\" />\n  <path d=\"M2.5 8.875a10 10 0 0 0-.5 3\" />\n  <path d=\"M2.83 16a10 10 0 0 0 2.43 3.4\" />\n  <path d=\"M4.636 5.235a10 10 0 0 1 .891-.857\" />\n  <path d=\"M8.644 21.42a10 10 0 0 0 7.631-.38\" />\n"),
     ("clock-plus", "icons/lucide/clock-plus.svg", "\n  <path d=\"M12 6v6l3.644 1.822\" />\n  <path d=\"M16 19h6\" />\n  <path d=\"M19 16v6\" />\n  <path d=\"M21.92 13.267a10 10 0 1 0-8.653 8.653\" />\n"),
+    ("clock-x", "icons/lucide/clock-x.svg", "\n  <path d=\"M12 6v6l3.034 1.517\" />\n  <path d=\"M13 21.95A10 10 0 1 1 21.95 13\" />\n  <path d=\"m17 17 5 5\" />\n  <path d=\"m22 17-5 5\" />\n"),
     ("closed-caption", "icons/lucide/closed-caption.svg", "\n  <path d=\"M10 9.17a3 3 0 1 0 0 5.66\" />\n  <path d=\"M17 9.17a3 3 0 1 0 0 5.66\" />\n  <rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\" />\n"),
+    ("clothes-iron", "icons/lucide/clothes-iron.svg", "\n  <path d=\"M10 10h.01\" />\n  <path d=\"M10 14h.01\" />\n  <path d=\"M14 16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5c0-6 5-9 6-9s6 3 6 9z\" />\n  <path d=\"M22 17V8a2 2 0 0 0-4 0v10a2 2 0 0 1-2 2h-3\" />\n  <path d=\"M3 18v3a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-3\" />\n  <path d=\"M6 10h.01\" />\n  <path d=\"M6 14h.01\" />\n  <path d=\"M8 7h.01\" />\n"),
     ("cloud", "icons/lucide/cloud.svg", "\n  <path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9\" />\n"),
     ("cloud-backup", "icons/lucide/cloud-backup.svg", "\n  <path d=\"M21 15.251A4.5 4.5 0 0 0 17.5 8h-1.79A7 7 0 1 0 3 13.607\" />\n  <path d=\"M7 11v4h4\" />\n  <path d=\"M8 19a5 5 0 0 0 9-3 4.5 4.5 0 0 0-4.5-4.5 4.82 4.82 0 0 0-3.41 1.41L7 15\" />\n"),
     ("cloud-check", "icons/lucide/cloud-check.svg", "\n  <path d=\"m17 15-5.5 5.5L9 18\" />\n  <path d=\"M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327\" />\n"),
@@ -7438,6 +7593,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("droplets", "icons/lucide/droplets.svg", "\n  <path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05\" />\n  <path d=\"M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\" />\n"),
     ("drum", "icons/lucide/drum.svg", "\n  <path d=\"m2 2 8 8\" />\n  <path d=\"m22 2-8 8\" />\n  <ellipse cx=\"12\" cy=\"9\" rx=\"10\" ry=\"5\" />\n  <path d=\"M7 13.4v7.9\" />\n  <path d=\"M12 14v8\" />\n  <path d=\"M17 13.4v7.9\" />\n  <path d=\"M2 9v8a10 5 0 0 0 20 0V9\" />\n"),
     ("drumstick", "icons/lucide/drumstick.svg", "\n  <path d=\"M15.4 15.63a7.875 6 135 1 1 6.23-6.23 4.5 3.43 135 0 0-6.23 6.23\" />\n  <path d=\"m8.29 12.71-2.6 2.6a2.5 2.5 0 1 0-1.65 4.65A2.5 2.5 0 1 0 8.7 18.3l2.59-2.59\" />\n"),
+    ("duck", "icons/lucide/duck.svg", "\n  <path d=\"M14 7.5h.01\" />\n  <path d=\"M17.744 6H20a2 2 0 0 1 0 4h-2.758\" />\n  <path d=\"M9 18H7a5 5 0 0 1-5-5 1 1 0 0 1 1-1h7.5a.5.5 0 0 0 .3-.9 4.5 4.5 0 1 1 5.117.197A4.75 4.75 0 0 1 20 16a8 6 0 0 1-15.87 1.1\" />\n"),
     ("dumbbell", "icons/lucide/dumbbell.svg", "\n  <path d=\"M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z\" />\n  <path d=\"m2.5 21.5 1.4-1.4\" />\n  <path d=\"m20.1 3.9 1.4-1.4\" />\n  <path d=\"M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z\" />\n  <path d=\"m9.6 14.4 4.8-4.8\" />\n"),
     ("ear", "icons/lucide/ear.svg", "\n  <path d=\"M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0\" />\n  <path d=\"M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4\" />\n"),
     ("ear-off", "icons/lucide/ear-off.svg", "\n  <path d=\"M6 18.5a3.5 3.5 0 1 0 7 0c0-1.57.92-2.52 2.04-3.46\" />\n  <path d=\"M6 8.5c0-.75.13-1.47.36-2.14\" />\n  <path d=\"M8.8 3.15A6.5 6.5 0 0 1 19 8.5c0 1.63-.44 2.81-1.09 3.76\" />\n  <path d=\"M12.5 6A2.5 2.5 0 0 1 15 8.5M10 13a2 2 0 0 0 1.82-1.18\" />\n  <line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\" />\n"),
@@ -7447,6 +7603,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("earth-lock", "icons/lucide/earth-lock.svg", "\n  <path d=\"M7 3.34V5a3 3 0 0 0 3 3\" />\n  <path d=\"M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05\" />\n  <path d=\"M21.54 15H17a2 2 0 0 0-2 2v4.54\" />\n  <path d=\"M12 2a10 10 0 1 0 9.54 13\" />\n  <path d=\"M20 6V4a2 2 0 1 0-4 0v2\" />\n  <rect width=\"8\" height=\"5\" x=\"14\" y=\"6\" rx=\"1\" />\n"),
     ("eclipse", "icons/lucide/eclipse.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"M12 2a7 7 0 1 0 10 10\" />\n"),
     ("egg", "icons/lucide/egg.svg", "\n  <path d=\"M12 2C8 2 4 8 4 14a8 8 0 0 0 16 0c0-6-4-12-8-12\" />\n"),
+    ("egg-crack", "icons/lucide/egg-crack.svg", "\n  <path d=\"m12 2-.902 2.707a.5.5 0 0 0 .121.512l1.928 1.927a.5.5 0 0 1 0 .707l-2.293 2.293a.5.5 0 0 0 0 .707L12 12\" />\n  <path d=\"M12 2C8 2 4 8 4 14a8 8 0 0 0 16 0c0-6-4-12-8-12\" />\n"),
     ("egg-fried", "icons/lucide/egg-fried.svg", "\n  <circle cx=\"11.5\" cy=\"12.5\" r=\"3.5\" />\n  <path d=\"M3 8c0-3.5 2.5-6 6.5-6 5 0 4.83 3 7.5 5s5 2 5 6c0 4.5-2.5 6.5-7 6.5-2.5 0-2.5 2.5-6 2.5s-7-2-7-5.5c0-3 1.5-3 1.5-5C3.5 10 3 9 3 8\" />\n"),
     ("egg-off", "icons/lucide/egg-off.svg", "\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M20 14.347V14c0-6-4-12-8-12-1.078 0-2.157.436-3.157 1.19\" />\n  <path d=\"M6.206 6.21C4.871 8.4 4 11.2 4 14a8 8 0 0 0 14.568 4.568\" />\n"),
     ("eighth-note", "icons/lucide/eighth-note.svg", "\n  <path d=\"m19 6-5.2-3.9a.5.5 0 0 0-.8.4V18\" />\n  <circle cx=\"9\" cy=\"18\" r=\"4\" />\n"),
@@ -7570,6 +7727,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("folder", "icons/lucide/folder.svg", "\n  <path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\" />\n"),
     ("folder-archive", "icons/lucide/folder-archive.svg", "\n  <circle cx=\"15\" cy=\"19\" r=\"2\" />\n  <path d=\"M20.9 19.8A2 2 0 0 0 22 18V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h5.1\" />\n  <path d=\"M15 11v-1\" />\n  <path d=\"M15 17v-2\" />\n"),
     ("folder-bookmark", "icons/lucide/folder-bookmark.svg", "\n  <path d=\"M12 6v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V6\" />\n  <path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z\" />\n"),
+    ("folder-box", "icons/lucide/folder-box.svg", "\n  <path d=\"M8.25 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v.95\" />\n  <path d=\"M12.264 13.752 17 16.5l4.737-2.748\" />\n  <path d=\"M12.995 13.014a2 2 0 0 0-.995 1.73v3.516a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.008 0l3-1.74A2 2 0 0 0 22 18.26v-3.517a2 2 0 0 0-.995-1.73l-3-1.742a2 2 0 0 0-1.892-.064z\" />\n  <path d=\"M17 16.5V22\" />\n"),
     ("folder-check", "icons/lucide/folder-check.svg", "\n  <path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\" />\n  <path d=\"m9 13 2 2 4-4\" />\n"),
     ("folder-clock", "icons/lucide/folder-clock.svg", "\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M8.512 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.516\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" />\n"),
     ("folder-closed", "icons/lucide/folder-closed.svg", "\n  <path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\" />\n  <path d=\"M2 10h20\" />\n"),
@@ -7586,6 +7744,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("folder-lock", "icons/lucide/folder-lock.svg", "\n  <rect width=\"8\" height=\"5\" x=\"14\" y=\"17\" rx=\"1\" />\n  <path d=\"M10 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v2.5\" />\n  <path d=\"M20 17v-2a2 2 0 1 0-4 0v2\" />\n"),
     ("folder-minus", "icons/lucide/folder-minus.svg", "\n  <path d=\"M9 13h6\" />\n  <path d=\"M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z\" />\n"),
     ("folder-network", "icons/lucide/folder-network.svg", "\n  <path d=\"M12 14v4\" />\n  <path d=\"M17 4a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h2.5a1.5 1.5 0 0 1 1.2.6l.6.8a1.5 1.5 0 0 0 1.2.6z\" />\n  <path d=\"M21 20h-7\" />\n  <path d=\"M3 20h7\" />\n  <circle cx=\"12\" cy=\"20\" r=\"2\" />\n"),
+    ("folder-off", "icons/lucide/folder-off.svg", "\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M2 7.656V18a2 2 0 0 0 2 2h10.344\" />\n  <path d=\"M3.177 3.177A2 2 0 0 1 4 3h3.93a2 2 0 0 1 1.67.9l.81 1.2a2 2 0 0 0 1.69.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2\" />\n"),
     ("folder-open", "icons/lucide/folder-open.svg", "\n  <path d=\"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\" />\n"),
     ("folder-open-dot", "icons/lucide/folder-open-dot.svg", "\n  <path d=\"m6 14 1.45-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.55 6a2 2 0 0 1-1.94 1.5H4a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2h3.93a2 2 0 0 1 1.66.9l.82 1.2a2 2 0 0 0 1.66.9H18a2 2 0 0 1 2 2v2\" />\n  <circle cx=\"14\" cy=\"15\" r=\"1\" />\n"),
     ("folder-output", "icons/lucide/folder-output.svg", "\n  <path d=\"M2 13h8\" />\n  <path d=\"M2 7.37V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-1.796-1\" />\n  <path d=\"m5 10-3 3 3 3\" />\n"),
@@ -7636,7 +7795,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("gift", "icons/lucide/gift.svg", "\n  <path d=\"M12 7v14\" />\n  <path d=\"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\" />\n  <path d=\"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5\" />\n  <rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\" />\n"),
     ("git-branch", "icons/lucide/git-branch.svg", "\n  <path d=\"M15 6a9 9 0 0 0-9 9V3\" />\n  <circle cx=\"18\" cy=\"6\" r=\"3\" />\n  <circle cx=\"6\" cy=\"18\" r=\"3\" />\n"),
     ("git-branch-minus", "icons/lucide/git-branch-minus.svg", "\n  <path d=\"M15 6a9 9 0 0 0-9 9V3\" />\n  <path d=\"M21 18h-6\" />\n  <circle cx=\"18\" cy=\"6\" r=\"3\" />\n  <circle cx=\"6\" cy=\"18\" r=\"3\" />\n"),
-    ("git-branch-plus", "icons/lucide/git-branch-plus.svg", "\n  <path d=\"M6 3v12\" />\n  <path d=\"M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6\" />\n  <path d=\"M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6\" />\n  <path d=\"M15 6a9 9 0 0 0-9 9\" />\n  <path d=\"M18 15v6\" />\n  <path d=\"M21 18h-6\" />\n"),
+    ("git-branch-plus", "icons/lucide/git-branch-plus.svg", "\n  <path d=\"M6 3v12\" />\n  <circle cx=\"18\" cy=\"6\" r=\"3\" />\n  <circle cx=\"6\" cy=\"18\" r=\"3\" />\n  <path d=\"M15 6a9 9 0 0 0-9 9\" />\n  <path d=\"M18 15v6\" />\n  <path d=\"M21 18h-6\" />\n"),
     ("git-commit-horizontal", "icons/lucide/git-commit-horizontal.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"3\" />\n  <line x1=\"3\" x2=\"9\" y1=\"12\" y2=\"12\" />\n  <line x1=\"15\" x2=\"21\" y1=\"12\" y2=\"12\" />\n"),
     ("git-commit-vertical", "icons/lucide/git-commit-vertical.svg", "\n  <path d=\"M12 3v6\" />\n  <circle cx=\"12\" cy=\"12\" r=\"3\" />\n  <path d=\"M12 15v6\" />\n"),
     ("git-compare", "icons/lucide/git-compare.svg", "\n  <circle cx=\"18\" cy=\"18\" r=\"3\" />\n  <circle cx=\"6\" cy=\"6\" r=\"3\" />\n  <path d=\"M13 6h3a2 2 0 0 1 2 2v7\" />\n  <path d=\"M11 18H8a2 2 0 0 1-2-2V9\" />\n"),
@@ -7692,6 +7851,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("ham", "icons/lucide/ham.svg", "\n  <path d=\"M13.144 21.144A7.274 10.445 45 1 0 2.856 10.856\" />\n  <path d=\"M13.144 21.144A7.274 4.365 45 0 0 2.856 10.856a7.274 4.365 45 0 0 10.288 10.288\" />\n  <path d=\"M16.565 10.435 18.6 8.4a2.501 2.501 0 1 0 1.65-4.65 2.5 2.5 0 1 0-4.66 1.66l-2.024 2.025\" />\n  <path d=\"m8.5 16.5-1-1\" />\n"),
     ("hamburger", "icons/lucide/hamburger.svg", "\n  <path d=\"M12 16H4a2 2 0 1 1 0-4h16a2 2 0 1 1 0 4h-4.25\" />\n  <path d=\"M5 12a2 2 0 0 1-2-2 9 7 0 0 1 18 0 2 2 0 0 1-2 2\" />\n  <path d=\"M5 16a2 2 0 0 0-2 2 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 2 2 0 0 0-2-2\" />\n  <path d=\"m6.67 12 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2\" />\n"),
     ("hammer", "icons/lucide/hammer.svg", "\n  <path d=\"m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9\" />\n  <path d=\"m18 15 4-4\" />\n  <path d=\"m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5\" />\n"),
+    ("hammer-ball-peen", "icons/lucide/hammer-ball-peen.svg", "\n  <path d=\"m13 14-3-3\" />\n  <path d=\"m18 15 4-4\" />\n  <path d=\"m21.5 11.5-2.207-2.207A1 1 0 0 1 19 8.586V8a4 4 0 0 0-4-4h-.586a1 1 0 0 1-.707-.293l-1.086-1.086a1 1 0 1 0-3 3l1.086 1.086a1 1 0 0 1 .293.707v2.172a1 1 0 0 1-.293.707l-8.086 8.086a1 1 0 0 0 3 3.002l9.027-9.028a1.205 1.205 0 0 1 1.704 0L18.5 14.5\" />\n"),
     ("hand", "icons/lucide/hand.svg", "\n  <path d=\"M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2\" />\n  <path d=\"M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2\" />\n  <path d=\"M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8\" />\n  <path d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\" />\n"),
     ("hand-coins", "icons/lucide/hand-coins.svg", "\n  <path d=\"M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17\" />\n  <path d=\"m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9\" />\n  <path d=\"m2 16 6 6\" />\n  <circle cx=\"16\" cy=\"9\" r=\"2.9\" />\n  <circle cx=\"6\" cy=\"5\" r=\"3\" />\n"),
     ("hand-fist", "icons/lucide/hand-fist.svg", "\n  <path d=\"M12.035 17.012a3 3 0 0 0-3-3l-.311-.002a.72.72 0 0 1-.505-1.229l1.195-1.195A2 2 0 0 1 10.828 11H12a2 2 0 0 0 0-4H9.243a3 3 0 0 0-2.122.879l-2.707 2.707A4.83 4.83 0 0 0 3 14a8 8 0 0 0 8 8h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v2a2 2 0 1 0 4 0\" />\n  <path d=\"M13.888 9.662A2 2 0 0 0 17 8V5a2 2 0 1 0-4 0\" />\n  <path d=\"M9 5a2 2 0 1 0-4 0v5\" />\n  <path d=\"M9 7V4a2 2 0 1 1 4 0v3.268\" />\n"),
@@ -7749,6 +7909,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("house-arrow-left", "icons/lucide/house-arrow-left.svg", "\n  <path d=\"M12.343 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v2.354\" />\n  <path d=\"m18 15-3 3\" />\n  <path d=\"M21 18h-6l3 3\" />\n  <path d=\"M9 21v-8a1 1 0 0 1 1-.999h4a1 1 0 0 1 .857.485\" />\n"),
     ("house-arrow-right", "icons/lucide/house-arrow-right.svg", "\n  <path d=\"M12.353 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v2.344\" />\n  <path d=\"M14.87 12.508A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8\" />\n  <path d=\"m17.999 21 3-3h-6\" />\n  <path d=\"m20.999 18-3-3\" />\n"),
     ("house-cog", "icons/lucide/house-cog.svg", "\n  <path d=\"M10.584 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v.583\" />\n  <path d=\"M14 12h-4a1 1 0 0 0-1 1v8\" />\n  <path d=\"m14.305 19.53.923-.382\" />\n  <path d=\"m15.229 16.852-.924-.383\" />\n  <path d=\"m16.852 15.228-.383-.923\" />\n  <path d=\"m16.852 20.773-.383.924\" />\n  <path d=\"m19.148 15.228.383-.923\" />\n  <path d=\"m19.53 21.697-.382-.924\" />\n  <path d=\"m20.773 16.852.922-.383\" />\n  <path d=\"m20.773 19.148.922.383\" />\n  <circle cx=\"18\" cy=\"18\" r=\"3\" />\n"),
+    ("house-crack-ground", "icons/lucide/house-crack-ground.svg", "\n  <path d=\"m12 16-2.766 1.76a.5.5 0 0 0-.067.793l1.625 1.464a.5.5 0 0 1-.051.784L9 22\" />\n  <path d=\"m12.961 16.32 1.215-4.534a1 1 0 0 0-.709-1.228l-1.936-.52a1 1 0 0 0-1.227.71l-1.15 4.303\" />\n  <path d=\"M17.084 17.34a2 2 0 0 1-1.158-.032\" />\n  <path d=\"m18.213 17.033 1.851-6.914a1.6 1.6 0 0 0-.232-1.331L15.657 2.68a1.6 1.6 0 0 0-2.002-.538l-6.667 3.2a1.6 1.6 0 0 0-.865 1.036L3.816 15\" />\n  <path d=\"M2 15h6.838a1 1 0 0 1 .316.051l6.772 2.257a2 2 0 0 0 1.158.033L22 16\" />\n"),
     ("house-heart", "icons/lucide/house-heart.svg", "\n  <path d=\"M8.62 13.8A2.25 2.25 0 1 1 12 10.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z\" />\n  <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />\n"),
     ("house-plug", "icons/lucide/house-plug.svg", "\n  <path d=\"M10 12V8.964\" />\n  <path d=\"M14 12V8.964\" />\n  <path d=\"M15 12a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2a1 1 0 0 1 1-1z\" />\n  <path d=\"M8.5 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2v-2\" />\n"),
     ("house-plus", "icons/lucide/house-plus.svg", "\n  <path d=\"M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.35\" />\n  <path d=\"M14.8 12.4a1 1 0 0 0-.8-.4h-4a1 1 0 0 0-1 1v8\" />\n  <path d=\"M15 18h6\" />\n  <path d=\"M18 15v6\" />\n"),
@@ -7783,7 +7944,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("iv-bag", "icons/lucide/iv-bag.svg", "\n  <path d=\"M12 18v2a2 2 0 0 0 2 2h6\" />\n  <path d=\"M6 11c.72.5 1.44 1 3 1 3 0 3-2 6-2 1.56 0 2.28.5 3 1\" />\n  <path d=\"M9.293 3c.453 0 .887-.18 1.207-.5s.754-.5 1.207-.5h.586c.453 0 .887.18 1.207.5s.754.5 1.207.5H16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\" />\n"),
     ("jacket", "icons/lucide/jacket.svg", "\n  <path d=\"M11 2a3 3 0 0 0-3 3c0 2.6 4 4.4 4 7 0-2.6 4-4.4 4-7a3 3 0 0 0-3-3\" />\n  <path d=\"M12 12v10\" />\n  <path d=\"M18 10v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10\" />\n  <path d=\"M18 17h-2\" />\n  <path d=\"M18 20h3a1 1 0 0 0 1-1V9a7 7 0 0 0-7-7H9a7 7 0 0 0-7 7v10a1 1 0 0 0 1 1h3\" />\n  <path d=\"M6 17h2\" />\n"),
     ("japanese-yen", "icons/lucide/japanese-yen.svg", "\n  <path d=\"M12 12v8\" />\n  <path d=\"m6 4 6 8 6-8\" />\n  <path d=\"M8 13h8\" />\n  <path d=\"M8 17h8\" />\n"),
-    ("joystick", "icons/lucide/joystick.svg", "\n  <path d=\"M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z\" />\n  <path d=\"M6 15v-2\" />\n  <path d=\"M12 15V9\" />\n  <circle cx=\"12\" cy=\"6\" r=\"3\" />\n"),
+    ("joystick", "icons/lucide/joystick.svg", "\n  <rect width=\"18\" height=\"6\" x=\"3\" y=\"15\" rx=\"2\" />\n  <path d=\"M6 15v-2\" />\n  <path d=\"M12 15V9\" />\n  <circle cx=\"12\" cy=\"6\" r=\"3\" />\n"),
     ("kanban", "icons/lucide/kanban.svg", "\n  <path d=\"M5 3v14\" />\n  <path d=\"M12 3v8\" />\n  <path d=\"M19 3v18\" />\n"),
     ("kayak", "icons/lucide/kayak.svg", "\n  <path d=\"M18 17a1 1 0 0 0-1 1v1a2 2 0 1 0 2-2z\" />\n  <path d=\"M20.97 3.61a.45.45 0 0 0-.58-.58C10.2 6.6 6.6 10.2 3.03 20.39a.45.45 0 0 0 .58.58C13.8 17.4 17.4 13.8 20.97 3.61\" />\n  <path d=\"m6.707 6.707 10.586 10.586\" />\n  <path d=\"M7 5a2 2 0 1 0-2 2h1a1 1 0 0 0 1-1z\" />\n"),
     ("kazakh-tenge", "icons/lucide/kazakh-tenge.svg", "\n  <path d=\"M12 8v12\" />\n  <path d=\"M6 4h12\" />\n  <path d=\"M6 8h12\" />\n"),
@@ -7806,9 +7967,11 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("laptop", "icons/lucide/laptop.svg", "\n  <path d=\"M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z\" />\n  <path d=\"M20.054 15.987H3.946\" />\n"),
     ("laptop-minimal", "icons/lucide/laptop-minimal.svg", "\n  <rect width=\"18\" height=\"12\" x=\"3\" y=\"4\" rx=\"2\" ry=\"2\" />\n  <line x1=\"2\" x2=\"22\" y1=\"20\" y2=\"20\" />\n"),
     ("laptop-minimal-check", "icons/lucide/laptop-minimal-check.svg", "\n  <path d=\"M2 20h20\" />\n  <path d=\"m9 10 2 2 4-4\" />\n  <rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\" />\n"),
+    ("laptop-minimal-off", "icons/lucide/laptop-minimal-off.svg", "\n  <path d=\"M11 4h8a2 2 0 0 1 2 2v8\" />\n  <path d=\"M16 16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 1-1.742\" />\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M2 20h18\" />\n"),
+    ("laptop-minimal-x", "icons/lucide/laptop-minimal-x.svg", "\n  <path d=\"m10 8 4 4\" />\n  <path d=\"m14 8-4 4\" />\n  <path d=\"M2 20h20\" />\n  <rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"2\" />\n"),
     ("laser", "icons/lucide/laser.svg", "\n  <path d=\"m13 8 .95-.95\" />\n  <path d=\"M13.95 16.95 13 16\" />\n  <path d=\"M22 12h-9\" />\n  <path d=\"M4 12H2\" />\n  <path d=\"M4.05 16.95 5 16\" />\n  <path d=\"m5 8-.95-.95\" />\n  <path d=\"M9 12h.01\" />\n  <path d=\"M9 19v-2\" />\n  <path d=\"M9 7V5\" />\n"),
     ("lasso", "icons/lucide/lasso.svg", "\n  <path d=\"M3.704 14.467a10 8 0 1 1 3.115 2.375\" />\n  <path d=\"M7 22a5 5 0 0 1-2-3.994\" />\n  <circle cx=\"5\" cy=\"16\" r=\"2\" />\n"),
-    ("lasso-select", "icons/lucide/lasso-select.svg", "\n  <path d=\"M7 22a5 5 0 0 1-2-4\" />\n  <path d=\"M7 16.93c.96.43 1.96.74 2.99.91\" />\n  <path d=\"M3.34 14A6.8 6.8 0 0 1 2 10c0-4.42 4.48-8 10-8s10 3.58 10 8a7.2 7.2 0 0 1-.33 2\" />\n  <path d=\"M5 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4\" />\n  <path d=\"M14.33 22h-.09a.35.35 0 0 1-.24-.32v-10a.34.34 0 0 1 .33-.34c.08 0 .15.03.21.08l7.34 6a.33.33 0 0 1-.21.59h-4.49l-2.57 3.85a.35.35 0 0 1-.28.14\" />\n"),
+    ("lasso-select", "icons/lucide/lasso-select.svg", "\n  <path d=\"M7 22a5 5 0 0 1-2-4\" />\n  <path d=\"M7 16.93c.96.43 1.96.74 2.99.91\" />\n  <path d=\"M3.34 14A6.8 6.8 0 0 1 2 10c0-4.42 4.48-8 10-8s10 3.58 10 8a7.2 7.2 0 0 1-.33 2\" />\n  <circle cx=\"5\" cy=\"16\" r=\"2\" />\n  <path d=\"M14.33 22h-.09a.35.35 0 0 1-.24-.32v-10a.34.34 0 0 1 .33-.34c.08 0 .15.03.21.08l7.34 6a.33.33 0 0 1-.21.59h-4.49l-2.57 3.85a.35.35 0 0 1-.28.14\" />\n"),
     ("layer-arrow-down", "icons/lucide/layer-arrow-down.svg", "\n  <path d=\"M12 10v10\" />\n  <path d=\"M22 10a1 1 0 0 1-.59.92l-5.077 2.308\" />\n  <path d=\"M22.017 10.005a1 1 0 0 0-.597-.916l-8.59-3.91a2 2 0 0 0-1.66.001L2.6 9.08a1 1 0 0 0-.02 1.831l5.093 2.316\" />\n  <path d=\"m9 17 3 3 3-3\" />\n"),
     ("layer-arrow-up", "icons/lucide/layer-arrow-up.svg", "\n  <path d=\"M12 14V4\" />\n  <path d=\"M7.674 10.774 2.58 13.09a1 1 0 0 0 0 1.822l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.078-2.308\" />\n  <path d=\"m9 7 3-3 3 3\" />\n"),
     ("layers", "icons/lucide/layers.svg", "\n  <path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\" />\n  <path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\" />\n  <path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\" />\n"),
@@ -7830,6 +7993,8 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("layout-template", "icons/lucide/layout-template.svg", "\n  <rect width=\"18\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\" />\n  <rect width=\"9\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\" />\n  <rect width=\"5\" height=\"7\" x=\"16\" y=\"14\" rx=\"1\" />\n"),
     ("leaf", "icons/lucide/leaf.svg", "\n  <path d=\"M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20\" />\n  <path d=\"M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13\" />\n"),
     ("leafy-green", "icons/lucide/leafy-green.svg", "\n  <path d=\"M2 22c1.25-.987 2.27-1.975 3.9-2.2a5.56 5.56 0 0 1 3.8 1.5 4 4 0 0 0 6.187-2.353 3.5 3.5 0 0 0 3.69-5.116A3.5 3.5 0 0 0 20.95 8 3.5 3.5 0 1 0 16 3.05a3.5 3.5 0 0 0-5.831 1.373 3.5 3.5 0 0 0-5.116 3.69 4 4 0 0 0-2.348 6.155C3.499 15.42 4.409 16.712 4.2 18.1 3.926 19.743 3.014 20.732 2 22\" />\n  <path d=\"M2 22 17 7\" />\n"),
+    ("leather", "icons/lucide/leather.svg", "\n  <path d=\"M17.924 4.852a3 3 0 0 1-3.756-1.87C13.987 2.46 13.554 2 13.002 2h-2.004c-.552 0-.985.46-1.166.982a3 3 0 0 1-3.755 1.871c-.642-.21-1.463-.082-1.764.522l-.63 1.26c-.246.494-.038 1.087.396 1.427a5 5 0 0 1 0 7.875c-.434.34-.642.934-.396 1.427l.799 1.598c.309.618 1.152.74 1.774.438a4 4 0 0 1 5.584 2.479.17.17 0 0 0 .319 0 4 4 0 0 1 5.586-2.479c.621.303 1.464.181 1.773-.437l.8-1.598c.246-.493.038-1.087-.397-1.427a5 5 0 0 1 0-7.877c.435-.34.643-.934.396-1.428l-.63-1.259c-.301-.603-1.122-.731-1.763-.522\" />\n"),
+    ("leather-off", "icons/lucide/leather-off.svg", "\n  <path d=\"M18.014 12.357a5 5 0 0 1 1.907-4.296c.435-.34.643-.934.396-1.428l-.63-1.259c-.301-.603-1.122-.731-1.763-.522a3 3 0 0 1-3.756-1.87C13.987 2.46 13.554 2 13.002 2h-2.004c-.552 0-.985.46-1.166.982a3 3 0 0 1-.41.783\" />\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M4.897 4.863a1 1 0 0 0-.584.512l-.63 1.26c-.246.494-.038 1.087.396 1.427a5 5 0 0 1 0 7.875c-.434.34-.642.934-.396 1.427l.799 1.598c.309.618 1.152.74 1.774.438a4 4 0 0 1 5.584 2.479.17.17 0 0 0 .319 0 4 4 0 0 1 5.586-2.479c.496.242 1.134.213 1.528-.124\" />\n"),
     ("lectern", "icons/lucide/lectern.svg", "\n  <path d=\"M15 13h4a2 2 0 0 0 1.901-1.38l1.057-4.333A1 1 0 0 0 21 6H3a1 1 0 0 0-.958 1.287L3.1 11.621A2 2 0 0 0 5.001 13h4\" />\n  <path d=\"M15 22V11a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11\" />\n  <path d=\"M18 22H6\" />\n  <path d=\"M18 6V3a1 1 0 0 0-1-1h-3\" />\n"),
     ("lens", "icons/lucide/lens.svg", "\n  <path d=\"M15.725 7.296h.01\" />\n  <path d=\"M6 12a6 6 0 0 1 6-6\" />\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n"),
     ("lens-concave", "icons/lucide/lens-concave.svg", "\n  <path d=\"M7 2a1 1 0 0 0-.8 1.6 14 14 0 0 1 0 16.8A1 1 0 0 0 7 22h10a1 1 0 0 0 .8-1.6 14 14 0 0 1 0-16.8A1 1 0 0 0 17 2z\" />\n"),
@@ -7935,7 +8100,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("mail-pen", "icons/lucide/mail-pen.svg", "\n  <path d=\"M15.363 17.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l3.013-3.009a1 1 0 1 0-3.004-3.004z\" />\n  <path d=\"M22 10.38V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.25\" />\n  <path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\" />\n"),
     ("mail-plus", "icons/lucide/mail-plus.svg", "\n  <path d=\"M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8\" />\n  <path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\" />\n  <path d=\"M19 16v6\" />\n  <path d=\"M16 19h6\" />\n"),
     ("mail-question-mark", "icons/lucide/mail-question-mark.svg", "\n  <path d=\"M22 10.35V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12.3\" />\n  <path d=\"m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7\" />\n  <path d=\"M20 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\" />\n  <path d=\"M20 22h.01\" />\n"),
-    ("mail-search", "icons/lucide/mail-search.svg", "\n  <path d=\"M22 12.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7.5\" />\n  <path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\" />\n  <path d=\"M18 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6\" />\n  <circle cx=\"18\" cy=\"18\" r=\"3\" />\n  <path d=\"m22 22-1.5-1.5\" />\n"),
+    ("mail-search", "icons/lucide/mail-search.svg", "\n  <path d=\"M22 12.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7.5\" />\n  <path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\" />\n  <circle cx=\"18\" cy=\"18\" r=\"3\" />\n  <path d=\"m22 22-1.5-1.5\" />\n"),
     ("mail-send", "icons/lucide/mail-send.svg", "\n  <path d=\"M21.317 14.035a.5.5 0 0 1 .649.647l-2.75 7a.5.5 0 0 1-.928.01l-1.012-2.428a1 1 0 0 0-.54-.54l-2.427-1.008a.5.5 0 0 1 .008-.927z\" />\n  <path d=\"M22 10V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.93\" />\n  <path d=\"m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7\" />\n"),
     ("mail-x", "icons/lucide/mail-x.svg", "\n  <path d=\"M22 12.532V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8.792\" />\n  <path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\" />\n  <path d=\"m16.5 16.5 5 5\" />\n  <path d=\"m21.5 16.5-5 5\" />\n"),
     ("mailbox", "icons/lucide/mailbox.svg", "\n  <path d=\"M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4z\" />\n  <polyline points=\"15,9 18,9 18,11\" />\n  <path d=\"M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2\" />\n  <line x1=\"6\" x2=\"7\" y1=\"10\" y2=\"10\" />\n"),
@@ -7968,6 +8133,8 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("mars", "icons/lucide/mars.svg", "\n  <path d=\"M16 3h5v5\" />\n  <path d=\"m21 3-6.75 6.75\" />\n  <circle cx=\"10\" cy=\"14\" r=\"6\" />\n"),
     ("mars-stroke", "icons/lucide/mars-stroke.svg", "\n  <path d=\"m14 6 4 4\" />\n  <path d=\"M17 3h4v4\" />\n  <path d=\"m21 3-7.75 7.75\" />\n  <circle cx=\"9\" cy=\"15\" r=\"6\" />\n"),
     ("martini", "icons/lucide/martini.svg", "\n  <path d=\"M12 12 4.207 4.207A.707.707 0 0 1 4.707 3h14.586a.707.707 0 0 1 .5 1.207z\" />\n  <path d=\"M12 12v10\" />\n  <path d=\"M7 22h10\" />\n"),
+    ("material-roll", "icons/lucide/material-roll.svg", "\n  <path d=\"M20 12c-2.2 0-4 2.2-4 5v2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-2c0-2.8 1.8-5 4-5z\" />\n  <path d=\"M20 4H6a2 4 0 0 0 0 8\" />\n  <ellipse cx=\"20\" cy=\"8\" rx=\"2\" ry=\"4\" />\n"),
+    ("material-roll-off", "icons/lucide/material-roll-off.svg", "\n  <path d=\"M16.067 16.073A6.4 6.4 0 0 0 16 17v2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-2c0-2.8 1.8-5 4-5a2 4 0 0 1-1.2-7.2\" />\n  <path d=\"M17.657 12H20a2 4 0 0 1-2-4 2 4 0 0 1 2-4 2 4 0 0 1 2 4 2 4 0 0 1-2 4 3.37 3.37 0 0 0-1.808.534\" />\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M20 4H9.657\" />\n  <path d=\"M6 12h6\" />\n"),
     ("maximize", "icons/lucide/maximize.svg", "\n  <path d=\"M8 3H5a2 2 0 0 0-2 2v3\" />\n  <path d=\"M21 8V5a2 2 0 0 0-2-2h-3\" />\n  <path d=\"M3 16v3a2 2 0 0 0 2 2h3\" />\n  <path d=\"M16 21h3a2 2 0 0 0 2-2v-3\" />\n"),
     ("maximize-2", "icons/lucide/maximize-2.svg", "\n  <path d=\"M15 3h6v6\" />\n  <path d=\"m21 3-7 7\" />\n  <path d=\"m3 21 7-7\" />\n  <path d=\"M9 21H3v-6\" />\n"),
     ("medal", "icons/lucide/medal.svg", "\n  <path d=\"M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15\" />\n  <path d=\"M11 12 5.12 2.2\" />\n  <path d=\"m13 12 5.88-9.8\" />\n  <path d=\"M8 7h8\" />\n  <circle cx=\"12\" cy=\"17\" r=\"5\" />\n  <path d=\"M12 18v-2h-.5\" />\n"),
@@ -8051,8 +8218,8 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("mosque", "icons/lucide/mosque.svg", "\n  <path d=\"M12.268 2a2 2 0 0 0 3.465 2\" />\n  <path d=\"M14 5v3\" />\n  <path d=\"M16 22v-3a2 2 0 0 0-4 0v3\" />\n  <path d=\"M21 13c-.662-1.497-1.666-2.753-2.9-3.63C16.825 8.47 15.422 8 14 8s-2.826.47-4.1 1.37C8.668 10.248 7.663 11.504 7 13z\" />\n  <path d=\"M3 9h4\" />\n  <path d=\"M7 22V6a5 5 0 0 0-2-4 5 5 0 0 0-2 4v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\" />\n"),
     ("motorbike", "icons/lucide/motorbike.svg", "\n  <path d=\"m18 14-1-3\" />\n  <path d=\"m3 9 6 2a2 2 0 0 1 2-2h2a2 2 0 0 1 1.99 1.81\" />\n  <path d=\"M8 17h3a1 1 0 0 0 1-1 6 6 0 0 1 6-6 1 1 0 0 0 1-1v-.75A5 5 0 0 0 17 5\" />\n  <circle cx=\"19\" cy=\"17\" r=\"3\" />\n  <circle cx=\"5\" cy=\"17\" r=\"3\" />\n"),
     ("mound-shovel", "icons/lucide/mound-shovel.svg", "\n  <path d=\"m16 16 1.553-3.106a1 1 0 0 0-.447-1.341l-2.212-1.106a1 1 0 0 0-1.341.447l-1.193 2.387\" />\n  <path d=\"m20 3-4 8\" />\n  <path d=\"M21 21a1 1 0 0 0 .599-1.801c-1.333-.998-.992-4.21-3.599-4.199-1.271.006-1.5 1-2 1-2.5 0-3.209-4-6.5-4-5.106 0-4 5.107-7.059 7.17A1 1 0 0 0 3 21z\" />\n  <path d=\"m22 4-4-2\" />\n"),
-    ("mountain", "icons/lucide/mountain.svg", "\n  <path d=\"m8 3 4 8 5-5 5 15H2z\" />\n"),
-    ("mountain-snow", "icons/lucide/mountain-snow.svg", "\n  <path d=\"m8 3 4 8 5-5 5 15H2z\" />\n  <path d=\"M4.14 15.08q3.93-2.355 7.86.42c2.74 1.94 5.49 2 8.23.19\" />\n"),
+    ("mountain", "icons/lucide/mountain.svg", "\n  <path d=\"M9.895 2.553a1 1 0 0 0-1.777-.021l-.061.135-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z\" />\n"),
+    ("mountain-snow", "icons/lucide/mountain-snow.svg", "\n  <path d=\"m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114\" />\n  <path d=\"M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z\" />\n"),
     ("mouse", "icons/lucide/mouse.svg", "\n  <rect x=\"5\" y=\"2\" width=\"14\" height=\"20\" rx=\"7\" />\n  <path d=\"M12 6v4\" />\n"),
     ("mouse-left", "icons/lucide/mouse-left.svg", "\n  <path d=\"M12 7.318V10\" />\n  <path d=\"M5 10v5a7 7 0 0 0 14 0V9c0-3.527-2.608-6.515-6-7\" />\n  <circle cx=\"7\" cy=\"4\" r=\"2\" />\n"),
     ("mouse-off", "icons/lucide/mouse-off.svg", "\n  <path d=\"M12 6v.343\" />\n  <path d=\"M18.218 18.218A7 7 0 0 1 5 15V9a7 7 0 0 1 .782-3.218\" />\n  <path d=\"M19 13.343V9A7 7 0 0 0 8.56 2.902\" />\n  <path d=\"M22 22 2 2\" />\n"),
@@ -8149,6 +8316,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("panels-top-left", "icons/lucide/panels-top-left.svg", "\n  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M9 21V9\" />\n"),
     ("paper-bag", "icons/lucide/paper-bag.svg", "\n  <path d=\"M5.364 3.848C4 6 3 9.652 3 12.652V19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5c0-2.334-1.816-4.668-2.622-7.002\" />\n  <path d=\"M7 3h11.379a2 2 0 0 1 1.789 1.106l.723 1.447A1 1 0 0 1 19.997 7h-8.525a2 2 0 0 1-1.789-1.106L8.79 4.105a2 2 0 1 0-3.579 1.789l2.261 4.522A5 5 0 0 1 8 12.652V21\" />\n"),
     ("paperclip", "icons/lucide/paperclip.svg", "\n  <path d=\"m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551\" />\n"),
+    ("parallelogram", "icons/lucide/parallelogram.svg", "\n  <path d=\"M21 3a1 1 0 0 1 .95 1.314L16.9 19.627A2 2 0 0 1 15 21H3a1 1 0 0 1-.95-1.314L7.1 4.373A2 2 0 0 1 9 3z\" />\n"),
     ("parasol", "icons/lucide/parasol.svg", "\n  <path d=\"M12.5 11.134 18.196 21\" />\n  <path d=\"M20.425 5.299a10 10 0 0 0-16.941 9.78c.183.563.843.774 1.355.478L20.16 6.711c.512-.296.66-.973.264-1.413\" />\n  <path d=\"M21 21H3\" />\n"),
     ("parentheses", "icons/lucide/parentheses.svg", "\n  <path d=\"M8 21s-4-3-4-9 4-9 4-9\" />\n  <path d=\"M16 3s4 3 4 9-4 9-4 9\" />\n"),
     ("park", "icons/lucide/park.svg", "\n  <path d=\"M12 18h10\" />\n  <path d=\"M13.248 9.998A4.5 4.5 0 0 0 11.75 8.6V8a1 1 0 0 0-7.5 0 4.9 4.9 0 0 0 2.25 9H8\" />\n  <path d=\"m15 14-2 6\" />\n  <path d=\"m19 14 2 6\" />\n  <path d=\"M21 14h-8\" />\n  <path d=\"M8 20v-5.922a2 2 0 0 0-.586-1.414L6.5 11.75\" />\n  <path d=\"M9.205 12.795 8 14\" />\n  <circle cx=\"19\" cy=\"6\" r=\"2\" />\n"),
@@ -8282,7 +8450,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("refresh-cw", "icons/lucide/refresh-cw.svg", "\n  <path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\" />\n  <path d=\"M21 3v5h-5\" />\n  <path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\" />\n  <path d=\"M8 16H3v5\" />\n"),
     ("refresh-cw-off", "icons/lucide/refresh-cw-off.svg", "\n  <path d=\"m21 8-2.26-2.26A9.75 9.75 0 0 0 12 3c-1 0-1.97.16-2.87.47\" />\n  <path d=\"M8 16H3v5\" />\n  <path d=\"M3 12c0-2.49 1-4.74 2.64-6.36\" />\n  <path d=\"m3 16 2.26 2.26A9.75 9.75 0 0 0 12 21c2.49 0 4.74-1 6.36-2.64\" />\n  <path d=\"M21 12c0 1-.16 1.97-.47 2.87\" />\n  <path d=\"M21 3v5h-5\" />\n  <path d=\"M22 22 2 2\" />\n"),
     ("refrigerator", "icons/lucide/refrigerator.svg", "\n  <path d=\"M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z\" />\n  <path d=\"M5 10h14\" />\n  <path d=\"M15 7v6\" />\n"),
-    ("regex", "icons/lucide/regex.svg", "\n  <path d=\"M17 3v10\" />\n  <path d=\"m12.67 5.5 8.66 5\" />\n  <path d=\"m12.67 10.5 8.66-5\" />\n  <path d=\"M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2z\" />\n"),
+    ("regex", "icons/lucide/regex.svg", "\n  <path d=\"M17 3v10\" />\n  <path d=\"m12.67 5.5 8.66 5\" />\n  <path d=\"m12.67 10.5 8.66-5\" />\n  <rect width=\"6\" height=\"6\" x=\"3\" y=\"15\" rx=\"2\" />\n"),
     ("remove-formatting", "icons/lucide/remove-formatting.svg", "\n  <path d=\"M4 7V4h16v3\" />\n  <path d=\"M5 20h6\" />\n  <path d=\"M13 4 8 20\" />\n  <path d=\"m15 15 5 5\" />\n  <path d=\"m20 15-5 5\" />\n"),
     ("repeat", "icons/lucide/repeat.svg", "\n  <path d=\"m17 2 4 4-4 4\" />\n  <path d=\"M3 11v-1a4 4 0 0 1 4-4h14\" />\n  <path d=\"m7 22-4-4 4-4\" />\n  <path d=\"M21 13v1a4 4 0 0 1-4 4H3\" />\n"),
     ("repeat-1", "icons/lucide/repeat-1.svg", "\n  <path d=\"m17 2 4 4-4 4\" />\n  <path d=\"M3 11v-1a4 4 0 0 1 4-4h14\" />\n  <path d=\"m7 22-4-4 4-4\" />\n  <path d=\"M21 13v1a4 4 0 0 1-4 4H3\" />\n  <path d=\"M11 10h1v4\" />\n"),
@@ -8365,6 +8533,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("search-check", "icons/lucide/search-check.svg", "\n  <path d=\"m8 11 2 2 4-4\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" />\n  <path d=\"m21 21-4.3-4.3\" />\n"),
     ("search-code", "icons/lucide/search-code.svg", "\n  <path d=\"m13 13.5 2-2.5-2-2.5\" />\n  <path d=\"m21 21-4.3-4.3\" />\n  <path d=\"M9 8.5 7 11l2 2.5\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" />\n"),
     ("search-exclamation-point", "icons/lucide/search-exclamation-point.svg", "\n  <circle cx=\"11\" cy=\"11\" r=\"8\" />\n  <path d=\"m21 21-4.3-4.3\" />\n  <path d=\"M11 7v4\" />\n  <path d=\"M11 15h.01\" />\n"),
+    ("search-plus", "icons/lucide/search-plus.svg", "\n  <path d=\"M15 6h6\" />\n  <path d=\"M18 3v6\" />\n  <path d=\"M18.766 12.926a8 8 0 1 1-6.519-9.828\" />\n  <path d=\"m21 21-4.34-4.34\" />\n"),
     ("search-slash", "icons/lucide/search-slash.svg", "\n  <path d=\"m13.5 8.5-5 5\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" />\n  <path d=\"m21 21-4.3-4.3\" />\n"),
     ("search-sparkles", "icons/lucide/search-sparkles.svg", "\n  <path d=\"M14 3h2\" />\n  <path d=\"M15 2v2\" />\n  <path d=\"M18.419 14A8 8 0 1 1 10 3.062\" />\n  <path d=\"M19 6v4\" />\n  <path d=\"m21 21-4.34-4.34\" />\n  <path d=\"M21 8h-4\" />\n"),
     ("search-x", "icons/lucide/search-x.svg", "\n  <path d=\"m13.5 8.5-5 5\" />\n  <path d=\"m8.5 8.5 5 5\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" />\n  <path d=\"m21 21-4.3-4.3\" />\n"),
@@ -8389,6 +8558,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("shell", "icons/lucide/shell.svg", "\n  <path d=\"M14 11a2 2 0 1 1-4 0 4 4 0 0 1 8 0 6 6 0 0 1-12 0 8 8 0 0 1 16 0 10 10 0 1 1-20 0 11.93 11.93 0 0 1 2.42-7.22 2 2 0 1 1 3.16 2.44\" />\n"),
     ("shelving-unit", "icons/lucide/shelving-unit.svg", "\n  <path d=\"M12 12V9a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3\" />\n  <path d=\"M16 20v-3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3\" />\n  <path d=\"M20 22V2\" />\n  <path d=\"M4 12h16\" />\n  <path d=\"M4 20h16\" />\n  <path d=\"M4 2v20\" />\n  <path d=\"M4 4h16\" />\n"),
     ("shield", "icons/lucide/shield.svg", "\n  <path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" />\n"),
+    ("shield-arrow-right-enter", "icons/lucide/shield-arrow-right-enter.svg", "\n  <path d=\"M4 12h8\" />\n  <path d=\"M4 8V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01c-3.231-1.116-6.06-2.868-7.17-5.927\" />\n  <path d=\"m9 15 3-3-3-3\" />\n"),
     ("shield-ban", "icons/lucide/shield-ban.svg", "\n  <path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" />\n  <path d=\"m4.243 5.21 14.39 12.472\" />\n"),
     ("shield-check", "icons/lucide/shield-check.svg", "\n  <path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" />\n  <path d=\"m9 12 2 2 4-4\" />\n"),
     ("shield-cog", "icons/lucide/shield-cog.svg", "\n  <path d=\"m10.929 14.467-.383.924\" />\n  <path d=\"M10.929 8.923 10.546 8\" />\n  <path d=\"M13.225 8.923 13.608 8\" />\n  <path d=\"m13.607 15.391-.382-.924\" />\n  <path d=\"m14.849 10.547.923-.383\" />\n  <path d=\"m14.849 12.843.923.383\" />\n  <path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" />\n  <path d=\"m9.305 10.547-.923-.383\" />\n  <path d=\"m9.305 12.843-.923.383\" />\n  <circle cx=\"12.077\" cy=\"11.695\" r=\"3\" />\n"),
@@ -8444,6 +8614,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("sliders-vertical", "icons/lucide/sliders-vertical.svg", "\n  <path d=\"M10 8h4\" />\n  <path d=\"M12 21v-9\" />\n  <path d=\"M12 8V3\" />\n  <path d=\"M17 16h4\" />\n  <path d=\"M19 12V3\" />\n  <path d=\"M19 21v-5\" />\n  <path d=\"M3 14h4\" />\n  <path d=\"M5 10V3\" />\n  <path d=\"M5 21v-7\" />\n"),
     ("smartphone", "icons/lucide/smartphone.svg", "\n  <rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\" ry=\"2\" />\n  <path d=\"M12 18h.01\" />\n"),
     ("smartphone-charging", "icons/lucide/smartphone-charging.svg", "\n  <path d=\"M12.667 8 10 12h4l-2.667 4\" />\n  <rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\" ry=\"2\" />\n"),
+    ("smartphone-music", "icons/lucide/smartphone-music.svg", "\n  <path d=\"M10 18h.01\" />\n  <path d=\"M10.37 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v5.55\" />\n  <path d=\"M18 20v-7l3 1.474\" />\n  <circle cx=\"16\" cy=\"20\" r=\"2\" />\n"),
     ("smartphone-nfc", "icons/lucide/smartphone-nfc.svg", "\n  <rect width=\"7\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\" />\n  <path d=\"M13 8.32a7.43 7.43 0 0 1 0 7.36\" />\n  <path d=\"M16.46 6.21a11.76 11.76 0 0 1 0 11.58\" />\n  <path d=\"M19.91 4.1a15.91 15.91 0 0 1 .01 15.8\" />\n"),
     ("smartphone-user-round", "icons/lucide/smartphone-user-round.svg", "\n  <path d=\"M10 18h.01\" />\n  <path d=\"M21 22a4 4 0 0 0-8 0\" />\n  <path d=\"M9 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4\" />\n  <circle cx=\"17\" cy=\"15\" r=\"3\" />\n"),
     ("snail", "icons/lucide/snail.svg", "\n  <path d=\"M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0\" />\n  <circle cx=\"10\" cy=\"13\" r=\"8\" />\n  <path d=\"M2 21h12c4.4 0 8-3.6 8-8V7a2 2 0 1 0-4 0v6\" />\n  <path d=\"m18 3 1.1 2.2\" />\n  <path d=\"m22 3-1.1 2.2\" />\n"),
@@ -8646,7 +8817,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("stroke-line-join-miter", "icons/lucide/stroke-line-join-miter.svg", "\n  <path d=\"M11 21v-2.002\" />\n  <path d=\"M3 3h16a2 2 0 0 1 2 2v16\" />\n  <path d=\"M5 13H3\" />\n  <path d=\"M9 13h1a1 1 0 0 1 1 1v1\" />\n"),
     ("stroke-line-join-round", "icons/lucide/stroke-line-join-round.svg", "\n  <path d=\"M11 21v-2.002\" />\n  <path d=\"M3 3h8a10 10 0 0 1 10 10v8\" />\n  <path d=\"M5 13H3\" />\n  <path d=\"M9 13h1a1 1 0 0 1 1 1v1\" />\n"),
     ("stroke-width", "icons/lucide/stroke-width.svg", "\n  <path d=\"M3.25 3h17.5\" />\n  <rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\" />\n  <rect x=\"3\" y=\"15\" width=\"18\" height=\"6\" rx=\"1\" />\n"),
-    ("subscript", "icons/lucide/subscript.svg", "\n  <path d=\"m4 5 8 8\" />\n  <path d=\"m12 5-8 8\" />\n  <path d=\"M20 19h-4c0-1.5.44-2 1.5-2.5S20 15.33 20 14c0-.47-.17-.93-.48-1.29a2.11 2.11 0 0 0-2.62-.44c-.42.24-.74.62-.9 1.07\" />\n"),
+    ("subscript", "icons/lucide/subscript.svg", "\n  <path d=\"M13 17 3 7\" />\n  <path d=\"M21 22h-3.5a.5.5 0 0 1-.5-.5c0-2.68 4-2.932 4-5.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\" />\n  <path d=\"M3 17 13 7\" />\n"),
     ("summary", "icons/lucide/summary.svg", "\n  <path d=\"M15 4H7\" />\n  <path d=\"m18 16 3 3-3 3\" />\n  <path d=\"M3 4v13a2 2 0 0 0 2 2h16\" />\n  <path d=\"M7 14h7\" />\n  <path d=\"M7 9h12\" />\n"),
     ("sun", "icons/lucide/sun.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"4\" />\n  <path d=\"M12 2v2\" />\n  <path d=\"M12 20v2\" />\n  <path d=\"m4.93 4.93 1.41 1.41\" />\n  <path d=\"m17.66 17.66 1.41 1.41\" />\n  <path d=\"M2 12h2\" />\n  <path d=\"M20 12h2\" />\n  <path d=\"m6.34 17.66-1.41 1.41\" />\n  <path d=\"m19.07 4.93-1.41 1.41\" />\n"),
     ("sun-dim", "icons/lucide/sun-dim.svg", "\n  <circle cx=\"12\" cy=\"12\" r=\"4\" />\n  <path d=\"M12 4h.01\" />\n  <path d=\"M20 12h.01\" />\n  <path d=\"M12 20h.01\" />\n  <path d=\"M4 12h.01\" />\n  <path d=\"M17.657 6.343h.01\" />\n  <path d=\"M17.657 17.657h.01\" />\n  <path d=\"M6.343 17.657h.01\" />\n  <path d=\"M6.343 6.343h.01\" />\n"),
@@ -8655,7 +8826,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("sun-snow", "icons/lucide/sun-snow.svg", "\n  <path d=\"M10 21v-1\" />\n  <path d=\"M10 4V3\" />\n  <path d=\"M10 9a3 3 0 0 0 0 6\" />\n  <path d=\"m14 20 1.25-2.5L18 18\" />\n  <path d=\"m14 4 1.25 2.5L18 6\" />\n  <path d=\"m17 21-3-6 1.5-3H22\" />\n  <path d=\"m17 3-3 6 1.5 3\" />\n  <path d=\"M2 12h1\" />\n  <path d=\"m20 10-1.5 2 1.5 2\" />\n  <path d=\"m3.64 18.36.7-.7\" />\n  <path d=\"m4.34 6.34-.7-.7\" />\n"),
     ("sunrise", "icons/lucide/sunrise.svg", "\n  <path d=\"M12 3v6\" />\n  <path d=\"M16 17a4 4 0 0 0-8 0\" />\n  <path d=\"m19.07 9.93-1.41 1.41\" />\n  <path d=\"M2 17h2\" />\n  <path d=\"M20 17h2\" />\n  <path d=\"M22 21H2\" />\n  <path d=\"m4.93 9.93 1.41 1.41\" />\n  <path d=\"m9 6 3-3 3 3\" />\n"),
     ("sunset", "icons/lucide/sunset.svg", "\n  <path d=\"M12 9V3\" />\n  <path d=\"m15 6-3 3-3-3\" />\n  <path d=\"M16 17a4 4 0 0 0-8 0\" />\n  <path d=\"m19.07 9.93-1.41 1.41\" />\n  <path d=\"M2 17h2\" />\n  <path d=\"M20 17h2\" />\n  <path d=\"M22 21H2\" />\n  <path d=\"m4.93 9.93 1.41 1.41\" />\n"),
-    ("superscript", "icons/lucide/superscript.svg", "\n  <path d=\"m4 19 8-8\" />\n  <path d=\"m12 19-8-8\" />\n  <path d=\"M20 12h-4c0-1.5.442-2 1.5-2.5S20 8.334 20 7.002c0-.472-.17-.93-.484-1.29a2.105 2.105 0 0 0-2.617-.436c-.42.239-.738.614-.899 1.06\" />\n"),
+    ("superscript", "icons/lucide/superscript.svg", "\n  <path d=\"M13 17 3 7\" />\n  <path d=\"M21 10h-3.5a.5.5 0 0 1-.5-.5c0-2.68 4-2.932 4-5.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\" />\n  <path d=\"M3 17 13 7\" />\n"),
     ("swatch-book", "icons/lucide/swatch-book.svg", "\n  <path d=\"M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z\" />\n  <path d=\"M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7\" />\n  <path d=\"M7 17h.01\" />\n  <path d=\"m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8\" />\n"),
     ("swiss-franc", "icons/lucide/swiss-franc.svg", "\n  <path d=\"M10 10h7\" />\n  <path d=\"M10 20V5a1 1 0 0 1 1-1h7\" />\n  <path d=\"M6 16h9\" />\n"),
     ("switch-camera", "icons/lucide/switch-camera.svg", "\n  <path d=\"M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5\" />\n  <path d=\"M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5\" />\n  <circle cx=\"12\" cy=\"12\" r=\"3\" />\n  <path d=\"m18 22-3-3 3-3\" />\n  <path d=\"m6 2 3 3-3 3\" />\n"),
@@ -8667,6 +8838,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("table-cells-merge", "icons/lucide/table-cells-merge.svg", "\n  <path d=\"M12 21v-6\" />\n  <path d=\"M12 9V3\" />\n  <path d=\"M3 15h18\" />\n  <path d=\"M3 9h18\" />\n  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n"),
     ("table-cells-split", "icons/lucide/table-cells-split.svg", "\n  <path d=\"M12 15V9\" />\n  <path d=\"M3 15h18\" />\n  <path d=\"M3 9h18\" />\n  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n"),
     ("table-columns-split", "icons/lucide/table-columns-split.svg", "\n  <path d=\"M14 14v2\" />\n  <path d=\"M14 20v2\" />\n  <path d=\"M14 2v2\" />\n  <path d=\"M14 8v2\" />\n  <path d=\"M2 15h8\" />\n  <path d=\"M2 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H2\" />\n  <path d=\"M2 9h8\" />\n  <path d=\"M22 15h-4\" />\n  <path d=\"M22 3h-2a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h2\" />\n  <path d=\"M22 9h-4\" />\n  <path d=\"M5 3v18\" />\n"),
+    ("table-dictionary", "icons/lucide/table-dictionary.svg", "\n  <path d=\"M3 15h18\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M9 3v18\" />\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" />\n"),
     ("table-of-contents", "icons/lucide/table-of-contents.svg", "\n  <path d=\"M16 5H3\" />\n  <path d=\"M16 12H3\" />\n  <path d=\"M16 19H3\" />\n  <path d=\"M21 5h.01\" />\n  <path d=\"M21 12h.01\" />\n  <path d=\"M21 19h.01\" />\n"),
     ("table-properties", "icons/lucide/table-properties.svg", "\n  <path d=\"M15 3v18\" />\n  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n  <path d=\"M21 9H3\" />\n  <path d=\"M21 15H3\" />\n"),
     ("table-rows-split", "icons/lucide/table-rows-split.svg", "\n  <path d=\"M14 10h2\" />\n  <path d=\"M15 22v-8\" />\n  <path d=\"M15 2v4\" />\n  <path d=\"M2 10h2\" />\n  <path d=\"M20 10h2\" />\n  <path d=\"M3 19h18\" />\n  <path d=\"M3 22v-6a2 2 135 0 1 2-2h14a2 2 45 0 1 2 2v6\" />\n  <path d=\"M3 2v2a2 2 45 0 0 2 2h14a2 2 135 0 0 2-2V2\" />\n  <path d=\"M8 10h2\" />\n  <path d=\"M9 22v-8\" />\n  <path d=\"M9 2v4\" />\n"),
@@ -8675,6 +8847,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("tablet-smartphone", "icons/lucide/tablet-smartphone.svg", "\n  <path d=\"M5 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-4.4\" />\n  <path d=\"M7 18h.01\" />\n  <rect x=\"3\" y=\"8\" width=\"8\" height=\"14\" rx=\"2\" />\n"),
     ("tablets", "icons/lucide/tablets.svg", "\n  <circle cx=\"7\" cy=\"7\" r=\"5\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" />\n  <path d=\"M12 17h10\" />\n  <path d=\"m3.46 10.54 7.08-7.08\" />\n"),
     ("tag", "icons/lucide/tag.svg", "\n  <path d=\"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z\" />\n  <circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" />\n"),
+    ("tag-cog", "icons/lucide/tag-cog.svg", "\n  <path d=\"m15.226 11.848-.923-.383\" />\n  <path d=\"m15.226 14.144-.923.383\" />\n  <path d=\"m15.5 5.5-2.914-2.914A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l.79-.79\" />\n  <path d=\"m16.468 9.301.382.923\" />\n  <path d=\"m16.85 15.768-.383.924\" />\n  <path d=\"m19.146 10.224.383-.923\" />\n  <path d=\"m19.528 16.692-.382-.924\" />\n  <path d=\"m20.771 11.848.924-.383\" />\n  <path d=\"m20.771 14.144.924.383\" />\n  <circle cx=\"17.998\" cy=\"12.996\" r=\"3\" />\n  <circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" />\n"),
     ("tag-plus", "icons/lucide/tag-plus.svg", "\n  <path d=\"M16 13h6\" />\n  <path d=\"m16.5 6.5-3.914-3.914A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l1.79-1.79\" />\n  <path d=\"M19 10v6\" />\n  <circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" />\n"),
     ("tag-x", "icons/lucide/tag-x.svg", "\n  <path d=\"m16.5 6.5-3.914-3.914A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.43 2.43 0 0 0 3.42 0l1.79-1.79\" />\n  <path d=\"m16.5 10.5 5 5\" />\n  <path d=\"m21.5 10.5-5 5\" />\n  <circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" />\n"),
     ("tags", "icons/lucide/tags.svg", "\n  <path d=\"M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z\" />\n  <path d=\"M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193\" />\n  <circle cx=\"10.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\" />\n"),
@@ -8703,6 +8876,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("text-cursor", "icons/lucide/text-cursor.svg", "\n  <path d=\"M17 22h-1a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4h1\" />\n  <path d=\"M7 22h1a4 4 0 0 0 4-4\" />\n  <path d=\"M7 2h1a4 4 0 0 1 4 4\" />\n"),
     ("text-cursor-input", "icons/lucide/text-cursor-input.svg", "\n  <path d=\"M12 20h-1a2 2 0 0 1-2-2 2 2 0 0 1-2 2H6\" />\n  <path d=\"M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7\" />\n  <path d=\"M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1\" />\n  <path d=\"M6 4h1a2 2 0 0 1 2 2 2 2 0 0 1 2-2h1\" />\n  <path d=\"M9 6v12\" />\n"),
     ("text-initial", "icons/lucide/text-initial.svg", "\n  <path d=\"M15 5h6\" />\n  <path d=\"M15 12h6\" />\n  <path d=\"M3 19h18\" />\n  <path d=\"m3 12 3.553-7.724a.5.5 0 0 1 .894 0L11 12\" />\n  <path d=\"M3.92 10h6.16\" />\n"),
+    ("text-margins", "icons/lucide/text-margins.svg", "\n  <path d=\"M3 3v18\" />\n  <path d=\"M21 3v18\" />\n  <path d=\"M7 8h8\" />\n  <path d=\"M7 12h10\" />\n  <path d=\"M7 16h6\" />\n"),
     ("text-pen", "icons/lucide/text-pen.svg", "\n  <path d=\"M12 12H3\" />\n  <path d=\"M21 5H3\" />\n  <path d=\"M21.377 14.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />\n  <path d=\"M8 19H3\" />\n"),
     ("text-quote", "icons/lucide/text-quote.svg", "\n  <path d=\"M17 5H3\" />\n  <path d=\"M21 12H8\" />\n  <path d=\"M21 19H8\" />\n  <path d=\"M3 12v7\" />\n"),
     ("text-search", "icons/lucide/text-search.svg", "\n  <path d=\"M21 5H3\" />\n  <path d=\"M10 12H3\" />\n  <path d=\"M10 19H3\" />\n  <circle cx=\"17\" cy=\"15\" r=\"3\" />\n  <path d=\"m21 19-1.9-1.9\" />\n"),
@@ -8754,6 +8928,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("trash", "icons/lucide/trash.svg", "\n  <path d=\"M10 11v6\" />\n  <path d=\"M14 11v6\" />\n  <path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\" />\n  <path d=\"M3 6h18\" />\n  <path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\" />\n"),
     ("trash-leaf", "icons/lucide/trash-leaf.svg", "\n  <path d=\"M10 11v3.123\" />\n  <path d=\"M12 22c0-1.333.84-2.382 2.31-2.667 1.1-.213 2.236-.889 2.69-1.333\" />\n  <path d=\"M14 11h.01\" />\n  <path d=\"M17 22a4 4 0 0 1-.847-7.91c2.723-.587 3.621-.885 4.568-1.996a.253.253 0 0 1 .426.053c.46 1.067.853 2.459.853 4.353 0 3-2.239 5.5-5 5.5\" />\n  <path d=\"M19 6v2.483\" />\n  <path d=\"M3 6h18\" />\n  <path d=\"M8 22H7a2 2 0 0 1-2-2V6\" />\n  <path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\" />\n"),
     ("trash-off", "icons/lucide/trash-off.svg", "\n  <path d=\"M10 11v6\" />\n  <path d=\"M14 17v-3\" />\n  <path d=\"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-1.576.768\" />\n  <path d=\"M19 6v7.344\" />\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M21 6h-9.344\" />\n  <path d=\"M3 6h3\" />\n  <path d=\"M5 6v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1\" />\n"),
+    ("trash-rotate-ccw", "icons/lucide/trash-rotate-ccw.svg", "\n  <path d=\"M11 12v4h4\" />\n  <path d=\"M12 20a5 5 0 0 0 9-3 4.5 4.5 0 0 0-4.5-4.5 4.82 4.82 0 0 0-3.41 1.41L11 16\" />\n  <path d=\"M19 6v3\" />\n  <path d=\"M3 6h18\" />\n  <path d=\"M5 6v14a2 2 0 0 0 2 2h1.5\" />\n  <path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\" />\n"),
     ("tree-deciduous", "icons/lucide/tree-deciduous.svg", "\n  <path d=\"M8 19a4 4 0 0 1-2.24-7.32A3.5 3.5 0 0 1 9 6.03V6a3 3 0 1 1 6 0v.04a3.5 3.5 0 0 1 3.24 5.65A4 4 0 0 1 16 19Z\" />\n  <path d=\"M12 19v3\" />\n"),
     ("tree-palm", "icons/lucide/tree-palm.svg", "\n  <path d=\"M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4\" />\n  <path d=\"M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3\" />\n  <path d=\"M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35\" />\n  <path d=\"M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14\" />\n"),
     ("tree-pine", "icons/lucide/tree-pine.svg", "\n  <path d=\"m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7z\" />\n  <path d=\"M12 22v-3\" />\n"),
@@ -8766,6 +8941,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("triangle-exclamation-point", "icons/lucide/triangle-exclamation-point.svg", "\n  <path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" />\n  <path d=\"M12 9v4\" />\n  <path d=\"M12 17h.01\" />\n"),
     ("triangle-right", "icons/lucide/triangle-right.svg", "\n  <path d=\"M22 18a2 2 0 0 1-2 2H3c-1.1 0-1.3-.6-.4-1.3L20.4 4.3c.9-.7 1.6-.4 1.6.7Z\" />\n"),
     ("trophy", "icons/lucide/trophy.svg", "\n  <path d=\"M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2\" />\n  <path d=\"M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2\" />\n  <path d=\"M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3\" />\n  <path d=\"M4 22h16\" />\n  <path d=\"M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z\" />\n  <path d=\"M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3\" />\n"),
+    ("trowel", "icons/lucide/trowel.svg", "\n  <path d=\"M11.612 6.64A1.414 1.414 0 0 0 11 9l6 6a1.414 1.414 0 0 0 2.36-.612l2.602-9.113a1 1 0 0 0-1.237-1.237z\" />\n  <path d=\"M5.627 19.373a1 1 0 0 1-3-3l2.746-2.746a1 1 0 0 1 3 3z\" />\n  <path d=\"M8.379 13.621 9 13a1.414 1.414 0 0 1 2 0 1.414 1.414 0 0 0 2 0l3-3\" />\n"),
     ("truck", "icons/lucide/truck.svg", "\n  <path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\" />\n  <path d=\"M15 18H9\" />\n  <path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\" />\n  <circle cx=\"17\" cy=\"18\" r=\"2\" />\n  <circle cx=\"7\" cy=\"18\" r=\"2\" />\n"),
     ("truck-electric", "icons/lucide/truck-electric.svg", "\n  <path d=\"M14 19V7a2 2 0 0 0-2-2H9\" />\n  <path d=\"M15 19H9\" />\n  <path d=\"M19 19h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14\" />\n  <path d=\"M2 13v5a1 1 0 0 0 1 1h2\" />\n  <path d=\"M4 3 2.15 5.15a.495.495 0 0 0 .35.86h2.15a.47.47 0 0 1 .35.86L3 9.02\" />\n  <circle cx=\"17\" cy=\"19\" r=\"2\" />\n  <circle cx=\"7\" cy=\"19\" r=\"2\" />\n"),
     ("tube-lotion", "icons/lucide/tube-lotion.svg", "\n  <path d=\"M15 18v3a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-3\" />\n  <path d=\"M17 2a2 2 0 0 1 1.6 3.2A8 8 0 0 0 17 10v6a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-6a8 8 0 0 0-1.6-4.8A2 2 0 0 1 7 2z\" />\n  <path d=\"M7 10a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0\" />\n"),
@@ -8791,6 +8967,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("usb-c-port", "icons/lucide/usb-c-port.svg", "\n  <path d=\"M6 12h12\" />\n  <rect x=\"2\" y=\"8\" width=\"20\" height=\"8\" rx=\"4\" />\n"),
     ("user", "icons/lucide/user.svg", "\n  <path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" />\n  <circle cx=\"12\" cy=\"7\" r=\"4\" />\n"),
     ("user-check", "icons/lucide/user-check.svg", "\n  <path d=\"m16 11 2 2 4-4\" />\n  <path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n"),
+    ("user-clock", "icons/lucide/user-clock.svg", "\n  <path d=\"M17 15.5v1.7l1 .625\" />\n  <path d=\"M8.5 15H6a4 4 0 0 0-4 4v2\" />\n  <circle cx=\"17\" cy=\"17\" r=\"5\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n"),
     ("user-cog", "icons/lucide/user-cog.svg", "\n  <path d=\"M10 15H6a4 4 0 0 0-4 4v2\" />\n  <path d=\"m14.305 16.53.923-.382\" />\n  <path d=\"m15.228 13.852-.923-.383\" />\n  <path d=\"m16.852 12.228-.383-.923\" />\n  <path d=\"m16.852 17.772-.383.924\" />\n  <path d=\"m19.148 12.228.383-.923\" />\n  <path d=\"m19.53 18.696-.382-.924\" />\n  <path d=\"m20.772 13.852.924-.383\" />\n  <path d=\"m20.772 16.148.924.383\" />\n  <circle cx=\"18\" cy=\"15\" r=\"3\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n"),
     ("user-exclamation-point", "icons/lucide/user-exclamation-point.svg", "\n  <path d=\"M15 15H9a4 4 0 0 0-4 4v2\" />\n  <path d=\"M18.988 13v4\" />\n  <path d=\"M18.988 21h.01\" />\n  <circle cx=\"12\" cy=\"7\" r=\"4\" />\n"),
     ("user-group", "icons/lucide/user-group.svg", "\n  <path d=\"M17 21v-1a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v1\" />\n  <path d=\"M19 10h1a2 2 0 0 1 2 2v1\" />\n  <path d=\"M5 10H4a2 2 0 0 0-2 2v1\" />\n  <circle cx=\"12\" cy=\"11\" r=\"3\" />\n  <circle cx=\"18\" cy=\"4\" r=\"2\" />\n  <circle cx=\"6\" cy=\"4\" r=\"2\" />\n"),
@@ -8799,6 +8976,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("user-minus", "icons/lucide/user-minus.svg", "\n  <path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n  <line x1=\"22\" x2=\"16\" y1=\"11\" y2=\"11\" />\n"),
     ("user-pen", "icons/lucide/user-pen.svg", "\n  <path d=\"M11.5 15H7a4 4 0 0 0-4 4v2\" />\n  <path d=\"M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />\n  <circle cx=\"10\" cy=\"7\" r=\"4\" />\n"),
     ("user-plus", "icons/lucide/user-plus.svg", "\n  <path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n  <line x1=\"19\" x2=\"19\" y1=\"8\" y2=\"14\" />\n  <line x1=\"22\" x2=\"16\" y1=\"11\" y2=\"11\" />\n"),
+    ("user-question-mark", "icons/lucide/user-question-mark.svg", "\n  <path d=\"M13.15 15H8a4 4 0 0 0-4 4v2\" />\n  <path d=\"M18.988 21h.01\" />\n  <path d=\"M19 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\" />\n  <circle cx=\"11\" cy=\"7\" r=\"4\" />\n"),
     ("user-round", "icons/lucide/user-round.svg", "\n  <circle cx=\"12\" cy=\"8\" r=\"5\" />\n  <path d=\"M20 21a8 8 0 0 0-16 0\" />\n"),
     ("user-round-arrow-left", "icons/lucide/user-round-arrow-left.svg", "\n  <path d=\"m19 16-3 3\" />\n  <path d=\"M2 21a8 8 0 0 1 12.664-6.5\" />\n  <path d=\"M22 19h-6l3 3\" />\n  <circle cx=\"10\" cy=\"8\" r=\"5\" />\n"),
     ("user-round-check", "icons/lucide/user-round-check.svg", "\n  <path d=\"M2 21a8 8 0 0 1 13.292-6\" />\n  <circle cx=\"10\" cy=\"8\" r=\"5\" />\n  <path d=\"m16 19 2 2 4-4\" />\n"),
@@ -8810,6 +8988,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("user-round-minus", "icons/lucide/user-round-minus.svg", "\n  <path d=\"M2 21a8 8 0 0 1 13.292-6\" />\n  <circle cx=\"10\" cy=\"8\" r=\"5\" />\n  <path d=\"M22 19h-6\" />\n"),
     ("user-round-pen", "icons/lucide/user-round-pen.svg", "\n  <path d=\"M2 21a8 8 0 0 1 10.821-7.487\" />\n  <path d=\"M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />\n  <circle cx=\"10\" cy=\"8\" r=\"5\" />\n"),
     ("user-round-plus", "icons/lucide/user-round-plus.svg", "\n  <path d=\"M2 21a8 8 0 0 1 13.292-6\" />\n  <circle cx=\"10\" cy=\"8\" r=\"5\" />\n  <path d=\"M19 16v6\" />\n  <path d=\"M22 19h-6\" />\n"),
+    ("user-round-question-mark", "icons/lucide/user-round-question-mark.svg", "\n  <path d=\"M19.99 21H20\" />\n  <path d=\"M20 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1\" />\n  <path d=\"M3 21a8 8 0 0 1 11.021-7.408\" />\n  <circle cx=\"11\" cy=\"8\" r=\"5\" />\n"),
     ("user-round-search", "icons/lucide/user-round-search.svg", "\n  <circle cx=\"10\" cy=\"8\" r=\"5\" />\n  <path d=\"M2 21a8 8 0 0 1 10.434-7.62\" />\n  <circle cx=\"18\" cy=\"18\" r=\"3\" />\n  <path d=\"m22 22-1.9-1.9\" />\n"),
     ("user-round-shield", "icons/lucide/user-round-shield.svg", "\n  <path d=\"M2 21a8 8 0 0 1 8-8 5 5 0 1 1 4.845-3.759\" />\n  <path d=\"M22 17.5c0 2.5-1.75 3.75-3.83 4.474a.5.5 0 0 1-.335-.005C15.75 21.25 14 20 14 17.5V14a.5.5 0 0 1 .5-.499c1 0 2.25-.6 3.12-1.36a.6.6 0 0 1 .76-.001c.875.765 2.12 1.36 3.12 1.36a.5.5 0 0 1 .5.5z\" />\n"),
     ("user-round-star", "icons/lucide/user-round-star.svg", "\n  <path d=\"M16.051 12.616a1 1 0 0 1 1.909.024l.737 1.452a1 1 0 0 0 .737.535l1.634.256a1 1 0 0 1 .588 1.806l-1.172 1.168a1 1 0 0 0-.282.866l.259 1.613a1 1 0 0 1-1.541 1.134l-1.465-.75a1 1 0 0 0-.912 0l-1.465.75a1 1 0 0 1-1.539-1.133l.258-1.613a1 1 0 0 0-.282-.867l-1.156-1.152a1 1 0 0 1 .572-1.822l1.633-.256a1 1 0 0 0 .737-.535z\" />\n  <path d=\"M2 21a8 8 0 0 1 6.778-7.905\" />\n  <path d=\"M8.927 12.885a5 5 0 1 1 6.061-4.535\" />\n"),
@@ -8819,10 +8998,12 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("user-shield", "icons/lucide/user-shield.svg", "\n  <path d=\"M10 15H6a4 4 0 0 0-4 4v2\" />\n  <path d=\"M22 17.5c0 2.499-1.75 3.749-3.83 4.474a.5.5 0 0 1-.335-.005c-2.085-.72-3.835-1.97-3.835-4.47V14a.5.5 0 0 1 .5-.499c1 0 2.25-.6 3.12-1.36a.6.6 0 0 1 .76-.001c.875.765 2.12 1.36 3.12 1.36a.5.5 0 0 1 .5.5z\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n"),
     ("user-star", "icons/lucide/user-star.svg", "\n  <path d=\"M16.051 12.616a1 1 0 0 1 1.909.024l.737 1.452a1 1 0 0 0 .737.535l1.634.256a1 1 0 0 1 .588 1.806l-1.172 1.168a1 1 0 0 0-.282.866l.259 1.613a1 1 0 0 1-1.541 1.134l-1.465-.75a1 1 0 0 0-.912 0l-1.465.75a1 1 0 0 1-1.539-1.133l.258-1.613a1 1 0 0 0-.282-.866l-1.156-1.153a1 1 0 0 1 .572-1.822l1.633-.256a1 1 0 0 0 .737-.535z\" />\n  <path d=\"M8 15H7a4 4 0 0 0-4 4v2\" />\n  <circle cx=\"10\" cy=\"7\" r=\"4\" />\n"),
     ("user-x", "icons/lucide/user-x.svg", "\n  <path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n  <line x1=\"17\" x2=\"22\" y1=\"8\" y2=\"13\" />\n  <line x1=\"22\" x2=\"17\" y1=\"8\" y2=\"13\" />\n"),
-    ("users", "icons/lucide/users.svg", "\n  <path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" />\n  <path d=\"M16 3.128a4 4 0 0 1 0 7.744\" />\n  <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" />\n  <circle cx=\"9\" cy=\"7\" r=\"4\" />\n"),
+    ("users", "icons/lucide/users.svg", "\n  <path d=\"M14 22v-1a3 3 0 0 0-3-3H5a3 3 0 0 0-3 3v1\" />\n  <path d=\"M22 16v-1a3 3 0 0 0-3-3h-4\" />\n  <circle cx=\"16\" cy=\"5\" r=\"3\" />\n  <circle cx=\"8\" cy=\"11\" r=\"3\" />\n"),
     ("users-collaboration", "icons/lucide/users-collaboration.svg", "\n  <path d=\"M12.925 3.047a9 9 0 0 1 7.616 6.11\" />\n  <path d=\"M13 22a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2\" />\n  <path d=\"M3 12a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2\" />\n  <path d=\"M3.889 15.9a9 9 0 0 0 5.247 4.632\" />\n  <circle cx=\"17\" cy=\"14\" r=\"2\" />\n  <circle cx=\"7\" cy=\"4\" r=\"2\" />\n"),
-    ("users-round", "icons/lucide/users-round.svg", "\n  <path d=\"M18 21a8 8 0 0 0-16 0\" />\n  <circle cx=\"10\" cy=\"8\" r=\"5\" />\n  <path d=\"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3\" />\n"),
+    ("users-plus", "icons/lucide/users-plus.svg", "\n  <path d=\"M15 12h4a3 3 0 0 1 1 .172\" />\n  <path d=\"M19 16v6\" />\n  <path d=\"M2 22v-1a3 3 0 0 1 3-3h6a3 3 0 0 1 1 .172\" />\n  <path d=\"M22 19h-6\" />\n  <circle cx=\"16\" cy=\"5\" r=\"3\" />\n  <circle cx=\"8\" cy=\"11\" r=\"3\" />\n"),
+    ("users-round", "icons/lucide/users-round.svg", "\n  <path d=\"M14 21a6 6 0 0 0-12 0\" />\n  <path d=\"M22 17a6 6 0 0 0-6-6 4 4 0 1 0-3.2-6.4\" />\n  <circle cx=\"8\" cy=\"11\" r=\"4\" />\n"),
     ("users-round-collaboration", "icons/lucide/users-round-collaboration.svg", "\n  <path d=\"M20.453 8.911a9 9 0 0 0-6.696-5.738\" />\n  <path d=\"M21 22a4 4 0 0 0-8 0\" />\n  <path d=\"M3 12a4 4 0 0 1 7.963-.543\" />\n  <path d=\"M3.889 15.9a9 9 0 0 0 5.247 4.632\" />\n  <circle cx=\"17\" cy=\"15\" r=\"3\" />\n  <circle cx=\"7\" cy=\"5\" r=\"3\" />\n"),
+    ("users-round-plus", "icons/lucide/users-round-plus.svg", "\n  <path d=\"M12.8 4.6A4 4 0 1 1 16 11a6 6 0 0 1 3.338 1.014\" />\n  <path d=\"M19 16v6\" />\n  <path d=\"M2 21a6 6 0 0 1 10.511-3.956\" />\n  <path d=\"M22 19h-6\" />\n  <circle cx=\"8\" cy=\"11\" r=\"4\" />\n"),
     ("utensils", "icons/lucide/utensils.svg", "\n  <path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\" />\n  <path d=\"M7 2v20\" />\n  <path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7\" />\n"),
     ("utensils-crossed", "icons/lucide/utensils-crossed.svg", "\n  <path d=\"m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8\" />\n  <path d=\"M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0zm0 0 7 7\" />\n  <path d=\"m2.1 21.8 6.4-6.3\" />\n  <path d=\"m19 5-7 7\" />\n"),
     ("utility-pole", "icons/lucide/utility-pole.svg", "\n  <path d=\"M12 2v20\" />\n  <path d=\"M2 5h20\" />\n  <path d=\"M3 3v2\" />\n  <path d=\"M7 3v2\" />\n  <path d=\"M17 3v2\" />\n  <path d=\"M21 3v2\" />\n  <path d=\"m19 5-7 7-7-7\" />\n"),
@@ -8844,6 +9025,7 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("virus", "icons/lucide/virus.svg", "\n  <path d=\"M12 14.991h.01\" />\n  <path d=\"M12 22v-3\" />\n  <path d=\"M12 2v3\" />\n  <path d=\"M13 22h-2\" />\n  <path d=\"M13 2h-2\" />\n  <path d=\"M13.99 10H14\" />\n  <path d=\"m16.5 19.794-1-1.733\" />\n  <path d=\"m16.5 4.205-1 1.732\" />\n  <path d=\"m19.794 16.5-1.732-1\" />\n  <path d=\"m19.794 7.5-1.732 1\" />\n  <path d=\"M2 12h3\" />\n  <path d=\"M2 13v-2\" />\n  <path d=\"M22 12h-3\" />\n  <path d=\"M22 13v-2\" />\n  <path d=\"m4.206 16.5 1.732-1\" />\n  <path d=\"m4.206 7.5 1.732 1\" />\n  <path d=\"m7.5 19.794 1-1.733\" />\n  <path d=\"m7.5 4.205 1 1.732\" />\n  <path d=\"M9 12h.01\" />\n  <circle cx=\"12\" cy=\"12\" r=\"7\" />\n"),
     ("virus-off", "icons/lucide/virus-off.svg", "\n  <path d=\"M10.01 10h.01\" />\n  <path d=\"M12 14.991h.01\" />\n  <path d=\"M12 22v-3\" />\n  <path d=\"M12 2v3\" />\n  <path d=\"M13 22h-2\" />\n  <path d=\"M13 2h-2\" />\n  <path d=\"m16.5 19.794-1-1.733\" />\n  <path d=\"m16.5 4.205-1 1.732\" />\n  <path d=\"M18.891 13.235a7 7 0 0 0-8.126-8.126\" />\n  <path d=\"m19.794 7.5-1.732 1\" />\n  <path d=\"M2 12h3\" />\n  <path d=\"M2 13v-2\" />\n  <path d=\"m2 2 20 20\" />\n  <path d=\"M22 12h-3\" />\n  <path d=\"M22 13v-2\" />\n  <path d=\"m4.206 16.5 1.732-1\" />\n  <path d=\"m4.206 7.5 1.732 1\" />\n  <path d=\"M7.05 7.05a7 7 0 0 0 9.9 9.9\" />\n  <path d=\"m7.5 19.794 1-1.733\" />\n  <path d=\"M9 12h.01\" />\n"),
     ("voicemail", "icons/lucide/voicemail.svg", "\n  <circle cx=\"6\" cy=\"12\" r=\"4\" />\n  <circle cx=\"18\" cy=\"12\" r=\"4\" />\n  <line x1=\"6\" x2=\"18\" y1=\"16\" y2=\"16\" />\n"),
+    ("volcano", "icons/lucide/volcano.svg", "\n  <path d=\"M12 5V2\" />\n  <path d=\"M19 3a3 3 0 0 0-2.83 2\" />\n  <path d=\"M2 22c1.817-2.18 3.378-4.49 4.551-7a24.6 24.6 0 0 0 1.794-5.316.856.856 0 0 1 1.26-.566l.88.472a3 3 0 0 0 3.03 0l.878-.47a.856.856 0 0 1 1.261.565A25 25 0 0 0 17.942 16c1.104 2.127 2.485 4.112 4.058 6\" />\n  <path d=\"M5 3a3 3 0 0 1 2.83 2\" />\n  <path d=\"M6.551 15H9a2 2 0 0 1 2 2v1a2 2 0 0 0 4 0v-1a1 1 0 0 1 1-1h1.942\" />\n"),
     ("volleyball", "icons/lucide/volleyball.svg", "\n  <path d=\"M11 7a16 16 20 0 1 10.98 4.362\" />\n  <path d=\"M12 12a13 13 0 0 1-8.66 5\" />\n  <path d=\"M16.83 13.634a16 16 0 0 1-9.267 7.328\" />\n  <path d=\"M20.66 17A13 13 0 0 0 12 12a13 13 0 0 1 0-10\" />\n  <path d=\"M8.17 15.366a16 16 0 0 1-1.713-11.69\" />\n  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n"),
     ("volume", "icons/lucide/volume.svg", "\n  <path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" />\n"),
     ("volume-1", "icons/lucide/volume-1.svg", "\n  <path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" />\n  <path d=\"M16 9a5 5 0 0 1 0 6\" />\n"),
@@ -8857,7 +9039,13 @@ static ICONS: [(&str, &str, &str); 2181] = [
     ("wallpaper", "icons/lucide/wallpaper.svg", "\n  <path d=\"M12 17v4\" />\n  <path d=\"M8 21h8\" />\n  <path d=\"m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15\" />\n  <circle cx=\"8\" cy=\"9\" r=\"2\" />\n  <rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\" />\n"),
     ("wand", "icons/lucide/wand.svg", "\n  <path d=\"M15 4V2\" />\n  <path d=\"M15 16v-2\" />\n  <path d=\"M8 9h2\" />\n  <path d=\"M20 9h2\" />\n  <path d=\"M17.8 11.8 19 13\" />\n  <path d=\"M15 9h.01\" />\n  <path d=\"M17.8 6.2 19 5\" />\n  <path d=\"m3 21 9-9\" />\n  <path d=\"M12.2 6.2 11 5\" />\n"),
     ("wand-sparkles", "icons/lucide/wand-sparkles.svg", "\n  <path d=\"m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72\" />\n  <path d=\"m14 7 3 3\" />\n  <path d=\"M5 6v4\" />\n  <path d=\"M19 14v4\" />\n  <path d=\"M10 2v2\" />\n  <path d=\"M7 8H3\" />\n  <path d=\"M21 16h-4\" />\n  <path d=\"M11 3H9\" />\n"),
+    ("wardrobe", "icons/lucide/wardrobe.svg", "\n  <path d=\"M12 2v14\" />\n  <path d=\"M16 9h.01\" />\n  <path d=\"M20 16H4\" />\n  <path d=\"M20 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18\" />\n  <path d=\"M4 20h16\" />\n  <path d=\"M8 9h.01\" />\n"),
     ("warehouse", "icons/lucide/warehouse.svg", "\n  <path d=\"M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11\" />\n  <path d=\"M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z\" />\n  <path d=\"M6 13h12\" />\n  <path d=\"M6 17h12\" />\n"),
+    ("warehouse-arrow-down", "icons/lucide/warehouse-arrow-down.svg", "\n  <path d=\"m16 18 3 3 3-3\" />\n  <path d=\"M19 15v6\" />\n  <path d=\"M22 12.344V8a2 2 0 0 0-1.133-1.803l-7.948-3.974a2 2 0 0 0-1.837 0l-7.95 3.974A2 2 0 0 0 2 8v11a2 2 0 0 0 2 2h9.355\" />\n  <path d=\"M6 13h9.536\" />\n  <path d=\"M6 17h6.126\" />\n  <path d=\"M6 21V10a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1.126\" />\n"),
+    ("warehouse-arrow-up", "icons/lucide/warehouse-arrow-up.svg", "\n  <path d=\"m16 18 3-3 3 3\" />\n  <path d=\"M19 21v-6\" />\n  <path d=\"M22 12.344V8a2 2 0 0 0-1.133-1.803l-7.948-3.974a2 2 0 0 0-1.837 0l-7.95 3.974A2 2 0 0 0 2 8v11a2 2 0 0 0 2 2h9.355\" />\n  <path d=\"M6 13h9.343\" />\n  <path d=\"M6 17h6.126\" />\n  <path d=\"M6 21V10a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1.126\" />\n"),
+    ("warehouse-lock", "icons/lucide/warehouse-lock.svg", "\n  <path d=\"M14.684 9H7a1 1 0 0 0-1 1v11\" />\n  <path d=\"M20 16v-2a2 2 0 0 0-4 0v2\" />\n  <path d=\"M22 9.529v-1.53a2 2 0 0 0-1.133-1.802l-7.948-3.974a2 2 0 0 0-1.837 0l-7.95 3.974A2 2 0 0 0 2 8v11a2 2 0 0 0 2 2h6.1\" />\n  <path d=\"M6 13h6.001\" />\n  <path d=\"M6 17h4\" />\n  <rect x=\"14\" y=\"16\" width=\"8\" height=\"5\" rx=\"1\" />\n"),
+    ("warehouse-opened", "icons/lucide/warehouse-opened.svg", "\n  <path d=\"M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11\" />\n  <path d=\"M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z\" />\n  <path d=\"M6 13h12\" />\n"),
+    ("warehouse-plug", "icons/lucide/warehouse-plug.svg", "\n  <path d=\"M13.355 9H7a1 1 0 0 0-1 1v11\" />\n  <path d=\"M16 15v-3\" />\n  <path d=\"M18 20v2\" />\n  <path d=\"M20 15v-3\" />\n  <path d=\"M20 20a2 2 0 0 0 2-2v-2a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v2a2 2 0 0 0 2 2z\" />\n  <path d=\"M22.003 8.537 22 8a2 2 0 0 0-1.133-1.803l-7.948-3.974a2 2 0 0 0-1.837 0l-7.95 3.974A2 2 0 0 0 2 8v11a2 2 0 0 0 2 2h6.804\" />\n  <path d=\"M6 13h5.001\" />\n  <path d=\"M6 17h4\" />\n"),
     ("warehouse-waves", "icons/lucide/warehouse-waves.svg", "\n  <path d=\"M2 11V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8v3\" />\n  <path d=\"M6 11v-1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1\" />\n  <path d=\"M2 16q2.5 2 5 0t5 0 5 0 5 0\" />\n  <path d=\"M2 21q2.5 2 5 0t5 0 5 0 5 0\" />\n"),
     ("washing-machine", "icons/lucide/washing-machine.svg", "\n  <path d=\"M3 6h3\" />\n  <path d=\"M17 6h.01\" />\n  <rect width=\"18\" height=\"20\" x=\"3\" y=\"2\" rx=\"2\" />\n  <circle cx=\"12\" cy=\"13\" r=\"5\" />\n  <path d=\"M12 18a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 1 0-5\" />\n"),
     ("watch", "icons/lucide/watch.svg", "\n  <path d=\"M12 10v2.2l1.6 1\" />\n  <path d=\"m16.13 7.66-.81-4.05a2 2 0 0 0-2-1.61h-2.68a2 2 0 0 0-2 1.61l-.78 4.05\" />\n  <path d=\"m7.88 16.36.8 4a2 2 0 0 0 2 1.61h2.72a2 2 0 0 0 2-1.61l.81-4.05\" />\n  <circle cx=\"12\" cy=\"12\" r=\"6\" />\n"),

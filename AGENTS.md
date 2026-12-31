@@ -56,7 +56,7 @@ Rust comes from `rust-toolchain.toml` through rustup. The minimum version is
    `ICON_COUNT` (the number of `icons/*.svg` files at that commit). Run it.
 
    ```sh
-   git clone --depth 1 -b 1.89.0 https://github.com/lucide-icons/lucide /tmp/lucide
+   git clone --depth 1 -b 1.98.0 https://github.com/lucide-icons/lucide /tmp/lucide
    git -C /tmp/lucide rev-parse HEAD      # COMMIT
    ls /tmp/lucide/icons/*.svg | wc -l     # ICON_COUNT
    ```
