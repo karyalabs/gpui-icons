@@ -19,12 +19,14 @@ pub const RELEASE_MANIFEST: &str = include_str!("../RELEASE-MANIFEST.json");
 impl LucideIcon {
     /// Returns the pinned canonical kebab-case name.
     pub const fn canonical_name(self) -> &'static str {
-        ICONS[self as usize].0
+        // The name is the part of the path between the namespace and ".svg".
+        let (_, file) = self.asset_path().split_at(LUCIDE_ASSET_NAMESPACE.len());
+        file.split_at(file.len() - ".svg".len()).0
     }
 
     /// Returns this icon's stable, namespaced SVG path.
     pub const fn asset_path(self) -> &'static str {
-        ICONS[self as usize].1
+        ICONS[self as usize].0
     }
 
     /// Returns the exact upstream SVG bytes.
@@ -35,7 +37,7 @@ impl LucideIcon {
         static JOINED: [OnceLock<&'static [u8]>; LucideIcon::ALL.len()] =
             [const { OnceLock::new() }; LucideIcon::ALL.len()];
         JOINED[self as usize].get_or_init(|| {
-            let svg = [SVG_HEADER, ICONS[self as usize].2, SVG_FOOTER].concat();
+            let svg = [SVG_HEADER, ICONS[self as usize].1, SVG_FOOTER].concat();
             Box::leak(svg.into_boxed_str()).as_bytes()
         })
     }
@@ -44,8 +46,8 @@ impl LucideIcon {
     ///
     /// Matching is case-sensitive. Unknown names return `None`.
     pub fn from_name(name: &str) -> Option<Self> {
-        ICONS
-            .binary_search_by_key(&name, |entry| entry.0)
+        Self::ALL
+            .binary_search_by_key(&name, |icon| icon.canonical_name())
             .ok()
             .map(|index| Self::ALL[index])
             .or_else(|| {
