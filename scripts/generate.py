@@ -123,9 +123,9 @@ def generate(archive):
         bodies.append(svg[len(header):-len(SVG_FOOTER)])
     code.extend(["}", f"const SVG_HEADER: &str = {json.dumps(header)};",
                  f"const SVG_FOOTER: &str = {json.dumps(SVG_FOOTER)};",
-                 "#[rustfmt::skip]", f"static ICONS: [(&str, &str, &str); {len(names)}] = ["])
+                 "#[rustfmt::skip]", f"static ICONS: [(&str, &str); {len(names)}] = ["])
     for name, body in zip(names, bodies):
-        code.append(f'    ("{name}", "icons/lucide/{name}.svg", {json.dumps(body)}),')
+        code.append(f'    ("icons/lucide/{name}.svg", {json.dumps(body)}),')
     code.extend(["];", f"static ALIASES: [(&str, LucideIcon); {len(aliases)}] = ["])
     code.extend(f'    ("{name}", LucideIcon::{variant}),' for name, variant in sorted(aliases.items()))
     code.extend(["];", ""])
