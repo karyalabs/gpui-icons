@@ -25,7 +25,7 @@ jobs:
   gpuicn:
     if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'canary')
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 10
     permissions:
       contents: read
       issues: write

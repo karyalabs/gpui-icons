@@ -31,7 +31,7 @@ env:
 jobs:
   lint:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: karyalabs/.github/actions/rust-toolchain@v1
@@ -54,7 +54,7 @@ jobs:
   msrv:
     if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'tests')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - id: msrv
